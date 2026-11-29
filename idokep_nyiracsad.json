@@ -2,13 +2,13 @@
   "source": "idokep.hu",
   "location": "Nyiracsad",
   "fronthatas": "Nem várható fronthatás",
-  "focim": "Napos lesz advent első vasárnapja",
-  "updated": "2026.11.29. 15:39",
-  "flow_last_run": "2026.11.29. 15:39",
+  "focim": "Napos időt tartogat a hétfő",
+  "updated": "2026.11.29. 16:09",
+  "flow_last_run": "2026.11.29. 16:09",
   "current": {
     "temperature": 1,
-    "condition": "Pára",
-    "icon": null
+    "condition": "Borult",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "6:57",
     "sunset": "15:44",
-    "is_night": false
+    "is_night": true
   }
 }
