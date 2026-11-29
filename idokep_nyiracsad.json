@@ -3,18 +3,18 @@
   "location": "Nyiracsad",
   "fronthatas": "Nem várható fronthatás",
   "focim": "Napos vasárnap jön, de csípős lesz reggel",
-  "updated": "2026.11.29. 02:09",
-  "flow_last_run": "2026.11.29. 03:09",
+  "updated": "2026.11.29. 03:39",
+  "flow_last_run": "2026.11.29. 03:39",
   "current": {
-    "temperature": -3,
-    "condition": "Borult",
+    "temperature": -4,
+    "condition": "Közepesen felhős",
     "icon": "☁️"
   },
   "forecast_7d": [
     {
       "day": "Vasárnap",
       "max": 3,
-      "min": -3,
+      "min": -4,
       "condition": "derült",
       "icon": "🌙",
       "alert": null
@@ -30,7 +30,7 @@
     {
       "day": "Kedd",
       "max": 0,
-      "min": -8,
+      "min": -9,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -38,7 +38,7 @@
     {
       "day": "Szerda",
       "max": -1,
-      "min": -10,
+      "min": -8,
       "condition": "borult",
       "icon": "☁️",
       "alert": null
@@ -62,7 +62,7 @@
     {
       "day": "Szombat",
       "max": 0,
-      "min": -3,
+      "min": -4,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
