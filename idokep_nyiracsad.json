@@ -2,11 +2,11 @@
   "source": "idokep.hu",
   "location": "Nyiracsad",
   "fronthatas": "Nem várható fronthatás",
-  "focim": "Napos vasárnap jön, de csípős lesz reggel",
-  "updated": "2026.11.29. 09:09",
-  "flow_last_run": "2026.11.29. 09:09",
+  "focim": "Napos lesz advent első vasárnapja",
+  "updated": "2026.11.29. 09:39",
+  "flow_last_run": "2026.11.29. 09:39",
   "current": {
-    "temperature": -2,
+    "temperature": 0,
     "condition": "Derült",
     "icon": "🌙"
   },
@@ -23,8 +23,8 @@
       "day": "Hétfő",
       "max": 2,
       "min": -6,
-      "condition": "gyengén felhős",
-      "icon": "☁️",
+      "condition": "pára",
+      "icon": null,
       "alert": null
     },
     {
@@ -38,9 +38,9 @@
     {
       "day": "Szerda",
       "max": -1,
-      "min": -8,
-      "condition": "borult",
-      "icon": "☁️",
+      "min": -9,
+      "condition": "köd",
+      "icon": "🌫️",
       "alert": null
     },
     {
@@ -53,7 +53,7 @@
     },
     {
       "day": "Péntek",
-      "max": -2,
+      "max": -1,
       "min": -5,
       "condition": "borult",
       "icon": "☁️",
@@ -62,7 +62,7 @@
     {
       "day": "Szombat",
       "max": 0,
-      "min": -4,
+      "min": -3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
