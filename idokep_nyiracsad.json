@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Nem várható fronthatás",
   "focim": "Napos lesz advent első vasárnapja",
-  "updated": "2026.11.29. 09:39",
-  "flow_last_run": "2026.11.29. 09:39",
+  "updated": "2026.11.29. 10:09",
+  "flow_last_run": "2026.11.29. 10:09",
   "current": {
     "temperature": 0,
-    "condition": "Derült",
-    "icon": "🌙"
+    "condition": "Közepesen felhős",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -63,7 +63,7 @@
       "day": "Szombat",
       "max": 0,
       "min": -3,
-      "condition": "erősen felhős",
+      "condition": "borult",
       "icon": "☁️",
       "alert": null
     }
