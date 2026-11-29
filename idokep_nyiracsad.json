@@ -3,28 +3,20 @@
   "location": "Nyiracsad",
   "fronthatas": "Nem várható fronthatás",
   "focim": "Napos időt tartogat a hétfő",
-  "updated": "2026.11.29. 16:09",
-  "flow_last_run": "2026.11.29. 16:09",
+  "updated": "2026.11.29. 16:39",
+  "flow_last_run": "2026.11.29. 16:39",
   "current": {
-    "temperature": 1,
+    "temperature": 0,
     "condition": "Borult",
     "icon": "☁️"
   },
   "forecast_7d": [
     {
-      "day": "Vasárnap",
-      "max": 3,
-      "min": -4,
-      "condition": "derült",
-      "icon": "🌙",
-      "alert": null
-    },
-    {
       "day": "Hétfő",
       "max": 1,
       "min": -6,
-      "condition": "pára",
-      "icon": null,
+      "condition": "derült",
+      "icon": "🌙",
       "alert": null
     },
     {
@@ -63,7 +55,15 @@
       "day": "Szombat",
       "max": 0,
       "min": -4,
-      "condition": "borult",
+      "condition": "erősen felhős",
+      "icon": "☁️",
+      "alert": null
+    },
+    {
+      "day": "Vasárnap",
+      "max": 0,
+      "min": -3,
+      "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     }
