@@ -3,17 +3,17 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Nem várható fronthatás",
   "focim": "Változóan felhős-napos idő",
-  "utoljára változott hőmérséklet az időképről": "2026.11.30. 11:05",
-  "flow_last_run": "2026.11.30. 11:35",
+  "utoljára változott hőmérséklet az időképről": "2026.11.30. 12:05",
+  "flow_last_run": "2026.11.30. 12:05",
   "current": {
     "temperature": 0,
-    "condition": "Borult",
+    "condition": "Erősen felhős",
     "icon": "☁️"
   },
   "forecast_7d": [
     {
       "day": "Hétfő",
-      "max": 1,
+      "max": 0,
       "min": -6,
       "condition": "közepesen felhős",
       "icon": "☁️",
@@ -69,7 +69,7 @@
     }
   ],
   "sun": {
-    "sunrise": "6:59",
+    "sunrise": "7:00",
     "sunset": "15:44",
     "is_night": false
   }
