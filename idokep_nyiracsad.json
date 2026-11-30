@@ -1,29 +1,21 @@
 {
   "source": "idokep.hu",
   "location": "Nyiracsad",
-  "fronthatas": "Nem várható fronthatás",
-  "focim": "Változóan felhős-napos idő",
-  "updated": "2026.11.30. 17:09",
-  "flow_last_run": "2026.11.30. 17:09",
+  "fronthatas": "Nem lesz front felettünk",
+  "focim": "Pár órára kisüthet a nap",
+  "updated": "2026.11.30. 17:39",
+  "flow_last_run": "2026.11.30. 17:39",
   "current": {
-    "temperature": -6,
-    "condition": "Gyengén felhős",
-    "icon": "☁️"
+    "temperature": -7,
+    "condition": "Derült",
+    "icon": "🌙"
   },
   "forecast_7d": [
-    {
-      "day": "Hétfő",
-      "max": 1,
-      "min": -8,
-      "condition": "közepesen felhős",
-      "icon": "☁️",
-      "alert": null
-    },
     {
       "day": "Kedd",
       "max": 0,
       "min": -9,
-      "condition": "erősen felhős",
+      "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
     },
@@ -46,7 +38,7 @@
     {
       "day": "Péntek",
       "max": -2,
-      "min": -5,
+      "min": -6,
       "condition": "borult",
       "icon": "☁️",
       "alert": null
@@ -64,6 +56,14 @@
       "max": 0,
       "min": -2,
       "condition": "erősen felhős",
+      "icon": "☁️",
+      "alert": null
+    },
+    {
+      "day": "Hétfő",
+      "max": 0,
+      "min": -3,
+      "condition": "borult",
       "icon": "☁️",
       "alert": null
     }
