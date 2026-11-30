@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Nem várható fronthatás",
   "focim": "Napos időt tartogat a hétfő",
-  "utoljára változott hőmérséklet az időképről": "2026.11.30. 06:35",
-  "flow_last_run": "2026.11.30. 06:35",
+  "utoljára változott hőmérséklet az időképről": "2026.11.30. 07:05",
+  "flow_last_run": "2026.11.30. 07:05",
   "current": {
     "temperature": -6,
-    "condition": "Köd",
-    "icon": "🌫️"
+    "condition": "Gyengén felhős",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "6:59",
     "sunset": "15:44",
-    "is_night": true
+    "is_night": false
   }
 }
