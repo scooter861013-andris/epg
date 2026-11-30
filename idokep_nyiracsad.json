@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Nem lesz front felettünk",
   "focim": "Pár órára kisüthet a nap",
-  "updated": "2026.11.30. 22:39",
-  "flow_last_run": "2026.11.30. 22:39",
+  "updated": "2026.11.30. 23:09",
+  "flow_last_run": "2026.11.30. 23:09",
   "current": {
     "temperature": -11,
-    "condition": "Derült",
-    "icon": "🌙"
+    "condition": "Pára",
+    "icon": null
   },
   "forecast_7d": [
     {
@@ -21,8 +21,8 @@
     },
     {
       "day": "Szerda",
-      "max": -1,
-      "min": -10,
+      "max": 0,
+      "min": -9,
       "condition": "borult",
       "icon": "☁️",
       "alert": null
