@@ -3,18 +3,18 @@
   "location": "Nyiracsad",
   "fronthatas": "Nem lesz front felettünk",
   "focim": "Pár órára kisüthet a nap",
-  "updated": "2026.12.01. 03:09",
-  "flow_last_run": "2026.12.01. 03:09",
+  "updated": "2026.12.01. 03:39",
+  "flow_last_run": "2026.12.01. 03:39",
   "current": {
     "temperature": -12,
-    "condition": "Pára",
-    "icon": null
+    "condition": "Erősen felhős",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
       "day": "Kedd",
       "max": 1,
-      "min": -12,
+      "min": -13,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
@@ -30,7 +30,7 @@
     {
       "day": "Csütörtök",
       "max": -3,
-      "min": -7,
+      "min": -8,
       "condition": "borult",
       "icon": "☁️",
       "alert": null
@@ -46,7 +46,7 @@
     {
       "day": "Szombat",
       "max": 1,
-      "min": -2,
+      "min": -3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -62,7 +62,7 @@
     {
       "day": "Hétfő",
       "max": 0,
-      "min": -2,
+      "min": -3,
       "condition": "borult",
       "icon": "☁️",
       "alert": null
