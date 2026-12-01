@@ -2,26 +2,26 @@
   "source": "idokep.hu",
   "location": "Nyiracsad",
   "fronthatas": "Nem lesz front felettünk",
-  "focim": "Pár órára kisüthet a nap",
-  "updated": "2026.12.01. 08:39",
-  "flow_last_run": "2026.12.01. 08:39",
+  "focim": "Napos, de hideg idővel indul a tél",
+  "updated": "2026.12.01. 09:09",
+  "flow_last_run": "2026.12.01. 09:09",
   "current": {
-    "temperature": -11,
-    "condition": "Pára",
-    "icon": null
+    "temperature": -9,
+    "condition": "Gyengén felhős",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
       "day": "Kedd",
-      "max": 1,
-      "min": -10,
+      "max": 0,
+      "min": -8,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Szerda",
-      "max": 0,
+      "max": -1,
       "min": -9,
       "condition": "borult",
       "icon": "☁️",
