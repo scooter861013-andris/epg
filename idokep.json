@@ -3,18 +3,18 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Nem lesz front felettünk",
   "focim": "Pár órára kisüthet a nap",
-  "utoljára változott hőmérséklet az időképről": "2026.12.01. 07:35",
-  "flow_last_run": "2026.12.01. 07:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.01. 08:05",
+  "flow_last_run": "2026.12.01. 08:05",
   "current": {
-    "temperature": -9,
-    "condition": "Derült",
-    "icon": "🌙"
+    "temperature": -8,
+    "condition": "Gyengén felhős",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
       "day": "Kedd",
       "max": 1,
-      "min": -9,
+      "min": -8,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
