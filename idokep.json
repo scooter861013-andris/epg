@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Nem lesz front felettünk",
   "focim": "Napos, de hideg idővel indul a tél",
-  "utoljára változott hőmérséklet az időképről": "2026.12.01. 15:35",
-  "flow_last_run": "2026.12.01. 15:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.01. 16:05",
+  "flow_last_run": "2026.12.01. 16:05",
   "current": {
-    "temperature": -3,
-    "condition": "Derült",
-    "icon": "🌙"
+    "temperature": -4,
+    "condition": "Gyengén felhős",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:01",
     "sunset": "15:43",
-    "is_night": false
+    "is_night": true
   }
 }
