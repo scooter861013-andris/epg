@@ -3,10 +3,10 @@
   "location": "Nyiracsad",
   "fronthatas": "Nem lesz front felettünk",
   "focim": "Napos, de hideg idővel indul a tél",
-  "updated": "2026.12.01. 18:09",
-  "flow_last_run": "2026.12.01. 18:09",
+  "updated": "2026.12.01. 18:39",
+  "flow_last_run": "2026.12.01. 18:39",
   "current": {
-    "temperature": -8,
+    "temperature": -9,
     "condition": "Derült",
     "icon": "🌙"
   },
@@ -22,7 +22,7 @@
     {
       "day": "Szerda",
       "max": 0,
-      "min": -9,
+      "min": -10,
       "condition": "borult",
       "icon": "☁️",
       "alert": null
