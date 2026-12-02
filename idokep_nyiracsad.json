@@ -3,10 +3,10 @@
   "location": "Nyiracsad",
   "fronthatas": "Nem lesz front felettünk",
   "focim": "Folytatódik a nyugodt, fagyos téli idő",
-  "updated": "2026.12.02. 05:09",
-  "flow_last_run": "2026.12.02. 05:09",
+  "updated": "2026.12.02. 05:39",
+  "flow_last_run": "2026.12.02. 05:39",
   "current": {
-    "temperature": -12,
+    "temperature": -11,
     "condition": "Köd",
     "icon": "🌫️"
   },
@@ -14,7 +14,7 @@
     {
       "day": "Szerda",
       "max": -2,
-      "min": -12,
+      "min": -11,
       "condition": "borult",
       "icon": "☁️",
       "alert": null
