@@ -3,22 +3,14 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Délutántól hidegfronti tünetek jelentkezhetnek",
   "focim": "Marad a szürke, fagyos, téli idő",
-  "utoljára változott hőmérséklet az időképről": "2026.12.02. 18:35",
-  "flow_last_run": "2026.12.02. 18:36",
+  "utoljára változott hőmérséklet az időképről": "2026.12.02. 18:37",
+  "flow_last_run": "2026.12.02. 18:37",
   "current": {
     "temperature": -6,
     "condition": "Hószállingózás",
     "icon": "❄️"
   },
   "forecast_7d": [
-    {
-      "day": "Szerda",
-      "max": -3,
-      "min": -9,
-      "condition": "borult",
-      "icon": "☁️",
-      "alert": null
-    },
     {
       "day": "Csütörtök",
       "max": -5,
@@ -31,38 +23,46 @@
       "day": "Péntek",
       "max": -1,
       "min": -6,
-      "condition": "köd",
-      "icon": "🌫️",
+      "condition": "borult",
+      "icon": "☁️",
       "alert": null
     },
     {
       "day": "Szombat",
       "max": 1,
       "min": -3,
-      "condition": "gyengén felhős",
+      "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Vasárnap",
       "max": 1,
-      "min": -4,
-      "condition": "közepesen felhős",
-      "icon": "☁️",
-      "alert": null
-    },
-    {
-      "day": "Hétfő",
-      "max": 0,
       "min": -5,
       "condition": "pára",
       "icon": null,
       "alert": null
     },
     {
+      "day": "Hétfő",
+      "max": 0,
+      "min": -7,
+      "condition": "erősen felhős",
+      "icon": "☁️",
+      "alert": null
+    },
+    {
       "day": "Kedd",
-      "max": 1,
-      "min": -4,
+      "max": 0,
+      "min": -7,
+      "condition": "erősen felhős",
+      "icon": "☁️",
+      "alert": null
+    },
+    {
+      "day": "Szerda",
+      "max": 2,
+      "min": -6,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
