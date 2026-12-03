@@ -2,28 +2,20 @@
   "source": "idokep.hu",
   "location": "Nyiracsad",
   "fronthatas": "Délutántól hidegfronti tünetek jelentkezhetnek",
-  "focim": "Marad a szürke, fagyos, téli idő",
-  "updated": "2026.12.03. 19:39",
-  "flow_last_run": "2026.12.03. 19:39",
+  "focim": "Újabb fagyos, szürke nap",
+  "updated": "2026.12.03. 20:09",
+  "flow_last_run": "2026.12.03. 20:09",
   "current": {
     "temperature": -6,
-    "condition": "Gyengén felhős",
-    "icon": "☁️"
+    "condition": "Pára",
+    "icon": null
   },
   "forecast_7d": [
-    {
-      "day": "Csütörtök",
-      "max": -4,
-      "min": -7,
-      "condition": "borult",
-      "icon": "☁️",
-      "alert": null
-    },
     {
       "day": "Péntek",
       "max": -1,
       "min": -6,
-      "condition": "borult",
+      "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
@@ -31,40 +23,48 @@
       "day": "Szombat",
       "max": 1,
       "min": -3,
-      "condition": "közepesen felhős",
+      "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Vasárnap",
       "max": 1,
-      "min": -5,
-      "condition": "derült",
-      "icon": "🌙",
+      "min": -2,
+      "condition": "közepesen felhős",
+      "icon": "☁️",
       "alert": null
     },
     {
       "day": "Hétfő",
-      "max": 0,
-      "min": -7,
-      "condition": "erősen felhős",
+      "max": -2,
+      "min": -4,
+      "condition": "borult",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Kedd",
-      "max": 0,
-      "min": -7,
+      "max": 1,
+      "min": -3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Szerda",
+      "max": 3,
+      "min": -2,
+      "condition": "havas eső",
+      "icon": "🌧️",
+      "alert": null
+    },
+    {
+      "day": "Csütörtök",
       "max": 2,
-      "min": -6,
-      "condition": "erősen felhős",
-      "icon": "☁️",
+      "min": -1,
+      "condition": "havas eső",
+      "icon": "🌧️",
       "alert": null
     }
   ],
