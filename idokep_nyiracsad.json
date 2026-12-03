@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Délutántól hidegfronti tünetek jelentkezhetnek",
   "focim": "Marad a szürke, fagyos, téli idő",
-  "updated": "2026.12.03. 06:39",
-  "flow_last_run": "2026.12.03. 07:09",
+  "updated": "2026.12.03. 07:39",
+  "flow_last_run": "2026.12.03. 07:39",
   "current": {
     "temperature": -7,
-    "condition": "Pára",
-    "icon": null
+    "condition": "Köd",
+    "icon": "🌫️"
   },
   "forecast_7d": [
     {
