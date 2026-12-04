@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Délutántól hidegfronti tünetek jelentkezhetnek",
   "focim": "Újabb fagyos, szürke nap",
-  "updated": "2026.12.04. 08:39",
-  "flow_last_run": "2026.12.04. 08:39",
+  "updated": "2026.12.04. 09:09",
+  "flow_last_run": "2026.12.04. 09:09",
   "current": {
     "temperature": -5,
-    "condition": "Borult",
-    "icon": "☁️"
+    "condition": "Pára",
+    "icon": null
   },
   "forecast_7d": [
     {
@@ -23,14 +23,14 @@
       "day": "Szombat",
       "max": 1,
       "min": -2,
-      "condition": "erősen felhős",
+      "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Vasárnap",
       "max": 1,
-      "min": -2,
+      "min": -3,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
@@ -39,14 +39,14 @@
       "day": "Hétfő",
       "max": -2,
       "min": -4,
-      "condition": "borult",
-      "icon": "☁️",
+      "condition": "köd",
+      "icon": "🌫️",
       "alert": null
     },
     {
       "day": "Kedd",
-      "max": 1,
-      "min": -3,
+      "max": 0,
+      "min": -4,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -61,8 +61,8 @@
     },
     {
       "day": "Csütörtök",
-      "max": 2,
-      "min": -1,
+      "max": 3,
+      "min": -3,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
