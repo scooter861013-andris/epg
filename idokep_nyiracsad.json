@@ -1,10 +1,10 @@
 {
   "source": "idokep.hu",
   "location": "Nyiracsad",
-  "fronthatas": "Délutántól hidegfronti tünetek jelentkezhetnek",
-  "focim": "Újabb fagyos, szürke nap",
-  "updated": "2026.12.04. 18:09",
-  "flow_last_run": "2026.12.04. 18:09",
+  "fronthatas": "Nem lesz front felettünk",
+  "focim": "Szürke, kissé szeles idő, minimális napsütés",
+  "updated": "2026.12.04. 18:39",
+  "flow_last_run": "2026.12.04. 18:39",
   "current": {
     "temperature": -3,
     "condition": "Pára",
@@ -12,18 +12,10 @@
   },
   "forecast_7d": [
     {
-      "day": "Péntek",
-      "max": 0,
-      "min": -6,
-      "condition": "erősen felhős",
-      "icon": "☁️",
-      "alert": null
-    },
-    {
       "day": "Szombat",
       "max": 0,
       "min": -3,
-      "condition": "közepesen felhős",
+      "condition": "borult",
       "icon": "☁️",
       "alert": null
     },
@@ -31,7 +23,7 @@
       "day": "Vasárnap",
       "max": 0,
       "min": -3,
-      "condition": "közepesen felhős",
+      "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
@@ -46,7 +38,7 @@
     {
       "day": "Kedd",
       "max": 0,
-      "min": -2,
+      "min": -3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -65,6 +57,14 @@
       "min": -3,
       "condition": "havas eső",
       "icon": "🌧️",
+      "alert": null
+    },
+    {
+      "day": "Péntek",
+      "max": 3,
+      "min": -4,
+      "condition": "erősen felhős",
+      "icon": "☁️",
       "alert": null
     }
   ],
