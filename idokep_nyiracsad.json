@@ -3,8 +3,8 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti jellegű tünetek előfordulhatnak",
   "focim": "Szürke, kissé szeles idő, minimális napsütés",
-  "updated": "2026.12.04. 20:09",
-  "flow_last_run": "2026.12.04. 20:09",
+  "updated": "2026.12.04. 20:39",
+  "flow_last_run": "2026.12.04. 20:39",
   "current": {
     "temperature": -3,
     "condition": "Pára",
@@ -13,7 +13,7 @@
   "forecast_7d": [
     {
       "day": "Szombat",
-      "max": 0,
+      "max": 1,
       "min": -3,
       "condition": "borult",
       "icon": "☁️",
