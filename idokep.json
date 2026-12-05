@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Hidegfronti jellegű tünetek előfordulhatnak",
   "focim": "Szürke, kissé szeles idő, minimális napsütés",
-  "utoljára változott hőmérséklet az időképről": "2026.12.05. 11:35",
-  "flow_last_run": "2026.12.05. 11:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.05. 12:05",
+  "flow_last_run": "2026.12.05. 12:05",
   "current": {
-    "temperature": 0,
-    "condition": "Derült",
-    "icon": "🌙"
+    "temperature": 1,
+    "condition": "Gyengén felhős",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -69,7 +69,7 @@
     }
   ],
   "sun": {
-    "sunrise": "7:05",
+    "sunrise": "7:06",
     "sunset": "15:42",
     "is_night": false
   }
