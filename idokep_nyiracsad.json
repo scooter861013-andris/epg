@@ -1,29 +1,21 @@
 {
   "source": "idokep.hu",
   "location": "Nyiracsad",
-  "fronthatas": "Hidegfronti jellegű tünetek előfordulhatnak",
-  "focim": "Szürke, kissé szeles idő, minimális napsütés",
-  "updated": "2026.12.05. 18:09",
-  "flow_last_run": "2026.12.05. 18:09",
+  "fronthatas": "Nem lesz front felettünk",
+  "focim": "Többfelé kisüt a nap",
+  "updated": "2026.12.05. 18:39",
+  "flow_last_run": "2026.12.05. 18:39",
   "current": {
     "temperature": -2,
-    "condition": "Borult",
-    "icon": "☁️"
+    "condition": "Köd",
+    "icon": "🌫️"
   },
   "forecast_7d": [
-    {
-      "day": "Szombat",
-      "max": 1,
-      "min": -3,
-      "condition": "erősen felhős",
-      "icon": "☁️",
-      "alert": null
-    },
     {
       "day": "Vasárnap",
       "max": 0,
       "min": -3,
-      "condition": "erősen felhős",
+      "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
     },
@@ -31,16 +23,16 @@
       "day": "Hétfő",
       "max": 0,
       "min": -2,
-      "condition": "köd",
-      "icon": "🌫️",
+      "condition": "pára",
+      "icon": null,
       "alert": null
     },
     {
       "day": "Kedd",
       "max": 0,
       "min": -2,
-      "condition": "borult",
-      "icon": "☁️",
+      "condition": "havazás",
+      "icon": "❄️",
       "alert": null
     },
     {
@@ -53,8 +45,8 @@
     },
     {
       "day": "Csütörtök",
-      "max": 3,
-      "min": -3,
+      "max": 4,
+      "min": -2,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
@@ -62,6 +54,14 @@
     {
       "day": "Péntek",
       "max": 4,
+      "min": -2,
+      "condition": "havas eső",
+      "icon": "🌧️",
+      "alert": null
+    },
+    {
+      "day": "Szombat",
+      "max": 3,
       "min": -3,
       "condition": "erősen felhős",
       "icon": "☁️",
