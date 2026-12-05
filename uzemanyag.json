@@ -1,21 +1,21 @@
 {
-    "utolso_frissites": "2026.12.04. 05:20:05",
+    "utolso_frissites": "2026.12.05. 05:20:05",
     "agroinform": {
         "gazolaj": {
             "ar": "687",
             "irany": "csokkent"
         },
         "benzin95": {
-            "ar": "575",
-            "irany": "csokkent"
+            "ar": "579",
+            "irany": "novekedett"
         },
         "eur": {
-            "ar": "369.44",
-            "irany": "csokkent"
+            "ar": "369.39",
+            "irany": "novekedett"
         },
         "usd": {
-            "ar": "341.44",
-            "irany": "csokkent"
+            "ar": "341.07",
+            "irany": "novekedett"
         }
     },
     "kutak": [
@@ -29,9 +29,9 @@
                     "ar": "685.0 Ft/liter"
                 },
                 {
-                    "datum": "2026-11-28",
+                    "datum": "2026-12-04",
                     "tipus": "95 (E10)",
-                    "ar": "571.0 Ft/liter"
+                    "ar": "575.0 Ft/liter"
                 },
                 {
                     "datum": "2026-11-26",
@@ -39,14 +39,14 @@
                     "ar": "784.0 Ft/liter"
                 },
                 {
-                    "datum": "2026-11-28",
+                    "datum": "2026-12-04",
                     "tipus": "100 (E5)",
-                    "ar": "658.0 Ft/liter"
+                    "ar": "662.0 Ft/liter"
                 },
                 {
-                    "datum": "2026-11-28",
+                    "datum": "2026-12-04",
                     "tipus": "95 (Premium E10)",
-                    "ar": "602.0 Ft/liter"
+                    "ar": "606.0 Ft/liter"
                 }
             ]
         },
@@ -60,9 +60,9 @@
                     "ar": "784.0 Ft/liter"
                 },
                 {
-                    "datum": "2026-11-28",
+                    "datum": "2026-12-04",
                     "tipus": "95 (E10)",
-                    "ar": "573.0 Ft/liter"
+                    "ar": "577.0 Ft/liter"
                 },
                 {
                     "datum": "2026-11-26",
@@ -70,9 +70,9 @@
                     "ar": "685.0 Ft/liter"
                 },
                 {
-                    "datum": "2026-11-28",
+                    "datum": "2026-12-04",
                     "tipus": "100 (E5)",
-                    "ar": "659.0 Ft/liter"
+                    "ar": "663.0 Ft/liter"
                 }
             ]
         },
@@ -86,14 +86,14 @@
                     "ar": "685.0 Ft/liter"
                 },
                 {
-                    "datum": "2026-11-28",
+                    "datum": "2026-12-04",
                     "tipus": "95 (E10)",
-                    "ar": "573.0 Ft/liter"
+                    "ar": "577.0 Ft/liter"
                 },
                 {
-                    "datum": "2026-11-28",
+                    "datum": "2026-12-04",
                     "tipus": "95 (Premium E10)",
-                    "ar": "614.0 Ft/liter"
+                    "ar": "618.0 Ft/liter"
                 },
                 {
                     "datum": "2026-11-26",
@@ -101,9 +101,9 @@
                     "ar": "784.0 Ft/liter"
                 },
                 {
-                    "datum": "2026-11-28",
+                    "datum": "2026-12-04",
                     "tipus": "100 (E5)",
-                    "ar": "664.0 Ft/liter"
+                    "ar": "668.0 Ft/liter"
                 }
             ]
         }
