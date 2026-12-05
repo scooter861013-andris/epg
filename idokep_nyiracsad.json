@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti jellegű tünetek előfordulhatnak",
   "focim": "Szürke, kissé szeles idő, minimális napsütés",
-  "updated": "2026.12.05. 16:09",
-  "flow_last_run": "2026.12.05. 16:09",
+  "updated": "2026.12.05. 16:39",
+  "flow_last_run": "2026.12.05. 16:39",
   "current": {
-    "temperature": -1,
-    "condition": "Erősen felhős",
-    "icon": "☁️"
+    "temperature": -2,
+    "condition": "Derült",
+    "icon": "🌙"
   },
   "forecast_7d": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "day": "Hétfő",
-      "max": -2,
+      "max": 0,
       "min": -2,
       "condition": "köd",
       "icon": "🌫️",
@@ -38,7 +38,7 @@
     {
       "day": "Kedd",
       "max": 0,
-      "min": -3,
+      "min": -2,
       "condition": "borult",
       "icon": "☁️",
       "alert": null
