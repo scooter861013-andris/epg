@@ -3,18 +3,18 @@
   "location": "Nyiracsad",
   "fronthatas": "Nem lesz front felettünk",
   "focim": "Többfelé kisüt a nap",
-  "updated": "2026.12.06. 19:09",
-  "flow_last_run": "2026.12.06. 19:09",
+  "updated": "2026.12.06. 19:39",
+  "flow_last_run": "2026.12.06. 19:39",
   "current": {
     "temperature": -4,
-    "condition": "Borult",
+    "condition": "Erősen felhős",
     "icon": "☁️"
   },
   "forecast_7d": [
     {
       "day": "Vasárnap",
       "max": 0,
-      "min": -3,
+      "min": -4,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
