@@ -4,7 +4,7 @@
   "fronthatas": "Nem lesz front felettünk",
   "focim": "Többfelé kisüt a nap",
   "updated": "2026.12.06. 15:39",
-  "flow_last_run": "2026.12.06. 15:39",
+  "flow_last_run": "2026.12.06. 16:09",
   "current": {
     "temperature": -3,
     "condition": "Erősen felhős",
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:06",
     "sunset": "15:41",
-    "is_night": false
+    "is_night": true
   }
 }
