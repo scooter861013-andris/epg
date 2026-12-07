@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Nem lesz front felettünk",
   "focim": "Marad a szürke, ködös, borongós idő",
-  "utoljára változott hőmérséklet az időképről": "2026.12.07. 14:05",
-  "flow_last_run": "2026.12.07. 14:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.07. 15:05",
+  "flow_last_run": "2026.12.07. 15:05",
   "current": {
     "temperature": -2,
-    "condition": "Borult",
-    "icon": "☁️"
+    "condition": "Havazás",
+    "icon": "❄️"
   },
   "forecast_7d": [
     {
@@ -30,7 +30,7 @@
     {
       "day": "Szerda",
       "max": 0,
-      "min": -4,
+      "min": -5,
       "condition": "havazás",
       "icon": "❄️",
       "alert": null
