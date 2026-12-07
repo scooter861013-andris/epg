@@ -1,8 +1,8 @@
 {
   "forrás": "idokep.hu",
   "hivatkozás": "https://www.idokep.hu/horgasz",
-  "utoljára_változott_kapásindex": "2026.12.07. 18:50",
-  "utolsó_futás": "2026.12.07. 18:50",
+  "utoljára_változott_kapásindex": "2026.12.07. 20:50",
+  "utolsó_futás": "2026.12.07. 20:50",
   "nap_és_hold": {
     "napkelte": "7:17",
     "napnyugta": "15:53",
@@ -12,13 +12,7 @@
   "előrejelzés": [
     {
       "időszak": "Most",
-      "holdfázis": 8,
-      "halikonok_száma": 4,
-      "minősítés": "Jó"
-    },
-    {
-      "időszak": "Hétfő délután",
-      "holdfázis": 8,
+      "holdfázis": 0,
       "halikonok_száma": 4,
       "minősítés": "Jó"
     },
@@ -38,16 +32,22 @@
       "időszak": "Szerda reggel",
       "holdfázis": 0,
       "halikonok_száma": 4,
-      "minősítés": "Igazi pecaidő"
+      "minősítés": "Jó"
     },
     {
-      "időszak": "Szerda",
-      "holdfázis": 0,
+      "időszak": "Szerda délután",
+      "holdfázis": 1,
       "halikonok_száma": 4,
-      "minősítés": "Igazi pecaidő"
+      "minősítés": "Jó"
     },
     {
       "időszak": "Csütörtök",
+      "holdfázis": 1,
+      "halikonok_száma": 3,
+      "minősítés": "Átlagos"
+    },
+    {
+      "időszak": "Péntek",
       "holdfázis": 1,
       "halikonok_száma": 3,
       "minősítés": "Átlagos"
@@ -57,6 +57,6 @@
     "sorozat": "Dragon Ball Super: Beerus",
     "utolso_resz": 9,
     "cim": "9. rész: Frieza Összecsapása",
-    "utolso_ellenorzes": "2026.12.07. 18:50"
+    "utolso_ellenorzes": "2026.12.07. 20:50"
   }
 }
