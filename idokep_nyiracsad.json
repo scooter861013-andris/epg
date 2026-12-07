@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Nem lesz front felettünk",
   "focim": "Marad a szürke, ködös, borongós idő",
-  "updated": "2026.12.07. 10:39",
-  "flow_last_run": "2026.12.07. 10:39",
+  "updated": "2026.12.07. 11:09",
+  "flow_last_run": "2026.12.07. 11:09",
   "current": {
     "temperature": -2,
-    "condition": "Pára",
-    "icon": null
+    "condition": "Hószállingózás",
+    "icon": "❄️"
   },
   "forecast_7d": [
     {
@@ -30,7 +30,7 @@
     {
       "day": "Szerda",
       "max": 0,
-      "min": -4,
+      "min": -5,
       "condition": "havazás",
       "icon": "❄️",
       "alert": null
