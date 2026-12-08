@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Kettős fronthatás várható",
   "focim": "Okkludálódó front hoz változékonyságot",
-  "utoljára változott hőmérséklet az időképről": "2026.12.08. 00:35",
-  "flow_last_run": "2026.12.08. 00:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.08. 01:05",
+  "flow_last_run": "2026.12.08. 01:05",
   "current": {
     "temperature": -3,
-    "condition": "Havazás",
-    "icon": "❄️"
+    "condition": "Borult",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -21,8 +21,8 @@
     },
     {
       "day": "Szerda",
-      "max": 1,
-      "min": -4,
+      "max": 2,
+      "min": -5,
       "condition": "havazás",
       "icon": "❄️",
       "alert": null
