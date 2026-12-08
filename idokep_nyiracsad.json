@@ -3,11 +3,11 @@
   "location": "Nyiracsad",
   "fronthatas": "Kettősfronti hatás várható",
   "focim": "Napsütés, majd vegyes csapadék",
-  "updated": "2026.12.08. 22:39",
-  "flow_last_run": "2026.12.08. 22:39",
+  "updated": "2026.12.08. 23:09",
+  "flow_last_run": "2026.12.08. 23:09",
   "current": {
-    "temperature": -3,
-    "condition": "Gyengén felhős",
+    "temperature": -4,
+    "condition": "Borult",
     "icon": "☁️"
   },
   "forecast_7d": [
@@ -37,7 +37,7 @@
     },
     {
       "day": "Szombat",
-      "max": 3,
+      "max": 4,
       "min": -4,
       "condition": "közepesen felhős",
       "icon": "☁️",
@@ -45,8 +45,8 @@
     },
     {
       "day": "Vasárnap",
-      "max": 2,
-      "min": -6,
+      "max": 3,
+      "min": -2,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
