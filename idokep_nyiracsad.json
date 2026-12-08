@@ -3,18 +3,18 @@
   "location": "Nyiracsad",
   "fronthatas": "Kettős fronthatás várható",
   "focim": "Okkludálódó front hoz változékonyságot",
-  "updated": "2026.12.08. 16:09",
-  "flow_last_run": "2026.12.08. 16:09",
+  "updated": "2026.12.08. 16:39",
+  "flow_last_run": "2026.12.08. 16:39",
   "current": {
-    "temperature": -3,
-    "condition": "Borult",
-    "icon": "☁️"
+    "temperature": -2,
+    "condition": "Pára",
+    "icon": null
   },
   "forecast_7d": [
     {
       "day": "Kedd",
       "max": -1,
-      "min": -3,
+      "min": -2,
       "condition": "hószállingózás",
       "icon": "❄️",
       "alert": null
