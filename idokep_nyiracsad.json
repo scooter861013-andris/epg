@@ -1,35 +1,27 @@
 {
   "source": "idokep.hu",
   "location": "Nyiracsad",
-  "fronthatas": "Kettős fronthatás várható",
-  "focim": "Okkludálódó front hoz változékonyságot",
-  "updated": "2026.12.08. 17:09",
-  "flow_last_run": "2026.12.08. 17:09",
+  "fronthatas": "Kettősfronti hatás várható",
+  "focim": "Napsütés, majd vegyes csapadék",
+  "updated": "2026.12.08. 17:39",
+  "flow_last_run": "2026.12.08. 17:39",
   "current": {
     "temperature": -2,
-    "condition": "Borult",
-    "icon": "☁️"
+    "condition": "Hófúvás",
+    "icon": "❄️"
   },
   "forecast_7d": [
-    {
-      "day": "Kedd",
-      "max": -1,
-      "min": -2,
-      "condition": "hószállingózás",
-      "icon": "❄️",
-      "alert": null
-    },
     {
       "day": "Szerda",
       "max": 1,
       "min": -6,
-      "condition": "havazás",
-      "icon": "❄️",
+      "condition": "erősen felhős",
+      "icon": "☁️",
       "alert": null
     },
     {
       "day": "Csütörtök",
-      "max": 0,
+      "max": 2,
       "min": -1,
       "condition": "hószállingózás",
       "icon": "❄️",
@@ -37,16 +29,16 @@
     },
     {
       "day": "Péntek",
-      "max": 4,
-      "min": -2,
-      "condition": "eső",
+      "max": 6,
+      "min": 2,
+      "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Szombat",
       "max": 3,
-      "min": -3,
+      "min": -4,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -65,6 +57,14 @@
       "min": -6,
       "condition": "havas eső",
       "icon": "🌧️",
+      "alert": null
+    },
+    {
+      "day": "Kedd",
+      "max": 1,
+      "min": -5,
+      "condition": "erősen felhős",
+      "icon": "☁️",
       "alert": null
     }
   ],
