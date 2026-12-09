@@ -3,10 +3,10 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Hideg-, majd melegfronti hatás várható",
   "focim": "Napsütés, majd vegyes csapadék",
-  "utoljára változott hőmérséklet az időképről": "2026.12.09. 09:35",
-  "flow_last_run": "2026.12.09. 09:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.09. 10:05",
+  "flow_last_run": "2026.12.09. 10:05",
   "current": {
-    "temperature": -2,
+    "temperature": -1,
     "condition": "Pára",
     "icon": null
   },
@@ -14,14 +14,14 @@
     {
       "day": "Szerda",
       "max": 1,
-      "min": -4,
+      "min": -5,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Csütörtök",
-      "max": 1,
+      "max": 2,
       "min": -1,
       "condition": "borult",
       "icon": "☁️",
@@ -29,24 +29,24 @@
     },
     {
       "day": "Péntek",
-      "max": 4,
-      "min": 1,
+      "max": 6,
+      "min": 2,
       "condition": "gyenge eső",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Szombat",
-      "max": 2,
-      "min": -4,
+      "max": 4,
+      "min": -1,
       "condition": "hózápor",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 3,
-      "min": -4,
+      "max": 4,
+      "min": -2,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
