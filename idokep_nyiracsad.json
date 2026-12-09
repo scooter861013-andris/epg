@@ -4,7 +4,7 @@
   "fronthatas": "Hideg-, majd melegfronti hatás várható",
   "focim": "Napsütés, majd vegyes csapadék",
   "updated": "2026.12.09. 15:39",
-  "flow_last_run": "2026.12.09. 15:39",
+  "flow_last_run": "2026.12.09. 16:09",
   "current": {
     "temperature": -1,
     "condition": "Borult",
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:09",
     "sunset": "15:40",
-    "is_night": false
+    "is_night": true
   }
 }
