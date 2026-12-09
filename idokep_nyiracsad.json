@@ -1,14 +1,14 @@
 {
   "source": "idokep.hu",
   "location": "Nyiracsad",
-  "fronthatas": "Hideg-, majd melegfronti hatás várható",
+  "fronthatas": "Melegfronti hatás",
   "focim": "Változékony csütörtök",
-  "updated": "2026.12.09. 18:39",
-  "flow_last_run": "2026.12.09. 18:39",
+  "updated": "2026.12.09. 19:09",
+  "flow_last_run": "2026.12.09. 19:09",
   "current": {
     "temperature": -1,
-    "condition": "Borult",
-    "icon": "☁️"
+    "condition": "Pára",
+    "icon": null
   },
   "forecast_7d": [
     {
