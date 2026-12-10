@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti hatás",
   "focim": "Változékony csütörtök",
-  "updated": "2026.12.10. 06:39",
-  "flow_last_run": "2026.12.10. 06:39",
+  "updated": "2026.12.10. 07:09",
+  "flow_last_run": "2026.12.10. 07:09",
   "current": {
     "temperature": 0,
-    "condition": "Hószállingózás",
-    "icon": "❄️"
+    "condition": "Pára",
+    "icon": null
   },
   "forecast_7d": [
     {
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:09",
     "sunset": "15:40",
-    "is_night": true
+    "is_night": false
   }
 }
