@@ -3,10 +3,10 @@
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti hatás",
   "focim": "Változékony csütörtök",
-  "updated": "2026.12.10. 14:39",
-  "flow_last_run": "2026.12.10. 14:39",
+  "updated": "2026.12.10. 15:09",
+  "flow_last_run": "2026.12.10. 15:09",
   "current": {
-    "temperature": 1,
+    "temperature": 0,
     "condition": "Borult",
     "icon": "☁️"
   },
@@ -30,15 +30,15 @@
     {
       "day": "Szombat",
       "max": 2,
-      "min": -1,
+      "min": -2,
       "condition": "hózápor",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 3,
-      "min": -3,
+      "max": 4,
+      "min": -2,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
