@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Csapadékos, szeles idő",
-  "updated": "2026.12.10. 20:39",
-  "flow_last_run": "2026.12.10. 20:39",
+  "updated": "2026.12.10. 21:09",
+  "flow_last_run": "2026.12.10. 21:09",
   "current": {
-    "temperature": 1,
-    "condition": "Gyenge eső",
-    "icon": "🌧️"
+    "temperature": 2,
+    "condition": "Pára",
+    "icon": null
   },
   "forecast_7d": [
     {
@@ -21,15 +21,15 @@
     },
     {
       "day": "Szombat",
-      "max": 2,
-      "min": -2,
+      "max": 3,
+      "min": -1,
       "condition": "hózápor",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 4,
+      "max": 3,
       "min": -2,
       "condition": "havas eső",
       "icon": "🌧️",
@@ -37,7 +37,7 @@
     },
     {
       "day": "Hétfő",
-      "max": 5,
+      "max": 4,
       "min": 0,
       "condition": "havas eső",
       "icon": "🌧️",
@@ -45,8 +45,8 @@
     },
     {
       "day": "Kedd",
-      "max": 3,
-      "min": -2,
+      "max": 2,
+      "min": -3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
