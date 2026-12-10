@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Melegfronti hatás",
   "focim": "Változékony csütörtök",
-  "utoljára változott hőmérséklet az időképről": "2026.12.10. 07:05",
-  "flow_last_run": "2026.12.10. 07:05",
+  "utoljára változott hőmérséklet az időképről": "2026.12.10. 07:35",
+  "flow_last_run": "2026.12.10. 07:35",
   "current": {
     "temperature": 0,
-    "condition": "Pára",
-    "icon": null
+    "condition": "Hószállingózás",
+    "icon": "❄️"
   },
   "forecast_7d": [
     {
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:10",
     "sunset": "15:41",
-    "is_night": true
+    "is_night": false
   }
 }
