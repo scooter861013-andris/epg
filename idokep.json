@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Megszűnő hidegfronti hatás",
   "focim": "Elszórtan alakulhatnak ki hózáporok",
-  "utoljára változott hőmérséklet az időképről": "2026.12.11. 21:05",
-  "flow_last_run": "2026.12.11. 21:05",
+  "utoljára változott hőmérséklet az időképről": "2026.12.11. 21:35",
+  "flow_last_run": "2026.12.11. 21:35",
   "current": {
-    "temperature": 0,
-    "condition": "Pára",
-    "icon": null
+    "temperature": 1,
+    "condition": "Erősen felhős",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -53,7 +53,7 @@
     },
     {
       "day": "Csütörtök",
-      "max": 6,
+      "max": 7,
       "min": 0,
       "condition": "erősen felhős",
       "icon": "☁️",
