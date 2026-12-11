@@ -3,17 +3,17 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Szeles, frontos idő",
-  "updated": "2026.12.11. 14:39",
-  "flow_last_run": "2026.12.11. 14:39",
+  "updated": "2026.12.11. 15:09",
+  "flow_last_run": "2026.12.11. 15:09",
   "current": {
     "temperature": 4,
-    "condition": "Borult",
+    "condition": "Erősen felhős",
     "icon": "☁️"
   },
   "forecast_7d": [
     {
       "day": "Péntek",
-      "max": 4,
+      "max": 5,
       "min": 1,
       "condition": "eső viharos széllel",
       "icon": "🌧️",
@@ -29,15 +29,15 @@
     },
     {
       "day": "Vasárnap",
-      "max": 3,
-      "min": -3,
+      "max": 4,
+      "min": -2,
       "condition": "havazás",
       "icon": "❄️",
       "alert": null
     },
     {
       "day": "Hétfő",
-      "max": 6,
+      "max": 5,
       "min": 2,
       "condition": "havas eső",
       "icon": "🌧️",
@@ -46,23 +46,23 @@
     {
       "day": "Kedd",
       "max": 2,
-      "min": -2,
+      "min": -3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Szerda",
-      "max": 2,
-      "min": -2,
+      "max": 3,
+      "min": -1,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Csütörtök",
-      "max": 5,
-      "min": -1,
+      "max": 7,
+      "min": 0,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
