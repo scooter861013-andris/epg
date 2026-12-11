@@ -2,20 +2,20 @@
   "source": "idokep.hu",
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
-  "focim": "Csapadékos, szeles idő",
-  "updated": "2026.12.11. 09:39",
-  "flow_last_run": "2026.12.11. 09:39",
+  "focim": "Szeles, frontos idő",
+  "updated": "2026.12.11. 10:09",
+  "flow_last_run": "2026.12.11. 10:09",
   "current": {
     "temperature": 3,
-    "condition": "Eső",
+    "condition": "Gyenge eső",
     "icon": "🌧️"
   },
   "forecast_7d": [
     {
       "day": "Péntek",
-      "max": 6,
+      "max": 5,
       "min": 2,
-      "condition": "havas eső",
+      "condition": "eső viharos széllel",
       "icon": "🌧️",
       "alert": null
     },
@@ -31,14 +31,14 @@
       "day": "Vasárnap",
       "max": 3,
       "min": -3,
-      "condition": "havas eső",
-      "icon": "🌧️",
+      "condition": "havazás",
+      "icon": "❄️",
       "alert": null
     },
     {
       "day": "Hétfő",
       "max": 6,
-      "min": 0,
+      "min": 2,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
