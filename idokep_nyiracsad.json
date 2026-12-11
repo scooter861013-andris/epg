@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Csapadékos, szeles idő",
-  "updated": "2026.12.11. 07:09",
-  "flow_last_run": "2026.12.11. 07:09",
+  "updated": "2026.12.11. 07:39",
+  "flow_last_run": "2026.12.11. 07:39",
   "current": {
     "temperature": 3,
-    "condition": "Gyenge eső",
-    "icon": "🌧️"
+    "condition": "Borult",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:10",
     "sunset": "15:40",
-    "is_night": true
+    "is_night": false
   }
 }
