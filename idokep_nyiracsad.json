@@ -3,8 +3,8 @@
   "location": "Nyiracsad",
   "fronthatas": "Megszűnő hidegfronti hatás",
   "focim": "Elszórtan alakulhatnak ki hózáporok",
-  "updated": "2026.12.12. 06:39",
-  "flow_last_run": "2026.12.12. 06:39",
+  "updated": "2026.12.12. 07:09",
+  "flow_last_run": "2026.12.12. 07:09",
   "current": {
     "temperature": -1,
     "condition": "Gyengén felhős",
@@ -13,8 +13,8 @@
   "forecast_7d": [
     {
       "day": "Szombat",
-      "max": 2,
-      "min": -2,
+      "max": 3,
+      "min": -1,
       "condition": "hózápor",
       "icon": "🌧️",
       "alert": null
