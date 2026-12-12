@@ -1,8 +1,8 @@
 {
   "forrás": "idokep.hu",
   "hivatkozás": "https://www.idokep.hu/horgasz",
-  "utoljára_változott_kapásindex": "2026.12.12. 14:50",
-  "utolsó_futás": "2026.12.12. 16:50",
+  "utoljára_változott_kapásindex": "2026.12.12. 18:50",
+  "utolsó_futás": "2026.12.12. 18:50",
   "nap_és_hold": {
     "napkelte": "7:22",
     "napnyugta": "15:52",
@@ -12,12 +12,6 @@
   "előrejelzés": [
     {
       "időszak": "Most",
-      "holdfázis": 1,
-      "halikonok_száma": 1,
-      "minősítés": "Rossz"
-    },
-    {
-      "időszak": "Szombat délután",
       "holdfázis": 1,
       "halikonok_száma": 1,
       "minősítés": "Rossz"
@@ -41,7 +35,7 @@
       "minősítés": "Rossz"
     },
     {
-      "időszak": "Hétfő",
+      "időszak": "Hétfő délután",
       "holdfázis": 2,
       "halikonok_száma": 1,
       "minősítés": "Rossz"
@@ -51,12 +45,18 @@
       "holdfázis": 2,
       "halikonok_száma": 1,
       "minősítés": "Rossz"
+    },
+    {
+      "időszak": "Szerda",
+      "holdfázis": 2,
+      "halikonok_száma": 1,
+      "minősítés": "Rossz"
     }
   ],
   "dragonball": {
     "sorozat": "Dragon Ball Super: Beerus",
     "utolso_resz": 9,
     "cim": "9. rész: Frieza Összecsapása",
-    "utolso_ellenorzes": "2026.12.12. 16:50"
+    "utolso_ellenorzes": "2026.12.12. 18:50"
   }
 }
