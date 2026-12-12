@@ -3,17 +3,17 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Megszűnő hidegfronti hatás",
   "focim": "Elszórtan alakulhatnak ki hózáporok",
-  "utoljára változott hőmérséklet az időképről": "2026.12.12. 08:35",
-  "flow_last_run": "2026.12.12. 08:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.12. 09:06",
+  "flow_last_run": "2026.12.12. 09:06",
   "current": {
-    "temperature": 1,
-    "condition": "Pára",
-    "icon": null
+    "temperature": 3,
+    "condition": "Gyengén felhős",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
       "day": "Szombat",
-      "max": 3,
+      "max": 5,
       "min": -1,
       "condition": "hózápor",
       "icon": "🌧️",
@@ -22,7 +22,7 @@
     {
       "day": "Vasárnap",
       "max": 5,
-      "min": -1,
+      "min": -2,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
@@ -31,22 +31,22 @@
       "day": "Hétfő",
       "max": 5,
       "min": 2,
-      "condition": "erősen felhős",
-      "icon": "☁️",
+      "condition": "havas eső",
+      "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Kedd",
       "max": 2,
-      "min": -5,
-      "condition": "erősen felhős",
+      "min": -4,
+      "condition": "gyengén felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Szerda",
       "max": 3,
-      "min": 0,
+      "min": -2,
       "condition": "pára",
       "icon": null,
       "alert": null
@@ -61,7 +61,7 @@
     },
     {
       "day": "Péntek",
-      "max": 7,
+      "max": 8,
       "min": 1,
       "condition": "pára",
       "icon": null,
