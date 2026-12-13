@@ -3,10 +3,10 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Melegfronti jellegű tünetek jelentkezhetnek",
   "focim": "Délután csapadékosra fordul az idő",
-  "utoljára változott hőmérséklet az időképről": "2026.12.13. 15:05",
-  "flow_last_run": "2026.12.13. 15:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.13. 16:05",
+  "flow_last_run": "2026.12.13. 16:05",
   "current": {
-    "temperature": 3,
+    "temperature": 2,
     "condition": "Borult",
     "icon": "☁️"
   },
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:14",
     "sunset": "15:41",
-    "is_night": false
+    "is_night": true
   }
 }
