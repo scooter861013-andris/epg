@@ -3,8 +3,8 @@
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti jellegű tünetek jelentkezhetnek",
   "focim": "Délután csapadékosra fordul az idő",
-  "updated": "2026.12.13. 02:39",
-  "flow_last_run": "2026.12.13. 02:39",
+  "updated": "2026.12.13. 03:09",
+  "flow_last_run": "2026.12.13. 03:09",
   "current": {
     "temperature": -2,
     "condition": "Erősen felhős",
@@ -30,7 +30,7 @@
     {
       "day": "Kedd",
       "max": 2,
-      "min": -5,
+      "min": -4,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
@@ -45,7 +45,7 @@
     },
     {
       "day": "Csütörtök",
-      "max": 6,
+      "max": 7,
       "min": -1,
       "condition": "erősen felhős",
       "icon": "☁️",
@@ -54,7 +54,7 @@
     {
       "day": "Péntek",
       "max": 9,
-      "min": 1,
+      "min": 2,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -62,7 +62,7 @@
     {
       "day": "Szombat",
       "max": 11,
-      "min": 3,
+      "min": 5,
       "condition": "zápor",
       "icon": "🌧️",
       "alert": null
