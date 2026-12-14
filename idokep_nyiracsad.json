@@ -1,24 +1,16 @@
 {
   "source": "idokep.hu",
   "location": "Nyiracsad",
-  "fronthatas": "Hidegfronti hatás várható",
-  "focim": "Hidegfront hoz feltámadó szelet, kevés esőt",
-  "updated": "2026.12.14. 19:39",
-  "flow_last_run": "2026.12.14. 19:39",
+  "fronthatas": "Melegfronti hatás várható",
+  "focim": "Napos kedd",
+  "updated": "2026.12.14. 20:09",
+  "flow_last_run": "2026.12.14. 20:09",
   "current": {
     "temperature": -2,
-    "condition": "Közepesen felhős",
+    "condition": "Gyengén felhős",
     "icon": "☁️"
   },
   "forecast_7d": [
-    {
-      "day": "Hétfő",
-      "max": 4,
-      "min": -3,
-      "condition": "havas eső",
-      "icon": "🌧️",
-      "alert": null
-    },
     {
       "day": "Kedd",
       "max": 1,
@@ -64,6 +56,14 @@
       "max": 14,
       "min": 6,
       "condition": "eső viharos széllel",
+      "icon": "🌧️",
+      "alert": null
+    },
+    {
+      "day": "Hétfő",
+      "max": 11,
+      "min": 7,
+      "condition": "eső",
       "icon": "🌧️",
       "alert": null
     }
