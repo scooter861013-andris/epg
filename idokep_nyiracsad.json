@@ -4,7 +4,7 @@
   "fronthatas": "Melegfronti jellegű tünetek jelentkezhetnek",
   "focim": "Hidegfront hoz feltámadó szelet, kevés esőt",
   "updated": "2026.12.14. 07:09",
-  "flow_last_run": "2026.12.14. 07:09",
+  "flow_last_run": "2026.12.14. 07:39",
   "current": {
     "temperature": 3,
     "condition": "Borult",
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:12",
     "sunset": "15:40",
-    "is_night": true
+    "is_night": false
   }
 }
