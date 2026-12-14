@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti hatás várható",
   "focim": "Napos kedd",
-  "updated": "2026.12.14. 20:39",
-  "flow_last_run": "2026.12.14. 20:39",
+  "updated": "2026.12.14. 21:09",
+  "flow_last_run": "2026.12.14. 21:09",
   "current": {
     "temperature": -2,
-    "condition": "Derült",
-    "icon": "🌙"
+    "condition": "Közepesen felhős",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -29,7 +29,7 @@
     },
     {
       "day": "Csütörtök",
-      "max": 6,
+      "max": 7,
       "min": -1,
       "condition": "pára",
       "icon": null,
@@ -54,15 +54,15 @@
     {
       "day": "Vasárnap",
       "max": 14,
-      "min": 6,
+      "min": 8,
       "condition": "eső viharos széllel",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Hétfő",
-      "max": 11,
-      "min": 7,
+      "max": 12,
+      "min": 8,
       "condition": "eső",
       "icon": "🌧️",
       "alert": null
