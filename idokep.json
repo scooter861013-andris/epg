@@ -3,18 +3,18 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Hidegfront hoz feltámadó szelet, kevés esőt",
-  "utoljára változott hőmérséklet az időképről": "2026.12.14. 08:35",
-  "flow_last_run": "2026.12.14. 08:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.14. 09:05",
+  "flow_last_run": "2026.12.14. 09:05",
   "current": {
     "temperature": 3,
-    "condition": "Borult",
-    "icon": "☁️"
+    "condition": "Gyenge eső",
+    "icon": "🌧️"
   },
   "forecast_7d": [
     {
       "day": "Hétfő",
       "max": 4,
-      "min": 2,
+      "min": 1,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
@@ -29,7 +29,7 @@
     },
     {
       "day": "Szerda",
-      "max": 3,
+      "max": 2,
       "min": -1,
       "condition": "pára",
       "icon": null,
@@ -37,24 +37,24 @@
     },
     {
       "day": "Csütörtök",
-      "max": 6,
-      "min": -2,
+      "max": 7,
+      "min": -1,
       "condition": "pára",
       "icon": null,
       "alert": null
     },
     {
       "day": "Péntek",
-      "max": 8,
-      "min": 1,
+      "max": 7,
+      "min": 0,
       "condition": "pára",
       "icon": null,
       "alert": null
     },
     {
       "day": "Szombat",
-      "max": 10,
-      "min": 4,
+      "max": 11,
+      "min": 3,
       "condition": "zápor",
       "icon": "🌧️",
       "alert": null
@@ -62,7 +62,7 @@
     {
       "day": "Vasárnap",
       "max": 13,
-      "min": 8,
+      "min": 7,
       "condition": "eső viharos széllel",
       "icon": "🌧️",
       "alert": null
