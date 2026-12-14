@@ -3,18 +3,18 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Hidegfront hoz feltámadó szelet, kevés esőt",
-  "updated": "2026.12.14. 08:39",
-  "flow_last_run": "2026.12.14. 08:39",
+  "updated": "2026.12.14. 09:09",
+  "flow_last_run": "2026.12.14. 09:09",
   "current": {
-    "temperature": 3,
-    "condition": "Borult",
-    "icon": "☁️"
+    "temperature": 4,
+    "condition": "Gyenge eső",
+    "icon": "🌧️"
   },
   "forecast_7d": [
     {
       "day": "Hétfő",
       "max": 4,
-      "min": 2,
+      "min": 1,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
@@ -29,7 +29,7 @@
     },
     {
       "day": "Szerda",
-      "max": 3,
+      "max": 2,
       "min": -2,
       "condition": "pára",
       "icon": null,
@@ -45,7 +45,7 @@
     },
     {
       "day": "Péntek",
-      "max": 8,
+      "max": 7,
       "min": 0,
       "condition": "pára",
       "icon": null,
@@ -54,7 +54,7 @@
     {
       "day": "Szombat",
       "max": 11,
-      "min": 3,
+      "min": 2,
       "condition": "zápor",
       "icon": "🌧️",
       "alert": null
