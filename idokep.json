@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Melegfronti tünetek jelentkezhetnek",
   "focim": "Felhős, borongós, helyenként nyirkos idő",
-  "utoljára változott hőmérséklet az időképről": "2026.12.16. 20:35",
-  "flow_last_run": "2026.12.16. 20:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.16. 21:05",
+  "flow_last_run": "2026.12.16. 21:05",
   "current": {
     "temperature": 0,
-    "condition": "Gyenge eső",
-    "icon": "🌧️"
+    "condition": "Köd",
+    "icon": "🌫️"
   },
   "forecast_7d": [
     {
@@ -37,7 +37,7 @@
     },
     {
       "day": "Vasárnap",
-      "max": 14,
+      "max": 13,
       "min": 4,
       "condition": "zápor",
       "icon": "🌧️",
@@ -45,7 +45,7 @@
     },
     {
       "day": "Hétfő",
-      "max": 14,
+      "max": 13,
       "min": 11,
       "condition": "eső",
       "icon": "🌧️",
@@ -54,7 +54,7 @@
     {
       "day": "Kedd",
       "max": 11,
-      "min": 8,
+      "min": 9,
       "condition": "gyenge eső",
       "icon": "🌧️",
       "alert": null
