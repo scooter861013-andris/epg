@@ -1,29 +1,21 @@
 {
   "source": "idokep.hu",
   "location": "Hajduhadhaz",
-  "fronthatas": "Melegfronti hatás várható",
-  "focim": "Néhol ónos eső eshet reggel",
-  "utoljára változott hőmérséklet az időképről": "2026.12.16. 15:35",
-  "flow_last_run": "2026.12.16. 15:35",
+  "fronthatas": "Melegfronti tünetek jelentkezhetnek",
+  "focim": "Felhős, borongós, helyenként nyirkos idő",
+  "utoljára változott hőmérséklet az időképről": "2026.12.16. 16:05",
+  "flow_last_run": "2026.12.16. 16:05",
   "current": {
     "temperature": 2,
-    "condition": "Erősen felhős",
+    "condition": "Gyengén felhős",
     "icon": "☁️"
   },
   "forecast_7d": [
     {
-      "day": "Szerda",
-      "max": 3,
-      "min": 0,
-      "condition": "borult",
-      "icon": "☁️",
-      "alert": null
-    },
-    {
       "day": "Csütörtök",
       "max": 5,
       "min": 0,
-      "condition": "borult",
+      "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
@@ -31,7 +23,7 @@
       "day": "Péntek",
       "max": 8,
       "min": 1,
-      "condition": "borult",
+      "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
@@ -39,15 +31,15 @@
       "day": "Szombat",
       "max": 10,
       "min": 2,
-      "condition": "borult",
+      "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Vasárnap",
       "max": 14,
-      "min": 8,
-      "condition": "gyenge eső",
+      "min": 4,
+      "condition": "zápor",
       "icon": "🌧️",
       "alert": null
     },
@@ -66,11 +58,19 @@
       "condition": "gyenge eső",
       "icon": "🌧️",
       "alert": null
+    },
+    {
+      "day": "Szerda",
+      "max": 8,
+      "min": 6,
+      "condition": "gyenge eső",
+      "icon": "🌧️",
+      "alert": null
     }
   ],
   "sun": {
     "sunrise": "7:16",
     "sunset": "15:42",
-    "is_night": false
+    "is_night": true
   }
 }
