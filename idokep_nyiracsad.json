@@ -3,8 +3,8 @@
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti tünetek jelentkezhetnek",
   "focim": "Felhős, borongós, helyenként nyirkos idő",
-  "updated": "2026.12.16. 20:39",
-  "flow_last_run": "2026.12.16. 20:39",
+  "updated": "2026.12.16. 21:09",
+  "flow_last_run": "2026.12.16. 21:09",
   "current": {
     "temperature": 0,
     "condition": "Köd",
@@ -29,7 +29,7 @@
     },
     {
       "day": "Szombat",
-      "max": 10,
+      "max": 9,
       "min": 2,
       "condition": "erősen felhős",
       "icon": "☁️",
@@ -46,7 +46,7 @@
     {
       "day": "Hétfő",
       "max": 14,
-      "min": 10,
+      "min": 12,
       "condition": "eső",
       "icon": "🌧️",
       "alert": null
@@ -61,7 +61,7 @@
     },
     {
       "day": "Szerda",
-      "max": 9,
+      "max": 8,
       "min": 6,
       "condition": "gyenge eső",
       "icon": "🌧️",
