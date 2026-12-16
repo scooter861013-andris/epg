@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Melegfronti hatás várható",
   "focim": "Néhol ónos eső eshet reggel",
-  "utoljára változott hőmérséklet az időképről": "2026.12.16. 08:05",
-  "flow_last_run": "2026.12.16. 08:05",
+  "utoljára változott hőmérséklet az időképről": "2026.12.16. 08:35",
+  "flow_last_run": "2026.12.16. 08:35",
   "current": {
     "temperature": 0,
-    "condition": "Szitálás",
-    "icon": null
+    "condition": "Borult",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -23,7 +23,7 @@
       "day": "Csütörtök",
       "max": 6,
       "min": -1,
-      "condition": "erősen felhős",
+      "condition": "borult",
       "icon": "☁️",
       "alert": null
     },
@@ -31,15 +31,15 @@
       "day": "Péntek",
       "max": 8,
       "min": 1,
-      "condition": "erősen felhős",
+      "condition": "borult",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Szombat",
       "max": 10,
-      "min": 1,
-      "condition": "erősen felhős",
+      "min": 3,
+      "condition": "borult",
       "icon": "☁️",
       "alert": null
     },
