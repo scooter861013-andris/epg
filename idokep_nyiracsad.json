@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti hatás várható",
   "focim": "Néhol ónos eső eshet reggel",
-  "updated": "2026.12.16. 08:39",
-  "flow_last_run": "2026.12.16. 08:39",
+  "updated": "2026.12.16. 09:09",
+  "flow_last_run": "2026.12.16. 09:09",
   "current": {
     "temperature": 0,
-    "condition": "ónos eső",
-    "icon": "🌧️"
+    "condition": "Köd",
+    "icon": "🌫️"
   },
   "forecast_7d": [
     {
@@ -37,7 +37,7 @@
     },
     {
       "day": "Szombat",
-      "max": 10,
+      "max": 9,
       "min": 2,
       "condition": "borult",
       "icon": "☁️",
@@ -53,7 +53,7 @@
     },
     {
       "day": "Hétfő",
-      "max": 12,
+      "max": 13,
       "min": 11,
       "condition": "eső",
       "icon": "🌧️",
