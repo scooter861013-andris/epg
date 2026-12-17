@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti tünetek jelentkezhetnek",
   "focim": "Felhős, borongós, helyenként nyirkos idő",
-  "updated": "2026.12.17. 18:39",
-  "flow_last_run": "2026.12.17. 19:09",
+  "updated": "2026.12.17. 19:39",
+  "flow_last_run": "2026.12.17. 19:39",
   "current": {
     "temperature": 3,
-    "condition": "Pára",
-    "icon": null
+    "condition": "Borult",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
