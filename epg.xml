@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261216">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261217">
 <channel id="AMC"><display-name>AMC</display-name></channel>
 <channel id="AXN"><display-name>AXN</display-name></channel>
 <channel id="FILM4"><display-name>Film4</display-name></channel>
@@ -16,378 +16,379 @@
 <channel id="VIASAT3"><display-name>Viasat 3</display-name></channel>
 <channel id="VIASAT6"><display-name>Viasat 6</display-name></channel>
 <channel id="VIASAT_FILM"><display-name>Viasat Film</display-name></channel>
-<programme start="20261216050000 +0000" stop="20261216050500 +0000" channel="AMC"><title lang="hu">Zoom In</title></programme>
-<programme start="20261216050500 +0000" stop="20261216054000 +0000" channel="AMC"><title lang="hu">Close Up</title></programme>
-<programme start="20261216054000 +0000" stop="20261216055000 +0000" channel="AMC"><title lang="hu">Zoom In</title></programme>
-<programme start="20261216055000 +0000" stop="20261216081500 +0000" channel="AMC"><title lang="hu">Menekülés a győzelembe</title></programme>
-<programme start="20261216081500 +0000" stop="20261216101500 +0000" channel="AMC"><title lang="hu">Spinédzserek</title></programme>
-<programme start="20261216101500 +0000" stop="20261216121500 +0000" channel="AMC"><title lang="hu">Truman show</title></programme>
-<programme start="20261216121500 +0000" stop="20261216143000 +0000" channel="AMC"><title lang="hu">Tökös tekés</title></programme>
-<programme start="20261216143000 +0000" stop="20261216163000 +0000" channel="AMC"><title lang="hu">xXx2: A következő fokozat</title></programme>
-<programme start="20261216163000 +0000" stop="20261216181000 +0000" channel="AMC"><title lang="hu">DOA: Élve vagy halva</title></programme>
-<programme start="20261216181000 +0000" stop="20261216200000 +0000" channel="AMC"><title lang="hu">Babylon A.D.</title></programme>
-<programme start="20261216200000 +0000" stop="20261216214000 +0000" channel="AMC"><title lang="hu">Ace Ventura 2. - Hív a természet</title></programme>
-<programme start="20261216214000 +0000" stop="20261216235000 +0000" channel="AMC"><title lang="hu">Mimic - A júdás faj</title></programme>
-<programme start="20261216235000 +0000" stop="20261217013000 +0000" channel="AMC"><title lang="hu">Rambo 2</title></programme>
-<programme start="20261217013000 +0000" stop="20261217030000 +0000" channel="AMC"><title lang="hu">Mobil</title></programme>
-<programme start="20261217030000 +0000" stop="20261217044000 +0000" channel="AMC"><title lang="hu">Életfogytig</title></programme>
-<programme start="20261217044000 +0000" stop="20261217045000 +0000" channel="AMC"><title lang="hu">Zoom In</title></programme>
-<programme start="20261217045000 +0000" stop="20261217052000 +0000" channel="AMC"><title lang="hu">Zoom In</title></programme>
-<programme start="20261216051500 +0000" stop="20261216060500 +0000" channel="AXN"><title lang="hu">Smallville</title></programme>
-<programme start="20261216060500 +0000" stop="20261216065000 +0000" channel="AXN"><title lang="hu">Csillagkapu: Atlantisz</title></programme>
-<programme start="20261216065000 +0000" stop="20261216075000 +0000" channel="AXN"><title lang="hu">Csillagkapu: Atlantisz</title></programme>
-<programme start="20261216075000 +0000" stop="20261216085000 +0000" channel="AXN"><title lang="hu">Csillagkapu</title></programme>
-<programme start="20261216085000 +0000" stop="20261216095000 +0000" channel="AXN"><title lang="hu">Csillagkapu</title></programme>
-<programme start="20261216095000 +0000" stop="20261216105000 +0000" channel="AXN"><title lang="hu">Psych - Dilis detektívek</title></programme>
-<programme start="20261216105000 +0000" stop="20261216115000 +0000" channel="AXN"><title lang="hu">Smallville</title></programme>
-<programme start="20261216115000 +0000" stop="20261216125000 +0000" channel="AXN"><title lang="hu">MacGyver</title></programme>
-<programme start="20261216125000 +0000" stop="20261216135000 +0000" channel="AXN"><title lang="hu">MacGyver</title></programme>
-<programme start="20261216135000 +0000" stop="20261216145000 +0000" channel="AXN"><title lang="hu">Csillagkapu: Atlantisz</title></programme>
-<programme start="20261216145000 +0000" stop="20261216155000 +0000" channel="AXN"><title lang="hu">Csillagkapu: Atlantisz</title></programme>
-<programme start="20261216155000 +0000" stop="20261216165000 +0000" channel="AXN"><title lang="hu">Csillagkapu</title></programme>
-<programme start="20261216165000 +0000" stop="20261216175000 +0000" channel="AXN"><title lang="hu">Csillagkapu</title></programme>
-<programme start="20261216175000 +0000" stop="20261216185500 +0000" channel="AXN"><title lang="hu">J.A.G. - Becsületbeli ügyek</title></programme>
-<programme start="20261216185500 +0000" stop="20261216200000 +0000" channel="AXN"><title lang="hu">J.A.G. - Becsületbeli ügyek</title></programme>
-<programme start="20261216200000 +0000" stop="20261216205500 +0000" channel="AXN"><title lang="hu">S.W.A.T. - Különleges egység</title></programme>
-<programme start="20261216205500 +0000" stop="20261216215500 +0000" channel="AXN"><title lang="hu">S.W.A.T. - Különleges egység</title></programme>
-<programme start="20261216215500 +0000" stop="20261216235000 +0000" channel="AXN"><title lang="hu">Az élet ára</title></programme>
-<programme start="20261216235000 +0000" stop="20261217004500 +0000" channel="AXN"><title lang="hu">Kaland Bt.</title></programme>
-<programme start="20261217004500 +0000" stop="20261217013000 +0000" channel="AXN"><title lang="hu">SEAL Team</title></programme>
-<programme start="20261217013000 +0000" stop="20261217021500 +0000" channel="AXN"><title lang="hu">J.A.G. - Becsületbeli ügyek</title></programme>
-<programme start="20261217021500 +0000" stop="20261217024500 +0000" channel="AXN"><title lang="hu">J.A.G. - Becsületbeli ügyek</title></programme>
-<programme start="20261216054000 +0000" stop="20261216074000 +0000" channel="FILM4"><title lang="hu">Karácsonyi szerenád</title></programme>
-<programme start="20261216074000 +0000" stop="20261216092500 +0000" channel="FILM4"><title lang="hu">Jógavarázs</title></programme>
-<programme start="20261216092500 +0000" stop="20261216112000 +0000" channel="FILM4"><title lang="hu">Szerelmi történet</title></programme>
-<programme start="20261216112000 +0000" stop="20261216133500 +0000" channel="FILM4"><title lang="hu">Ünnepi járat</title></programme>
-<programme start="20261216133500 +0000" stop="20261216153000 +0000" channel="FILM4"><title lang="hu">Hóba zárt szívek</title></programme>
-<programme start="20261216153000 +0000" stop="20261216171500 +0000" channel="FILM4"><title lang="hu">Vidéki románc</title></programme>
-<programme start="20261216171500 +0000" stop="20261216190000 +0000" channel="FILM4"><title lang="hu">Szerelem terítéken</title></programme>
-<programme start="20261216190000 +0000" stop="20261216211500 +0000" channel="FILM4"><title lang="hu">A régi ház titka</title></programme>
-<programme start="20261216211500 +0000" stop="20261216232500 +0000" channel="FILM4"><title lang="hu">Pompeji</title></programme>
-<programme start="20261216232500 +0000" stop="20261217011000 +0000" channel="FILM4"><title lang="hu">Ünnep a rivaldafényben</title></programme>
-<programme start="20261217011000 +0000" stop="20261217040000 +0000" channel="FILM4"><title lang="hu">Fülledt nyár</title></programme>
-<programme start="20261217040000 +0000" stop="20261217043000 +0000" channel="FILM4"><title lang="hu">Karácsony régi módra</title></programme>
-<programme start="20261216050000 +0000" stop="20261216053000 +0000" channel="FILMCAFE"><title lang="hu">Close Up</title></programme>
-<programme start="20261216053000 +0000" stop="20261216073000 +0000" channel="FILMCAFE"><title lang="hu">Az Ezeregy éjszaka meséi</title></programme>
-<programme start="20261216073000 +0000" stop="20261216092500 +0000" channel="FILMCAFE"><title lang="hu">Az Ezeregy éjszaka meséi</title></programme>
-<programme start="20261216092500 +0000" stop="20261216115500 +0000" channel="FILMCAFE"><title lang="hu">Fukushima</title></programme>
-<programme start="20261216115500 +0000" stop="20261216135000 +0000" channel="FILMCAFE"><title lang="hu">Alfa</title></programme>
-<programme start="20261216135000 +0000" stop="20261216155500 +0000" channel="FILMCAFE"><title lang="hu">A szerelem hullámhosszán</title></programme>
-<programme start="20261216155500 +0000" stop="20261216180000 +0000" channel="FILMCAFE"><title lang="hu">Visszatérés a kék lagúnába</title></programme>
-<programme start="20261216180000 +0000" stop="20261216200000 +0000" channel="FILMCAFE"><title lang="hu">Szárnyát vagy combját?</title></programme>
-<programme start="20261216200000 +0000" stop="20261216220500 +0000" channel="FILMCAFE"><title lang="hu">A vágyak szigete</title></programme>
-<programme start="20261216220500 +0000" stop="20261217002000 +0000" channel="FILMCAFE"><title lang="hu">Sírok között</title></programme>
-<programme start="20261217002000 +0000" stop="20261217024000 +0000" channel="FILMCAFE"><title lang="hu">Kényszerleszállás</title></programme>
-<programme start="20261217024000 +0000" stop="20261217041500 +0000" channel="FILMCAFE"><title lang="hu">Végtelen útvesztő</title></programme>
-<programme start="20261217041500 +0000" stop="20261217044000 +0000" channel="FILMCAFE"><title lang="hu">Close Up</title></programme>
-<programme start="20261217044000 +0000" stop="20261217045000 +0000" channel="FILMCAFE"><title lang="hu">Zoom In</title></programme>
-<programme start="20261217045000 +0000" stop="20261217052000 +0000" channel="FILMCAFE"><title lang="hu">Zoom In</title></programme>
-<programme start="20261216050000 +0000" stop="20261216050500 +0000" channel="FILMMANIA"><title lang="hu">Zoom In</title></programme>
-<programme start="20261216050500 +0000" stop="20261216052000 +0000" channel="FILMMANIA"><title lang="hu">Zoom In</title></programme>
-<programme start="20261216052000 +0000" stop="20261216052500 +0000" channel="FILMMANIA"><title lang="hu">Zoom In</title></programme>
-<programme start="20261216052500 +0000" stop="20261216075500 +0000" channel="FILMMANIA"><title lang="hu">Winnetou: Az utolsó csata</title></programme>
-<programme start="20261216075500 +0000" stop="20261216095000 +0000" channel="FILMMANIA"><title lang="hu">Herkules és az elveszett királyság</title></programme>
-<programme start="20261216095000 +0000" stop="20261216114500 +0000" channel="FILMMANIA"><title lang="hu">Herkules és a tűzkarika</title></programme>
-<programme start="20261216114500 +0000" stop="20261216132500 +0000" channel="FILMMANIA"><title lang="hu">A hókirálynő</title></programme>
-<programme start="20261216132500 +0000" stop="20261216151500 +0000" channel="FILMMANIA"><title lang="hu">A hókirálynő</title></programme>
-<programme start="20261216151500 +0000" stop="20261216170000 +0000" channel="FILMMANIA"><title lang="hu">A szerelem konyhája</title></programme>
-<programme start="20261216170000 +0000" stop="20261216200000 +0000" channel="FILMMANIA"><title lang="hu">A bukás - Hitler utolsó napjai</title></programme>
-<programme start="20261216200000 +0000" stop="20261216214500 +0000" channel="FILMMANIA"><title lang="hu">Titkok könyvtára - A Szent Lándzsa küldetés</title></programme>
-<programme start="20261216214500 +0000" stop="20261216232000 +0000" channel="FILMMANIA"><title lang="hu">Rossz hold</title></programme>
-<programme start="20261216232000 +0000" stop="20261217011000 +0000" channel="FILMMANIA"><title lang="hu">A rémület fészke</title></programme>
-<programme start="20261217011000 +0000" stop="20261217032000 +0000" channel="FILMMANIA"><title lang="hu">Ég és föld</title></programme>
-<programme start="20261217032000 +0000" stop="20261217045000 +0000" channel="FILMMANIA"><title lang="hu">Visszatérő levél</title></programme>
-<programme start="20261217045000 +0000" stop="20261217052000 +0000" channel="FILMMANIA"><title lang="hu">Zoom In</title></programme>
-<programme start="20261216062000 +0000" stop="20261216080000 +0000" channel="FILMPLUSSZ"><title lang="hu">Balhés nyaralás</title></programme>
-<programme start="20261216080000 +0000" stop="20261216094500 +0000" channel="FILMPLUSSZ"><title lang="hu">Utazásból bukó</title></programme>
-<programme start="20261216094500 +0000" stop="20261216121000 +0000" channel="FILMPLUSSZ"><title lang="hu">Charleston</title></programme>
-<programme start="20261216121000 +0000" stop="20261216142000 +0000" channel="FILMPLUSSZ"><title lang="hu">A Skorpiókirály 4.: Harc a hatalomért</title></programme>
-<programme start="20261216142000 +0000" stop="20261216162000 +0000" channel="FILMPLUSSZ"><title lang="hu">Behálózva</title></programme>
-<programme start="20261216162000 +0000" stop="20261216200000 +0000" channel="FILMPLUSSZ"><title lang="hu">King Kong</title></programme>
-<programme start="20261216200000 +0000" stop="20261216231500 +0000" channel="FILMPLUSSZ"><title lang="hu">Amerikai gengszter</title></programme>
-<programme start="20261216231500 +0000" stop="20261217015000 +0000" channel="FILMPLUSSZ"><title lang="hu">Atomszőke</title></programme>
-<programme start="20261217015000 +0000" stop="20261217045000 +0000" channel="FILMPLUSSZ"><title lang="hu">Éld túl az éjjelt!</title></programme>
-<programme start="20261217045000 +0000" stop="20261217052000 +0000" channel="FILMPLUSSZ"><title lang="hu">Rabló-pandúr</title></programme>
-<programme start="20261216054000 +0000" stop="20261216081000 +0000" channel="MOZIPLUSZ"><title lang="hu">Az ügyfél</title></programme>
-<programme start="20261216081000 +0000" stop="20261216104000 +0000" channel="MOZIPLUSZ"><title lang="hu">Féktelenül 2 - Teljes gőzzel</title></programme>
-<programme start="20261216104000 +0000" stop="20261216124000 +0000" channel="MOZIPLUSZ"><title lang="hu">Lara Croft - Tomb Raider</title></programme>
-<programme start="20261216124000 +0000" stop="20261216151500 +0000" channel="MOZIPLUSZ"><title lang="hu">Tűzparancs</title></programme>
-<programme start="20261216151500 +0000" stop="20261216175000 +0000" channel="MOZIPLUSZ"><title lang="hu">Jurassic Park</title></programme>
-<programme start="20261216175000 +0000" stop="20261216200000 +0000" channel="MOZIPLUSZ"><title lang="hu">Túl mindenen</title></programme>
-<programme start="20261216200000 +0000" stop="20261216220000 +0000" channel="MOZIPLUSZ"><title lang="hu">John Wick</title></programme>
-<programme start="20261216220000 +0000" stop="20261216235000 +0000" channel="MOZIPLUSZ"><title lang="hu">A sárkány bosszúja</title></programme>
-<programme start="20261216235000 +0000" stop="20261217013500 +0000" channel="MOZIPLUSZ"><title lang="hu">Börtönregény</title></programme>
-<programme start="20261217013500 +0000" stop="20261217031000 +0000" channel="MOZIPLUSZ"><title lang="hu">Visszafejtés</title></programme>
-<programme start="20261217031000 +0000" stop="20261217034000 +0000" channel="MOZIPLUSZ"><title lang="hu">Robotzsaru</title></programme>
-<programme start="20261216053000 +0000" stop="20261216093000 +0000" channel="MOZIVERZUM"><title lang="hu">A Gyűrűk Ura: A király visszatér</title></programme>
-<programme start="20261216093000 +0000" stop="20261216121000 +0000" channel="MOZIVERZUM"><title lang="hu">Creed II.</title></programme>
-<programme start="20261216121000 +0000" stop="20261216151000 +0000" channel="MOZIVERZUM"><title lang="hu">Wonder Woman 1984</title></programme>
-<programme start="20261216151000 +0000" stop="20261216173000 +0000" channel="MOZIVERZUM"><title lang="hu">Ilyen az élet</title></programme>
-<programme start="20261216173000 +0000" stop="20261216200000 +0000" channel="MOZIVERZUM"><title lang="hu">Warcraft: A kezdetek</title></programme>
-<programme start="20261216200000 +0000" stop="20261216222000 +0000" channel="MOZIVERZUM"><title lang="hu">Penge 2</title></programme>
-<programme start="20261216222000 +0000" stop="20261217003500 +0000" channel="MOZIVERZUM"><title lang="hu">Démonok között</title></programme>
-<programme start="20261217003500 +0000" stop="20261217021500 +0000" channel="MOZIVERZUM"><title lang="hu">Az Álmosvölgy legendája</title></programme>
-<programme start="20261217021500 +0000" stop="20261217041000 +0000" channel="MOZIVERZUM"><title lang="hu">Invázió</title></programme>
-<programme start="20261217041000 +0000" stop="20261217045500 +0000" channel="MOZIVERZUM"><title lang="hu">Volt egyszer egy képregény</title></programme>
-<programme start="20261217045500 +0000" stop="20261217052500 +0000" channel="MOZIVERZUM"><title lang="hu">Időről időre</title></programme>
-<programme start="20261216050000 +0000" stop="20261216052000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216052000 +0000" stop="20261216054500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216054500 +0000" stop="20261216061000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216061000 +0000" stop="20261216063000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216063000 +0000" stop="20261216065000 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
-<programme start="20261216065000 +0000" stop="20261216072500 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
-<programme start="20261216072500 +0000" stop="20261216074000 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261216074000 +0000" stop="20261216080500 +0000" channel="NICKELODEON"><title lang="hu">A Marsupilamik</title></programme>
-<programme start="20261216080500 +0000" stop="20261216083000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216083000 +0000" stop="20261216085000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216085000 +0000" stop="20261216090000 +0000" channel="NICKELODEON"><title lang="hu">Spongyabob Kockanadrág</title></programme>
-<programme start="20261216090000 +0000" stop="20261216093000 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261216093000 +0000" stop="20261216095000 +0000" channel="NICKELODEON"><title lang="hu">A Thunderman-család: Beépített küldetés</title></programme>
-<programme start="20261216095000 +0000" stop="20261216101500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Osztag</title></programme>
-<programme start="20261216101500 +0000" stop="20261216103500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Henry</title></programme>
-<programme start="20261216103500 +0000" stop="20261216110000 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Henry</title></programme>
-<programme start="20261216110000 +0000" stop="20261216112000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216112000 +0000" stop="20261216114500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216114500 +0000" stop="20261216121000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216121000 +0000" stop="20261216125500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216125500 +0000" stop="20261216131500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261216131500 +0000" stop="20261216134000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216134000 +0000" stop="20261216135500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216135500 +0000" stop="20261216141500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216141500 +0000" stop="20261216144000 +0000" channel="NICKELODEON"><title lang="hu">A Marsupilamik</title></programme>
-<programme start="20261216144000 +0000" stop="20261216153000 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
-<programme start="20261216153000 +0000" stop="20261216155000 +0000" channel="NICKELODEON"><title lang="hu">SpongeBob SquarePants</title></programme>
-<programme start="20261216155000 +0000" stop="20261216160000 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261216160000 +0000" stop="20261216162500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216162500 +0000" stop="20261216165000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216165000 +0000" stop="20261216170000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216170000 +0000" stop="20261216172500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Henry</title></programme>
-<programme start="20261216172500 +0000" stop="20261216175000 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Henry</title></programme>
-<programme start="20261216175000 +0000" stop="20261216181500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Osztag</title></programme>
-<programme start="20261216181500 +0000" stop="20261216183500 +0000" channel="NICKELODEON"><title lang="hu">A Thunderman-család: Beépített küldetés</title></programme>
-<programme start="20261216183500 +0000" stop="20261216190000 +0000" channel="NICKELODEON"><title lang="hu">Sadie és Lay Lay kalandjai</title></programme>
-<programme start="20261216190000 +0000" stop="20261216192500 +0000" channel="NICKELODEON"><title lang="hu">iCarly</title></programme>
-<programme start="20261216192500 +0000" stop="20261216195000 +0000" channel="NICKELODEON"><title lang="hu">iCarly</title></programme>
-<programme start="20261216195000 +0000" stop="20261216201500 +0000" channel="NICKELODEON"><title lang="hu">V, mint Viktória</title></programme>
-<programme start="20261216201500 +0000" stop="20261216204000 +0000" channel="NICKELODEON"><title lang="hu">Sam és Cat</title></programme>
-<programme start="20261216204000 +0000" stop="20261216210000 +0000" channel="NICKELODEON"><title lang="hu">Mesék a Tini Nindzsa Teknőcökről</title></programme>
-<programme start="20261216210000 +0000" stop="20261216212500 +0000" channel="NICKELODEON"><title lang="hu">Mesék a Tini Nindzsa Teknőcökről</title></programme>
-<programme start="20261216212500 +0000" stop="20261216214500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261216214500 +0000" stop="20261216221000 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261216221000 +0000" stop="20261216223500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261216223500 +0000" stop="20261216225500 +0000" channel="NICKELODEON"><title lang="hu">A Marsupilamik</title></programme>
-<programme start="20261216225500 +0000" stop="20261216232000 +0000" channel="NICKELODEON"><title lang="hu">A Marsupilamik</title></programme>
-<programme start="20261216232000 +0000" stop="20261216234500 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
-<programme start="20261216234500 +0000" stop="20261217000500 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
-<programme start="20261217000500 +0000" stop="20261217002000 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
-<programme start="20261217002000 +0000" stop="20261217004500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261217004500 +0000" stop="20261217011000 +0000" channel="NICKELODEON"><title lang="hu">A Thunderman-család: Beépített küldetés</title></programme>
-<programme start="20261217011000 +0000" stop="20261217013000 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Osztag</title></programme>
-<programme start="20261217013000 +0000" stop="20261217015500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Henry</title></programme>
-<programme start="20261217015500 +0000" stop="20261217022000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261217022000 +0000" stop="20261217024500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261217024500 +0000" stop="20261217030000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261217030000 +0000" stop="20261217032500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261217032500 +0000" stop="20261217034500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261217034500 +0000" stop="20261217040000 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
-<programme start="20261217040000 +0000" stop="20261217042000 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
-<programme start="20261217042000 +0000" stop="20261217043500 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
-<programme start="20261217043500 +0000" stop="20261217045500 +0000" channel="NICKELODEON"><title lang="hu">A Marsupilamik</title></programme>
-<programme start="20261217045500 +0000" stop="20261217052500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
-<programme start="20261216050000 +0000" stop="20261216053000 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
-<programme start="20261216053000 +0000" stop="20261216060000 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
-<programme start="20261216060000 +0000" stop="20261216063000 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
-<programme start="20261216063000 +0000" stop="20261216070000 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
-<programme start="20261216070000 +0000" stop="20261216073000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
-<programme start="20261216073000 +0000" stop="20261216080000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
-<programme start="20261216080000 +0000" stop="20261216083000 +0000" channel="OZONETV"><title lang="hu">Egészség Áruház</title></programme>
-<programme start="20261216083000 +0000" stop="20261216090000 +0000" channel="OZONETV"><title lang="hu">Teleproshop</title></programme>
-<programme start="20261216090000 +0000" stop="20261216110000 +0000" channel="OZONETV"><title lang="hu">Mediashop</title></programme>
-<programme start="20261216110000 +0000" stop="20261216113000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
-<programme start="20261216113000 +0000" stop="20261216120000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
-<programme start="20261216120000 +0000" stop="20261216123000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
-<programme start="20261216123000 +0000" stop="20261216130000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
-<programme start="20261216130000 +0000" stop="20261216133000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
-<programme start="20261216133000 +0000" stop="20261216140000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
-<programme start="20261216140000 +0000" stop="20261216143000 +0000" channel="OZONETV"><title lang="hu">Zálogcsillagok</title></programme>
-<programme start="20261216143000 +0000" stop="20261216150000 +0000" channel="OZONETV"><title lang="hu">Zálogcsillagok</title></programme>
-<programme start="20261216150000 +0000" stop="20261216153000 +0000" channel="OZONETV"><title lang="hu">Zálogkirályok</title></programme>
-<programme start="20261216153000 +0000" stop="20261216160000 +0000" channel="OZONETV"><title lang="hu">Zálogkirályok</title></programme>
-<programme start="20261216160000 +0000" stop="20261216170000 +0000" channel="OZONETV"><title lang="hu">Tűzben edzett</title></programme>
-<programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="OZONETV"><title lang="hu">Tűzben edzett</title></programme>
-<programme start="20261216180000 +0000" stop="20261216190000 +0000" channel="OZONETV"><title lang="hu">Tűzben edzett</title></programme>
-<programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
-<programme start="20261216193000 +0000" stop="20261216200000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
-<programme start="20261216200000 +0000" stop="20261216203000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
-<programme start="20261216203000 +0000" stop="20261216210000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
-<programme start="20261216210000 +0000" stop="20261216213000 +0000" channel="OZONETV"><title lang="hu">Texasi raktárvadászok</title></programme>
-<programme start="20261216213000 +0000" stop="20261216220000 +0000" channel="OZONETV"><title lang="hu">Texasi raktárvadászok</title></programme>
-<programme start="20261216220000 +0000" stop="20261216230000 +0000" channel="OZONETV"><title lang="hu">Tűzben edzett</title></programme>
-<programme start="20261216230000 +0000" stop="20261216233000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
-<programme start="20261216233000 +0000" stop="20261217000000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
-<programme start="20261217000000 +0000" stop="20261217003000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
-<programme start="20261217003000 +0000" stop="20261217010000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
-<programme start="20261217010000 +0000" stop="20261217012000 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
-<programme start="20261217012000 +0000" stop="20261217014500 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
-<programme start="20261217014500 +0000" stop="20261217023000 +0000" channel="OZONETV"><title lang="hu">SportVerda Electric</title></programme>
-<programme start="20261217023000 +0000" stop="20261217031500 +0000" channel="OZONETV"><title lang="hu">SportVerda Electric</title></programme>
-<programme start="20261217031500 +0000" stop="20261217033500 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
-<programme start="20261217033500 +0000" stop="20261217040000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
-<programme start="20261217040000 +0000" stop="20261217043000 +0000" channel="OZONETV"><title lang="hu">Teleproshop</title></programme>
-<programme start="20261216040000 +0000" stop="20261216050000 +0000" channel="RTL"><title lang="hu">Csoda Manhattanben</title></programme>
-<programme start="20261216050000 +0000" stop="20261216082500 +0000" channel="RTL"><title lang="hu">Reggeli</title></programme>
-<programme start="20261216082500 +0000" stop="20261216093000 +0000" channel="RTL"><title lang="hu">Született feleségek</title></programme>
-<programme start="20261216093000 +0000" stop="20261216100500 +0000" channel="RTL"><title lang="hu">Teleshop</title></programme>
-<programme start="20261216100500 +0000" stop="20261216110500 +0000" channel="RTL"><title lang="hu">Magnum</title></programme>
-<programme start="20261216110500 +0000" stop="20261216113000 +0000" channel="RTL"><title lang="hu">Panelhősök</title></programme>
-<programme start="20261216113000 +0000" stop="20261216120000 +0000" channel="RTL"><title lang="hu">Panelhősök</title></programme>
-<programme start="20261216120000 +0000" stop="20261216123500 +0000" channel="RTL"><title lang="hu">RTL Híradó 1 órakor</title></programme>
-<programme start="20261216123500 +0000" stop="20261216135000 +0000" channel="RTL"><title lang="hu">Murdoch nyomozó rejtélyei</title></programme>
-<programme start="20261216135000 +0000" stop="20261216143000 +0000" channel="RTL"><title lang="hu">Barátok közt</title></programme>
-<programme start="20261216143000 +0000" stop="20261216153000 +0000" channel="RTL"><title lang="hu">Magnum</title></programme>
-<programme start="20261216153000 +0000" stop="20261216170000 +0000" channel="RTL"><title lang="hu">Pokoli rokonok</title></programme>
-<programme start="20261216170000 +0000" stop="20261216175500 +0000" channel="RTL"><title lang="hu">RTL Híradó - Esti kiadás</title></programme>
-<programme start="20261216175500 +0000" stop="20261216190500 +0000" channel="RTL"><title lang="hu">Fókusz</title></programme>
-<programme start="20261216190500 +0000" stop="20261216193500 +0000" channel="RTL"><title lang="hu">Panelhősök</title></programme>
-<programme start="20261216193500 +0000" stop="20261216200000 +0000" channel="RTL"><title lang="hu">Panelhősök</title></programme>
-<programme start="20261216200000 +0000" stop="20261216212000 +0000" channel="RTL"><title lang="hu">A mi kis falunk</title></programme>
-<programme start="20261216212000 +0000" stop="20261216215500 +0000" channel="RTL"><title lang="hu">RTL Híradó - Késő esti kiadás</title></programme>
-<programme start="20261216215500 +0000" stop="20261216231500 +0000" channel="RTL"><title lang="hu">Heti Hetes</title></programme>
-<programme start="20261216231500 +0000" stop="20261217002500 +0000" channel="RTL"><title lang="hu">Szokások hálójában</title></programme>
-<programme start="20261217002500 +0000" stop="20261217014000 +0000" channel="RTL"><title lang="hu">Szokások hálójában</title></programme>
-<programme start="20261217014000 +0000" stop="20261217022000 +0000" channel="RTL"><title lang="hu">Mozaik</title></programme>
-<programme start="20261217022000 +0000" stop="20261217033000 +0000" channel="RTL"><title lang="hu">Sisi</title></programme>
-<programme start="20261217033000 +0000" stop="20261217040000 +0000" channel="RTL"><title lang="hu">Teleshop</title></programme>
-<programme start="20261216062000 +0000" stop="20261216081000 +0000" channel="RTL_HAROM"><title lang="hu">Lányok pórázon</title></programme>
-<programme start="20261216081000 +0000" stop="20261216095000 +0000" channel="RTL_HAROM"><title lang="hu">Heves jeges</title></programme>
-<programme start="20261216095000 +0000" stop="20261216114500 +0000" channel="RTL_HAROM"><title lang="hu">Bill és Ted zseniális kalandja</title></programme>
-<programme start="20261216114500 +0000" stop="20261216140000 +0000" channel="RTL_HAROM"><title lang="hu">Tükröm, tükröm</title></programme>
-<programme start="20261216140000 +0000" stop="20261216155500 +0000" channel="RTL_HAROM"><title lang="hu">Mézengúz</title></programme>
-<programme start="20261216155500 +0000" stop="20261216175500 +0000" channel="RTL_HAROM"><title lang="hu">Sárkányszív</title></programme>
-<programme start="20261216175500 +0000" stop="20261216200000 +0000" channel="RTL_HAROM"><title lang="hu">A Skorpiókirály 3. - Harc a megváltásért</title></programme>
-<programme start="20261216200000 +0000" stop="20261216221000 +0000" channel="RTL_HAROM"><title lang="hu">A tai chi harcosa</title></programme>
-<programme start="20261216221000 +0000" stop="20261217001000 +0000" channel="RTL_HAROM"><title lang="hu">Tökéletes célpont</title></programme>
-<programme start="20261217001000 +0000" stop="20261217042000 +0000" channel="RTL_HAROM"><title lang="hu">Az adósság</title></programme>
-<programme start="20261217042000 +0000" stop="20261217045000 +0000" channel="RTL_HAROM"><title lang="hu">A hívatlan vendég</title></programme>
-<programme start="20261216043000 +0000" stop="20261216052500 +0000" channel="SUPERTV2"><title lang="hu">Veled is megtörténhet</title></programme>
-<programme start="20261216052500 +0000" stop="20261216062500 +0000" channel="SUPERTV2"><title lang="hu">Magánnyomozók</title></programme>
-<programme start="20261216062500 +0000" stop="20261216073500 +0000" channel="SUPERTV2"><title lang="hu">Magánnyomozók</title></programme>
-<programme start="20261216073500 +0000" stop="20261216074500 +0000" channel="SUPERTV2"><title lang="hu">Több mint TestŐr</title></programme>
-<programme start="20261216074500 +0000" stop="20261216082500 +0000" channel="SUPERTV2"><title lang="hu">STV2 Híradó reggel</title></programme>
-<programme start="20261216082500 +0000" stop="20261216090000 +0000" channel="SUPERTV2"><title lang="hu">Csapdába csalva</title></programme>
-<programme start="20261216090000 +0000" stop="20261216093000 +0000" channel="SUPERTV2"><title lang="hu">Csapdába csalva</title></programme>
-<programme start="20261216093000 +0000" stop="20261216104000 +0000" channel="SUPERTV2"><title lang="hu">Családi titkok</title></programme>
-<programme start="20261216104000 +0000" stop="20261216114500 +0000" channel="SUPERTV2"><title lang="hu">Családi titkok</title></programme>
-<programme start="20261216114500 +0000" stop="20261216125000 +0000" channel="SUPERTV2"><title lang="hu">Családi titkok</title></programme>
-<programme start="20261216125000 +0000" stop="20261216135000 +0000" channel="SUPERTV2"><title lang="hu">Magánnyomozók</title></programme>
-<programme start="20261216135000 +0000" stop="20261216145500 +0000" channel="SUPERTV2"><title lang="hu">Magánnyomozók</title></programme>
-<programme start="20261216145500 +0000" stop="20261216162000 +0000" channel="SUPERTV2"><title lang="hu">Hal a tortán</title></programme>
-<programme start="20261216162000 +0000" stop="20261216180000 +0000" channel="SUPERTV2"><title lang="hu">Kincsvadászok</title></programme>
-<programme start="20261216180000 +0000" stop="20261216190000 +0000" channel="SUPERTV2"><title lang="hu">Újratervezés</title></programme>
-<programme start="20261216190000 +0000" stop="20261216201500 +0000" channel="SUPERTV2"><title lang="hu">Hal a tortán</title></programme>
-<programme start="20261216201500 +0000" stop="20261216215000 +0000" channel="SUPERTV2"><title lang="hu">Séfek séfe</title></programme>
-<programme start="20261216215000 +0000" stop="20261216235500 +0000" channel="SUPERTV2"><title lang="hu">Násznaposok</title></programme>
-<programme start="20261216235500 +0000" stop="20261217014500 +0000" channel="SUPERTV2"><title lang="hu">48 óra</title></programme>
-<programme start="20261217014500 +0000" stop="20261217024000 +0000" channel="SUPERTV2"><title lang="hu">Magánnyomozók</title></programme>
-<programme start="20261217024000 +0000" stop="20261217033000 +0000" channel="SUPERTV2"><title lang="hu">Veled is megtörténhet</title></programme>
-<programme start="20261217033000 +0000" stop="20261217040000 +0000" channel="SUPERTV2"><title lang="hu">Csapdába csalva</title></programme>
-<programme start="20261217040000 +0000" stop="20261217043000 +0000" channel="SUPERTV2"><title lang="hu">Csapdába csalva</title></programme>
-<programme start="20261216042000 +0000" stop="20261216051500 +0000" channel="TV2"><title lang="hu">Családi titkok</title></programme>
-<programme start="20261216051500 +0000" stop="20261216074500 +0000" channel="TV2"><title lang="hu">Mokka</title></programme>
-<programme start="20261216074500 +0000" stop="20261216084000 +0000" channel="TV2"><title lang="hu">Mokkacino</title></programme>
-<programme start="20261216084000 +0000" stop="20261216102000 +0000" channel="TV2"><title lang="hu">TELESHOP</title></programme>
-<programme start="20261216102000 +0000" stop="20261216110000 +0000" channel="TV2"><title lang="hu">Csapdába csalva</title></programme>
-<programme start="20261216110000 +0000" stop="20261216113000 +0000" channel="TV2"><title lang="hu">TV2 Híradó</title></programme>
-<programme start="20261216113000 +0000" stop="20261216123000 +0000" channel="TV2"><title lang="hu">Walker, a texasi kopó</title></programme>
-<programme start="20261216123000 +0000" stop="20261216133500 +0000" channel="TV2"><title lang="hu">Walker, a texasi kopó</title></programme>
-<programme start="20261216133500 +0000" stop="20261216144000 +0000" channel="TV2"><title lang="hu">Az élet ajándéka</title></programme>
-<programme start="20261216144000 +0000" stop="20261216154500 +0000" channel="TV2"><title lang="hu">Egy éjszaka meséje</title></programme>
-<programme start="20261216154500 +0000" stop="20261216170000 +0000" channel="TV2"><title lang="hu">Az örökös</title></programme>
-<programme start="20261216170000 +0000" stop="20261216174500 +0000" channel="TV2"><title lang="hu">TV2 Híradó</title></programme>
-<programme start="20261216174500 +0000" stop="20261216190000 +0000" channel="TV2"><title lang="hu">Aktív</title></programme>
-<programme start="20261216190000 +0000" stop="20261216203500 +0000" channel="TV2"><title lang="hu">Kincsvadászok</title></programme>
-<programme start="20261216203500 +0000" stop="20261216214000 +0000" channel="TV2"><title lang="hu">Újratervezés</title></programme>
-<programme start="20261216214000 +0000" stop="20261216225500 +0000" channel="TV2"><title lang="hu">Casa Grande</title></programme>
-<programme start="20261216225500 +0000" stop="20261216235500 +0000" channel="TV2"><title lang="hu">NCIS</title></programme>
-<programme start="20261216235500 +0000" stop="20261217005500 +0000" channel="TV2"><title lang="hu">NCIS</title></programme>
-<programme start="20261217005500 +0000" stop="20261217013500 +0000" channel="TV2"><title lang="hu">NCIS: Sydney</title></programme>
-<programme start="20261217013500 +0000" stop="20261217021500 +0000" channel="TV2"><title lang="hu">NCIS: Sydney</title></programme>
-<programme start="20261217021500 +0000" stop="20261217023500 +0000" channel="TV2"><title lang="hu">Georgie és Mandy első házassága</title></programme>
-<programme start="20261217023500 +0000" stop="20261217025000 +0000" channel="TV2"><title lang="hu">Georgie és Mandy első házassága</title></programme>
-<programme start="20261217025000 +0000" stop="20261217031000 +0000" channel="TV2"><title lang="hu">Georgie és Mandy első házassága</title></programme>
-<programme start="20261217031000 +0000" stop="20261217035500 +0000" channel="TV2"><title lang="hu">Kedvenceink Kedvencei</title></programme>
-<programme start="20261217035500 +0000" stop="20261217042500 +0000" channel="TV2"><title lang="hu">Változnak az idők - Dred Bíró Zsolt műsora</title></programme>
-<programme start="20261216051500 +0000" stop="20261216060500 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
-<programme start="20261216060500 +0000" stop="20261216065000 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
-<programme start="20261216065000 +0000" stop="20261216075000 +0000" channel="VIASAT3"><title lang="hu">A Grace klinika</title></programme>
-<programme start="20261216075000 +0000" stop="20261216085000 +0000" channel="VIASAT3"><title lang="hu">A Grace klinika</title></programme>
-<programme start="20261216085000 +0000" stop="20261216095000 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
-<programme start="20261216095000 +0000" stop="20261216105000 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
-<programme start="20261216105000 +0000" stop="20261216115500 +0000" channel="VIASAT3"><title lang="hu">Beverly Hills 90210</title></programme>
-<programme start="20261216115500 +0000" stop="20261216125500 +0000" channel="VIASAT3"><title lang="hu">Beverly Hills 90210</title></programme>
-<programme start="20261216125500 +0000" stop="20261216140000 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
-<programme start="20261216140000 +0000" stop="20261216150000 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
-<programme start="20261216150000 +0000" stop="20261216160000 +0000" channel="VIASAT3"><title lang="hu">Doktor Murphy</title></programme>
-<programme start="20261216160000 +0000" stop="20261216170000 +0000" channel="VIASAT3"><title lang="hu">A Grace klinika</title></programme>
-<programme start="20261216170000 +0000" stop="20261216180000 +0000" channel="VIASAT3"><title lang="hu">A Grace klinika</title></programme>
-<programme start="20261216180000 +0000" stop="20261216190000 +0000" channel="VIASAT3"><title lang="hu">Az újonc</title></programme>
-<programme start="20261216190000 +0000" stop="20261216200000 +0000" channel="VIASAT3"><title lang="hu">Az újonc</title></programme>
-<programme start="20261216200000 +0000" stop="20261216211000 +0000" channel="VIASAT3"><title lang="hu">Lucifer</title></programme>
-<programme start="20261216211000 +0000" stop="20261216222000 +0000" channel="VIASAT3"><title lang="hu">Lucifer</title></programme>
-<programme start="20261216222000 +0000" stop="20261216231500 +0000" channel="VIASAT3"><title lang="hu">Kés/alatt</title></programme>
-<programme start="20261216231500 +0000" stop="20261217001000 +0000" channel="VIASAT3"><title lang="hu">Az újonc</title></programme>
-<programme start="20261217001000 +0000" stop="20261217010000 +0000" channel="VIASAT3"><title lang="hu">Az újonc</title></programme>
-<programme start="20261217010000 +0000" stop="20261217015500 +0000" channel="VIASAT3"><title lang="hu">Lucifer</title></programme>
-<programme start="20261217015500 +0000" stop="20261217024500 +0000" channel="VIASAT3"><title lang="hu">Lucifer</title></programme>
-<programme start="20261217024500 +0000" stop="20261217033000 +0000" channel="VIASAT3"><title lang="hu">Kés/alatt</title></programme>
-<programme start="20261217033000 +0000" stop="20261217040000 +0000" channel="VIASAT3"><title lang="hu">A Grace klinika</title></programme>
-<programme start="20261216050500 +0000" stop="20261216053500 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
-<programme start="20261216053500 +0000" stop="20261216060000 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
-<programme start="20261216060000 +0000" stop="20261216062000 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
-<programme start="20261216062000 +0000" stop="20261216064500 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
-<programme start="20261216064500 +0000" stop="20261216071500 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
-<programme start="20261216071500 +0000" stop="20261216082000 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
-<programme start="20261216082000 +0000" stop="20261216092500 +0000" channel="VIASAT6"><title lang="hu">Duma Aktuál</title></programme>
-<programme start="20261216092500 +0000" stop="20261216102500 +0000" channel="VIASAT6"><title lang="hu">Duma Aktuál</title></programme>
-<programme start="20261216102500 +0000" stop="20261216113000 +0000" channel="VIASAT6"><title lang="hu">KAPóra</title></programme>
-<programme start="20261216113000 +0000" stop="20261216123000 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
-<programme start="20261216123000 +0000" stop="20261216133500 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
-<programme start="20261216133500 +0000" stop="20261216144000 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
-<programme start="20261216144000 +0000" stop="20261216161500 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
-<programme start="20261216161500 +0000" stop="20261216171000 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
-<programme start="20261216171000 +0000" stop="20261216180500 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
-<programme start="20261216180500 +0000" stop="20261216193000 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
-<programme start="20261216193000 +0000" stop="20261216210000 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
-<programme start="20261216210000 +0000" stop="20261216213000 +0000" channel="VIASAT6"><title lang="hu">SOUTH PARK XVII.</title></programme>
-<programme start="20261216213000 +0000" stop="20261216220000 +0000" channel="VIASAT6"><title lang="hu">SOUTH PARK XVII.</title></programme>
-<programme start="20261216220000 +0000" stop="20261216223000 +0000" channel="VIASAT6"><title lang="hu">SOUTH PARK XVII.</title></programme>
-<programme start="20261216223000 +0000" stop="20261216230000 +0000" channel="VIASAT6"><title lang="hu">SOUTH PARK XVIII.</title></programme>
-<programme start="20261216230000 +0000" stop="20261216233000 +0000" channel="VIASAT6"><title lang="hu">SOUTH PARK XVIII.</title></programme>
-<programme start="20261216233000 +0000" stop="20261217003500 +0000" channel="VIASAT6"><title lang="hu">Duma Aktuál</title></programme>
-<programme start="20261217003500 +0000" stop="20261217010000 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
-<programme start="20261217010000 +0000" stop="20261217012500 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
-<programme start="20261217012500 +0000" stop="20261217014500 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
-<programme start="20261217014500 +0000" stop="20261217021500 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
-<programme start="20261216051500 +0000" stop="20261216060500 +0000" channel="VIASAT_FILM"><title lang="hu">Elkaptam a gyilkost</title></programme>
-<programme start="20261216060500 +0000" stop="20261216065000 +0000" channel="VIASAT_FILM"><title lang="hu">Szerelmem a gyilkosom</title></programme>
-<programme start="20261216065000 +0000" stop="20261216075500 +0000" channel="VIASAT_FILM"><title lang="hu">A világ legveszélyesebb rabjai</title></programme>
-<programme start="20261216075500 +0000" stop="20261216085500 +0000" channel="VIASAT_FILM"><title lang="hu">Gyilkos fordulat</title></programme>
-<programme start="20261216085500 +0000" stop="20261216092000 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
-<programme start="20261216092000 +0000" stop="20261216095500 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
-<programme start="20261216095500 +0000" stop="20261216105500 +0000" channel="VIASAT_FILM"><title lang="hu">A világ legveszélyesebb rabjai</title></programme>
-<programme start="20261216105500 +0000" stop="20261216120000 +0000" channel="VIASAT_FILM"><title lang="hu">Gyilkos ösztönök</title></programme>
-<programme start="20261216120000 +0000" stop="20261216122500 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
-<programme start="20261216122500 +0000" stop="20261216130000 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
-<programme start="20261216130000 +0000" stop="20261216140500 +0000" channel="VIASAT_FILM"><title lang="hu">A világ leggonoszabb gyilkosai</title></programme>
-<programme start="20261216140500 +0000" stop="20261216151000 +0000" channel="VIASAT_FILM"><title lang="hu">Elkaptam a gyilkost</title></programme>
-<programme start="20261216151000 +0000" stop="20261216161000 +0000" channel="VIASAT_FILM"><title lang="hu">Szerelmem a gyilkosom</title></programme>
-<programme start="20261216161000 +0000" stop="20261216170500 +0000" channel="VIASAT_FILM"><title lang="hu">Gyilkos fordulat</title></programme>
-<programme start="20261216170500 +0000" stop="20261216175500 +0000" channel="VIASAT_FILM"><title lang="hu">Gyilkos ösztönök</title></programme>
-<programme start="20261216175500 +0000" stop="20261216190000 +0000" channel="VIASAT_FILM"><title lang="hu">A világ legveszélyesebb rabjai</title></programme>
-<programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
-<programme start="20261216193000 +0000" stop="20261216200500 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
-<programme start="20261216200500 +0000" stop="20261216211000 +0000" channel="VIASAT_FILM"><title lang="hu">A világ leggonoszabb gyilkosai</title></programme>
-<programme start="20261216211000 +0000" stop="20261216235000 +0000" channel="VIASAT_FILM"><title lang="hu">Jobs - Gondolkozz másképp</title></programme>
-<programme start="20261216235000 +0000" stop="20261217015500 +0000" channel="VIASAT_FILM"><title lang="hu">Szarvak</title></programme>
-<programme start="20261217015500 +0000" stop="20261217022500 +0000" channel="VIASAT_FILM"><title lang="hu">Gyilkos fordulat</title></programme>
+<programme start="20261217050000 +0000" stop="20261217050500 +0000" channel="AMC"><title lang="hu">Zoom In</title></programme>
+<programme start="20261217050500 +0000" stop="20261217051500 +0000" channel="AMC"><title lang="hu">Zoom In</title></programme>
+<programme start="20261217051500 +0000" stop="20261217052500 +0000" channel="AMC"><title lang="hu">Zoom In</title></programme>
+<programme start="20261217052500 +0000" stop="20261217075500 +0000" channel="AMC"><title lang="hu">Mona Lisa mosolya</title></programme>
+<programme start="20261217075500 +0000" stop="20261217095000 +0000" channel="AMC"><title lang="hu">Velem vagy nélküled</title></programme>
+<programme start="20261217095000 +0000" stop="20261217115500 +0000" channel="AMC"><title lang="hu">Golyóálló szerzetes</title></programme>
+<programme start="20261217115500 +0000" stop="20261217140000 +0000" channel="AMC"><title lang="hu">Szellemirtók 2</title></programme>
+<programme start="20261217140000 +0000" stop="20261217155500 +0000" channel="AMC"><title lang="hu">A titkok könyvtára 2. - A visszatérés Salamon kincséhez</title></programme>
+<programme start="20261217155500 +0000" stop="20261217174000 +0000" channel="AMC"><title lang="hu">Pofa be!</title></programme>
+<programme start="20261217174000 +0000" stop="20261217200000 +0000" channel="AMC"><title lang="hu">Piedone Afrikában</title></programme>
+<programme start="20261217200000 +0000" stop="20261217215000 +0000" channel="AMC"><title lang="hu">Rambo 3</title></programme>
+<programme start="20261217215000 +0000" stop="20261217235000 +0000" channel="AMC"><title lang="hu">Félholt</title></programme>
+<programme start="20261217235000 +0000" stop="20261218013500 +0000" channel="AMC"><title lang="hu">Vérfarkas</title></programme>
+<programme start="20261218013500 +0000" stop="20261218030000 +0000" channel="AMC"><title lang="hu">Diablo</title></programme>
+<programme start="20261218030000 +0000" stop="20261218043000 +0000" channel="AMC"><title lang="hu">Barb Wire - A bosszúálló angyal</title></programme>
+<programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="AMC"><title lang="hu">Close Up</title></programme>
+<programme start="20261217052000 +0000" stop="20261217060500 +0000" channel="AXN"><title lang="hu">Smallville</title></programme>
+<programme start="20261217060500 +0000" stop="20261217065500 +0000" channel="AXN"><title lang="hu">Csillagkapu: Atlantisz</title></programme>
+<programme start="20261217065500 +0000" stop="20261217075500 +0000" channel="AXN"><title lang="hu">Csillagkapu: Atlantisz</title></programme>
+<programme start="20261217075500 +0000" stop="20261217085500 +0000" channel="AXN"><title lang="hu">Csillagkapu</title></programme>
+<programme start="20261217085500 +0000" stop="20261217095500 +0000" channel="AXN"><title lang="hu">Csillagkapu</title></programme>
+<programme start="20261217095500 +0000" stop="20261217105500 +0000" channel="AXN"><title lang="hu">Psych - Dilis detektívek</title></programme>
+<programme start="20261217105500 +0000" stop="20261217115500 +0000" channel="AXN"><title lang="hu">Smallville</title></programme>
+<programme start="20261217115500 +0000" stop="20261217125500 +0000" channel="AXN"><title lang="hu">MacGyver</title></programme>
+<programme start="20261217125500 +0000" stop="20261217135000 +0000" channel="AXN"><title lang="hu">MacGyver</title></programme>
+<programme start="20261217135000 +0000" stop="20261217145000 +0000" channel="AXN"><title lang="hu">Csillagkapu: Atlantisz</title></programme>
+<programme start="20261217145000 +0000" stop="20261217155000 +0000" channel="AXN"><title lang="hu">Csillagkapu: Atlantisz</title></programme>
+<programme start="20261217155000 +0000" stop="20261217165000 +0000" channel="AXN"><title lang="hu">Csillagkapu</title></programme>
+<programme start="20261217165000 +0000" stop="20261217175500 +0000" channel="AXN"><title lang="hu">Csillagkapu</title></programme>
+<programme start="20261217175500 +0000" stop="20261217185500 +0000" channel="AXN"><title lang="hu">J.A.G. - Becsületbeli ügyek</title></programme>
+<programme start="20261217185500 +0000" stop="20261217200000 +0000" channel="AXN"><title lang="hu">J.A.G. - Becsületbeli ügyek</title></programme>
+<programme start="20261217200000 +0000" stop="20261217205500 +0000" channel="AXN"><title lang="hu">S.W.A.T. - Különleges egység</title></programme>
+<programme start="20261217205500 +0000" stop="20261217215500 +0000" channel="AXN"><title lang="hu">S.W.A.T. - Különleges egység</title></programme>
+<programme start="20261217215500 +0000" stop="20261217233500 +0000" channel="AXN"><title lang="hu">A 109. utas</title></programme>
+<programme start="20261217233500 +0000" stop="20261218004000 +0000" channel="AXN"><title lang="hu">Kaland Bt.</title></programme>
+<programme start="20261218004000 +0000" stop="20261218012500 +0000" channel="AXN"><title lang="hu">SEAL Team</title></programme>
+<programme start="20261218012500 +0000" stop="20261218021000 +0000" channel="AXN"><title lang="hu">J.A.G. - Becsületbeli ügyek</title></programme>
+<programme start="20261218021000 +0000" stop="20261218024000 +0000" channel="AXN"><title lang="hu">J.A.G. - Becsületbeli ügyek</title></programme>
+<programme start="20261217054000 +0000" stop="20261217074000 +0000" channel="FILM4"><title lang="hu">Bor, hó, szerelem</title></programme>
+<programme start="20261217074000 +0000" stop="20261217093500 +0000" channel="FILM4"><title lang="hu">Hóba zárt szívek</title></programme>
+<programme start="20261217093500 +0000" stop="20261217113000 +0000" channel="FILM4"><title lang="hu">Szerelem terítéken</title></programme>
+<programme start="20261217113000 +0000" stop="20261217132500 +0000" channel="FILM4"><title lang="hu">Karácsony angol módra</title></programme>
+<programme start="20261217132500 +0000" stop="20261217152000 +0000" channel="FILM4"><title lang="hu">Hab az esküvői tortán</title></programme>
+<programme start="20261217152000 +0000" stop="20261217171500 +0000" channel="FILM4"><title lang="hu">Karácsony régi módra</title></programme>
+<programme start="20261217171500 +0000" stop="20261217190000 +0000" channel="FILM4"><title lang="hu">Szerelem Hawaiin</title></programme>
+<programme start="20261217190000 +0000" stop="20261217210000 +0000" channel="FILM4"><title lang="hu">Hóba zárt remények</title></programme>
+<programme start="20261217210000 +0000" stop="20261217233000 +0000" channel="FILM4"><title lang="hu">Ne szólj száj!</title></programme>
+<programme start="20261217233000 +0000" stop="20261218012500 +0000" channel="FILM4"><title lang="hu">A régi ház titka</title></programme>
+<programme start="20261218012500 +0000" stop="20261218035500 +0000" channel="FILM4"><title lang="hu">Pompeji</title></programme>
+<programme start="20261218035500 +0000" stop="20261218042500 +0000" channel="FILM4"><title lang="hu">Virágzó szerelem</title></programme>
+<programme start="20261217050000 +0000" stop="20261217053000 +0000" channel="FILMCAFE"><title lang="hu">Close Up</title></programme>
+<programme start="20261217053000 +0000" stop="20261217060500 +0000" channel="FILMCAFE"><title lang="hu">Close Up</title></programme>
+<programme start="20261217060500 +0000" stop="20261217091500 +0000" channel="FILMCAFE"><title lang="hu">Egy asszony illata</title></programme>
+<programme start="20261217091500 +0000" stop="20261217112500 +0000" channel="FILMCAFE"><title lang="hu">Kettőt találhatsz</title></programme>
+<programme start="20261217112500 +0000" stop="20261217133000 +0000" channel="FILMCAFE"><title lang="hu">Micsoda srác ez a lány!</title></programme>
+<programme start="20261217133000 +0000" stop="20261217155500 +0000" channel="FILMCAFE"><title lang="hu">Veszélyes vizeken</title></programme>
+<programme start="20261217155500 +0000" stop="20261217175000 +0000" channel="FILMCAFE"><title lang="hu">Kék lagúna: Ébredés</title></programme>
+<programme start="20261217175000 +0000" stop="20261217200000 +0000" channel="FILMCAFE"><title lang="hu">Automata</title></programme>
+<programme start="20261217200000 +0000" stop="20261217221000 +0000" channel="FILMCAFE"><title lang="hu">Nyomd, bébi, nyomd</title></programme>
+<programme start="20261217221000 +0000" stop="20261218000500 +0000" channel="FILMCAFE"><title lang="hu">Veszett vad</title></programme>
+<programme start="20261218000500 +0000" stop="20261218013500 +0000" channel="FILMCAFE"><title lang="hu">47 méter mélyen</title></programme>
+<programme start="20261218013500 +0000" stop="20261218033000 +0000" channel="FILMCAFE"><title lang="hu">Escobar</title></programme>
+<programme start="20261218033000 +0000" stop="20261218045000 +0000" channel="FILMCAFE"><title lang="hu">Fűrész: Újra játékban</title></programme>
+<programme start="20261218045000 +0000" stop="20261218052000 +0000" channel="FILMCAFE"><title lang="hu">Zoom In</title></programme>
+<programme start="20261217050000 +0000" stop="20261217051500 +0000" channel="FILMMANIA"><title lang="hu">Zoom In</title></programme>
+<programme start="20261217051500 +0000" stop="20261217054500 +0000" channel="FILMMANIA"><title lang="hu">Close Up</title></programme>
+<programme start="20261217054500 +0000" stop="20261217074500 +0000" channel="FILMMANIA"><title lang="hu">Winnetou: Az utolsó csata</title></programme>
+<programme start="20261217074500 +0000" stop="20261217094000 +0000" channel="FILMMANIA"><title lang="hu">Herkules és a tűzkarika</title></programme>
+<programme start="20261217094000 +0000" stop="20261217113500 +0000" channel="FILMMANIA"><title lang="hu">Herkules az alvilágban</title></programme>
+<programme start="20261217113500 +0000" stop="20261217134000 +0000" channel="FILMMANIA"><title lang="hu">Csonthülye 2. - Csapás a múltból</title></programme>
+<programme start="20261217134000 +0000" stop="20261217161000 +0000" channel="FILMMANIA"><title lang="hu">Álomgyár</title></programme>
+<programme start="20261217161000 +0000" stop="20261217181500 +0000" channel="FILMMANIA"><title lang="hu">Szellemirtók</title></programme>
+<programme start="20261217181500 +0000" stop="20261217200000 +0000" channel="FILMMANIA"><title lang="hu">Horgász a pácban</title></programme>
+<programme start="20261217200000 +0000" stop="20261217220000 +0000" channel="FILMMANIA"><title lang="hu">Cliffhanger - Függő játszma</title></programme>
+<programme start="20261217220000 +0000" stop="20261217235500 +0000" channel="FILMMANIA"><title lang="hu">Gyilkosságba hajszolva</title></programme>
+<programme start="20261217235500 +0000" stop="20261218014000 +0000" channel="FILMMANIA"><title lang="hu">Elárulva</title></programme>
+<programme start="20261218014000 +0000" stop="20261218030500 +0000" channel="FILMMANIA"><title lang="hu">Cápasziget</title></programme>
+<programme start="20261218030500 +0000" stop="20261218041500 +0000" channel="FILMMANIA"><title lang="hu">Rossz hold</title></programme>
+<programme start="20261218041500 +0000" stop="20261218044500 +0000" channel="FILMMANIA"><title lang="hu">Close Up</title></programme>
+<programme start="20261218044500 +0000" stop="20261218045500 +0000" channel="FILMMANIA"><title lang="hu">Zoom In</title></programme>
+<programme start="20261218045500 +0000" stop="20261218052500 +0000" channel="FILMMANIA"><title lang="hu">Spotlight</title></programme>
+<programme start="20261217065500 +0000" stop="20261217091500 +0000" channel="FILMPLUSSZ"><title lang="hu">Charleston</title></programme>
+<programme start="20261217091500 +0000" stop="20261217111500 +0000" channel="FILMPLUSSZ"><title lang="hu">Nagydarab és kicsiagy</title></programme>
+<programme start="20261217111500 +0000" stop="20261217132500 +0000" channel="FILMPLUSSZ"><title lang="hu">I love Huckabees - Multik, haza!</title></programme>
+<programme start="20261217132500 +0000" stop="20261217153000 +0000" channel="FILMPLUSSZ"><title lang="hu">Kémecském</title></programme>
+<programme start="20261217153000 +0000" stop="20261217173000 +0000" channel="FILMPLUSSZ"><title lang="hu">Drágán add a kutyádat</title></programme>
+<programme start="20261217173000 +0000" stop="20261217200000 +0000" channel="FILMPLUSSZ"><title lang="hu">Bűnvadászok</title></programme>
+<programme start="20261217200000 +0000" stop="20261217222500 +0000" channel="FILMPLUSSZ"><title lang="hu">Fortune hadművelet - A nagy átverés</title></programme>
+<programme start="20261217222500 +0000" stop="20261218004500 +0000" channel="FILMPLUSSZ"><title lang="hu">Barry Seal: A beszállító</title></programme>
+<programme start="20261218004500 +0000" stop="20261218040000 +0000" channel="FILMPLUSSZ"><title lang="hu">Atomszőke</title></programme>
+<programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="FILMPLUSSZ"><title lang="hu">Az Eltitkolt Krónikák: Rejtélyek mélyén</title></programme>
+<programme start="20261217050000 +0000" stop="20261217070000 +0000" channel="MOZIPLUSZ"><title lang="hu">Különösen Veszélyes</title></programme>
+<programme start="20261217070000 +0000" stop="20261217090000 +0000" channel="MOZIPLUSZ"><title lang="hu">Időzsaru</title></programme>
+<programme start="20261217090000 +0000" stop="20261217112000 +0000" channel="MOZIPLUSZ"><title lang="hu">Országúti diszkó</title></programme>
+<programme start="20261217112000 +0000" stop="20261217130000 +0000" channel="MOZIPLUSZ"><title lang="hu">Taxi 2</title></programme>
+<programme start="20261217130000 +0000" stop="20261217153000 +0000" channel="MOZIPLUSZ"><title lang="hu">Jupiter felemelkedése</title></programme>
+<programme start="20261217153000 +0000" stop="20261217181000 +0000" channel="MOZIPLUSZ"><title lang="hu">Bérgyilkosok</title></programme>
+<programme start="20261217181000 +0000" stop="20261217200000 +0000" channel="MOZIPLUSZ"><title lang="hu">Wasabi - mar, mint a mustár</title></programme>
+<programme start="20261217200000 +0000" stop="20261217222500 +0000" channel="MOZIPLUSZ"><title lang="hu">Országúti diszkó</title></programme>
+<programme start="20261217222500 +0000" stop="20261218003000 +0000" channel="MOZIPLUSZ"><title lang="hu">2 kaliber</title></programme>
+<programme start="20261218003000 +0000" stop="20261218021500 +0000" channel="MOZIPLUSZ"><title lang="hu">Mad Max 3 - Az Igazság csarnokán innen és túl</title></programme>
+<programme start="20261218021500 +0000" stop="20261218040000 +0000" channel="MOZIPLUSZ"><title lang="hu">Ted</title></programme>
+<programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="MOZIPLUSZ"><title lang="hu">Párizs még várhat</title></programme>
+<programme start="20261217072500 +0000" stop="20261217094500 +0000" channel="MOZIVERZUM"><title lang="hu">Bolondok aranya</title></programme>
+<programme start="20261217094500 +0000" stop="20261217114500 +0000" channel="MOZIVERZUM"><title lang="hu">Dumb és Dumber - Dilibogyók</title></programme>
+<programme start="20261217114500 +0000" stop="20261217134000 +0000" channel="MOZIVERZUM"><title lang="hu">9 és 1/2 randi</title></programme>
+<programme start="20261217134000 +0000" stop="20261217153000 +0000" channel="MOZIVERZUM"><title lang="hu">Az Őrzők legendája</title></programme>
+<programme start="20261217153000 +0000" stop="20261217180000 +0000" channel="MOZIVERZUM"><title lang="hu">Féktelenül 2 - Teljes gőzzel</title></programme>
+<programme start="20261217180000 +0000" stop="20261217200000 +0000" channel="MOZIVERZUM"><title lang="hu">Halálos iram</title></programme>
+<programme start="20261217200000 +0000" stop="20261217222500 +0000" channel="MOZIVERZUM"><title lang="hu">Anna</title></programme>
+<programme start="20261217222500 +0000" stop="20261218002000 +0000" channel="MOZIVERZUM"><title lang="hu">Börtönregény</title></programme>
+<programme start="20261218002000 +0000" stop="20261218022500 +0000" channel="MOZIVERZUM"><title lang="hu">A Viszkis</title></programme>
+<programme start="20261218022500 +0000" stop="20261218043000 +0000" channel="MOZIVERZUM"><title lang="hu">Zoolander - A trendkívüli</title></programme>
+<programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="MOZIVERZUM"><title lang="hu">Creed II.</title></programme>
+<programme start="20261217052000 +0000" stop="20261217054500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217054500 +0000" stop="20261217060500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217060500 +0000" stop="20261217063000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217063000 +0000" stop="20261217065000 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
+<programme start="20261217065000 +0000" stop="20261217072500 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
+<programme start="20261217072500 +0000" stop="20261217073500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
+<programme start="20261217073500 +0000" stop="20261217080000 +0000" channel="NICKELODEON"><title lang="hu">A Marsupilamik</title></programme>
+<programme start="20261217080000 +0000" stop="20261217082500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217082500 +0000" stop="20261217084500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217084500 +0000" stop="20261217090000 +0000" channel="NICKELODEON"><title lang="hu">Spongyabob Kockanadrág</title></programme>
+<programme start="20261217090000 +0000" stop="20261217092500 +0000" channel="NICKELODEON"><title lang="hu">Spongyabob Kockanadrág</title></programme>
+<programme start="20261217092500 +0000" stop="20261217094500 +0000" channel="NICKELODEON"><title lang="hu">A Thunderman-család: Beépített küldetés</title></programme>
+<programme start="20261217094500 +0000" stop="20261217101000 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Osztag</title></programme>
+<programme start="20261217101000 +0000" stop="20261217103000 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Henry</title></programme>
+<programme start="20261217103000 +0000" stop="20261217105500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Henry</title></programme>
+<programme start="20261217105500 +0000" stop="20261217112000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217112000 +0000" stop="20261217114000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217114000 +0000" stop="20261217120500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217120500 +0000" stop="20261217125000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217125000 +0000" stop="20261217131500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob Kockanadrág</title></programme>
+<programme start="20261217131500 +0000" stop="20261217133500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217133500 +0000" stop="20261217135000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217135000 +0000" stop="20261217141500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217141500 +0000" stop="20261217144000 +0000" channel="NICKELODEON"><title lang="hu">A Marsupilamik</title></programme>
+<programme start="20261217144000 +0000" stop="20261217152500 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik Műsora</title></programme>
+<programme start="20261217152500 +0000" stop="20261217154500 +0000" channel="NICKELODEON"><title lang="hu">Spongyabob Kockanadrág</title></programme>
+<programme start="20261217154500 +0000" stop="20261217160000 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
+<programme start="20261217160000 +0000" stop="20261217162500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217162500 +0000" stop="20261217164500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217164500 +0000" stop="20261217170000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217170000 +0000" stop="20261217172500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Henry</title></programme>
+<programme start="20261217172500 +0000" stop="20261217174500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Henry</title></programme>
+<programme start="20261217174500 +0000" stop="20261217181500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Osztag</title></programme>
+<programme start="20261217181500 +0000" stop="20261217183500 +0000" channel="NICKELODEON"><title lang="hu">A Thunderman-család: Beépített küldetés</title></programme>
+<programme start="20261217183500 +0000" stop="20261217190000 +0000" channel="NICKELODEON"><title lang="hu">Sadie és Lay Lay kalandjai</title></programme>
+<programme start="20261217190000 +0000" stop="20261217192500 +0000" channel="NICKELODEON"><title lang="hu">iCarly</title></programme>
+<programme start="20261217192500 +0000" stop="20261217195000 +0000" channel="NICKELODEON"><title lang="hu">iCarly</title></programme>
+<programme start="20261217195000 +0000" stop="20261217201500 +0000" channel="NICKELODEON"><title lang="hu">V, mint Viktória</title></programme>
+<programme start="20261217201500 +0000" stop="20261217204000 +0000" channel="NICKELODEON"><title lang="hu">Sam és Cat</title></programme>
+<programme start="20261217204000 +0000" stop="20261217210000 +0000" channel="NICKELODEON"><title lang="hu">Mesék a Tini Nindzsa Teknőcökről</title></programme>
+<programme start="20261217210000 +0000" stop="20261217212500 +0000" channel="NICKELODEON"><title lang="hu">Mesék a Tini Nindzsa Teknőcökről</title></programme>
+<programme start="20261217212500 +0000" stop="20261217215000 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob Kockanadrág</title></programme>
+<programme start="20261217215000 +0000" stop="20261217221500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
+<programme start="20261217221500 +0000" stop="20261217224000 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
+<programme start="20261217224000 +0000" stop="20261217230000 +0000" channel="NICKELODEON"><title lang="hu">A Marsupilamik</title></programme>
+<programme start="20261217230000 +0000" stop="20261217232500 +0000" channel="NICKELODEON"><title lang="hu">A Marsupilamik</title></programme>
+<programme start="20261217232500 +0000" stop="20261217234500 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
+<programme start="20261217234500 +0000" stop="20261218001000 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
+<programme start="20261218001000 +0000" stop="20261218002000 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
+<programme start="20261218002000 +0000" stop="20261218004500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
+<programme start="20261218004500 +0000" stop="20261218011000 +0000" channel="NICKELODEON"><title lang="hu">A Thunderman-család: Beépített küldetés</title></programme>
+<programme start="20261218011000 +0000" stop="20261218013500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Osztag</title></programme>
+<programme start="20261218013500 +0000" stop="20261218015500 +0000" channel="NICKELODEON"><title lang="hu">Veszélyes Henry</title></programme>
+<programme start="20261218015500 +0000" stop="20261218022000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261218022000 +0000" stop="20261218025000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261218025000 +0000" stop="20261218030000 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261218030000 +0000" stop="20261218032500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
+<programme start="20261218032500 +0000" stop="20261218034500 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
+<programme start="20261218034500 +0000" stop="20261218040000 +0000" channel="NICKELODEON"><title lang="hu">SpongyaBob KockaNadrág</title></programme>
+<programme start="20261218040000 +0000" stop="20261218042000 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik Műsora</title></programme>
+<programme start="20261218042000 +0000" stop="20261218043500 +0000" channel="NICKELODEON"><title lang="hu">Csillag Patrik műsora</title></programme>
+<programme start="20261218043500 +0000" stop="20261218045500 +0000" channel="NICKELODEON"><title lang="hu">A Marsupilamik</title></programme>
+<programme start="20261218045500 +0000" stop="20261218052500 +0000" channel="NICKELODEON"><title lang="hu">A Lármás család</title></programme>
+<programme start="20261217050000 +0000" stop="20261217053000 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
+<programme start="20261217053000 +0000" stop="20261217060000 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
+<programme start="20261217060000 +0000" stop="20261217063000 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
+<programme start="20261217063000 +0000" stop="20261217070000 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
+<programme start="20261217070000 +0000" stop="20261217073000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
+<programme start="20261217073000 +0000" stop="20261217080000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
+<programme start="20261217080000 +0000" stop="20261217083000 +0000" channel="OZONETV"><title lang="hu">Egészség Áruház</title></programme>
+<programme start="20261217083000 +0000" stop="20261217090000 +0000" channel="OZONETV"><title lang="hu">Teleproshop</title></programme>
+<programme start="20261217090000 +0000" stop="20261217110000 +0000" channel="OZONETV"><title lang="hu">Mediashop</title></programme>
+<programme start="20261217110000 +0000" stop="20261217113000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
+<programme start="20261217113000 +0000" stop="20261217120000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
+<programme start="20261217120000 +0000" stop="20261217123000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
+<programme start="20261217123000 +0000" stop="20261217130000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
+<programme start="20261217130000 +0000" stop="20261217133000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
+<programme start="20261217133000 +0000" stop="20261217140000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
+<programme start="20261217140000 +0000" stop="20261217143000 +0000" channel="OZONETV"><title lang="hu">Zálogcsillagok</title></programme>
+<programme start="20261217143000 +0000" stop="20261217150000 +0000" channel="OZONETV"><title lang="hu">Zálogcsillagok</title></programme>
+<programme start="20261217150000 +0000" stop="20261217153000 +0000" channel="OZONETV"><title lang="hu">Zálogkirályok</title></programme>
+<programme start="20261217153000 +0000" stop="20261217160000 +0000" channel="OZONETV"><title lang="hu">Zálogkirályok</title></programme>
+<programme start="20261217160000 +0000" stop="20261217170000 +0000" channel="OZONETV"><title lang="hu">Tűzben edzett</title></programme>
+<programme start="20261217170000 +0000" stop="20261217180000 +0000" channel="OZONETV"><title lang="hu">Tűzben edzett</title></programme>
+<programme start="20261217180000 +0000" stop="20261217190000 +0000" channel="OZONETV"><title lang="hu">Tűzben edzett</title></programme>
+<programme start="20261217190000 +0000" stop="20261217193000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
+<programme start="20261217193000 +0000" stop="20261217200000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
+<programme start="20261217200000 +0000" stop="20261217203000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
+<programme start="20261217203000 +0000" stop="20261217210000 +0000" channel="OZONETV"><title lang="hu">Raktárvadászok</title></programme>
+<programme start="20261217210000 +0000" stop="20261217213000 +0000" channel="OZONETV"><title lang="hu">Texasi raktárvadászok</title></programme>
+<programme start="20261217213000 +0000" stop="20261217220000 +0000" channel="OZONETV"><title lang="hu">Texasi raktárvadászok</title></programme>
+<programme start="20261217220000 +0000" stop="20261217230000 +0000" channel="OZONETV"><title lang="hu">Tűzben edzett</title></programme>
+<programme start="20261217230000 +0000" stop="20261217233000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
+<programme start="20261217233000 +0000" stop="20261218000000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
+<programme start="20261218000000 +0000" stop="20261218003000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
+<programme start="20261218003000 +0000" stop="20261218010000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
+<programme start="20261218010000 +0000" stop="20261218012000 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
+<programme start="20261218012000 +0000" stop="20261218014500 +0000" channel="OZONETV"><title lang="hu">Garázs</title></programme>
+<programme start="20261218014500 +0000" stop="20261218023000 +0000" channel="OZONETV"><title lang="hu">SportVerda Electric</title></programme>
+<programme start="20261218023000 +0000" stop="20261218031500 +0000" channel="OZONETV"><title lang="hu">SportVerda Electric</title></programme>
+<programme start="20261218031500 +0000" stop="20261218033500 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
+<programme start="20261218033500 +0000" stop="20261218040000 +0000" channel="OZONETV"><title lang="hu">Hogyan készül? Megmutatjuk!</title></programme>
+<programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="OZONETV"><title lang="hu">Teleproshop</title></programme>
+<programme start="20261217040000 +0000" stop="20261217050000 +0000" channel="RTL"><title lang="hu">Csoda Manhattanben</title></programme>
+<programme start="20261217050000 +0000" stop="20261217082500 +0000" channel="RTL"><title lang="hu">Reggeli</title></programme>
+<programme start="20261217082500 +0000" stop="20261217093000 +0000" channel="RTL"><title lang="hu">Született feleségek</title></programme>
+<programme start="20261217093000 +0000" stop="20261217100500 +0000" channel="RTL"><title lang="hu">Teleshop</title></programme>
+<programme start="20261217100500 +0000" stop="20261217110500 +0000" channel="RTL"><title lang="hu">Magnum</title></programme>
+<programme start="20261217110500 +0000" stop="20261217112500 +0000" channel="RTL"><title lang="hu">Panelhősök</title></programme>
+<programme start="20261217112500 +0000" stop="20261217120000 +0000" channel="RTL"><title lang="hu">Panelhősök</title></programme>
+<programme start="20261217120000 +0000" stop="20261217123500 +0000" channel="RTL"><title lang="hu">RTL Híradó 1 órakor</title></programme>
+<programme start="20261217123500 +0000" stop="20261217135000 +0000" channel="RTL"><title lang="hu">Murdoch nyomozó rejtélyei</title></programme>
+<programme start="20261217135000 +0000" stop="20261217143000 +0000" channel="RTL"><title lang="hu">Barátok közt</title></programme>
+<programme start="20261217143000 +0000" stop="20261217153500 +0000" channel="RTL"><title lang="hu">Magnum</title></programme>
+<programme start="20261217153500 +0000" stop="20261217170000 +0000" channel="RTL"><title lang="hu">Pokoli rokonok</title></programme>
+<programme start="20261217170000 +0000" stop="20261217175500 +0000" channel="RTL"><title lang="hu">RTL Híradó - Esti kiadás</title></programme>
+<programme start="20261217175500 +0000" stop="20261217190500 +0000" channel="RTL"><title lang="hu">Fókusz</title></programme>
+<programme start="20261217190500 +0000" stop="20261217193500 +0000" channel="RTL"><title lang="hu">Panelhősök</title></programme>
+<programme start="20261217193500 +0000" stop="20261217200000 +0000" channel="RTL"><title lang="hu">Panelhősök</title></programme>
+<programme start="20261217200000 +0000" stop="20261217212000 +0000" channel="RTL"><title lang="hu">A mi kis falunk</title></programme>
+<programme start="20261217212000 +0000" stop="20261217220000 +0000" channel="RTL"><title lang="hu">RTL Híradó - Késő esti kiadás</title></programme>
+<programme start="20261217220000 +0000" stop="20261217225500 +0000" channel="RTL"><title lang="hu">CSI: Las Vegas-i helyszínelők</title></programme>
+<programme start="20261217225500 +0000" stop="20261218001000 +0000" channel="RTL"><title lang="hu">CSI: Las Vegas-i helyszínelők</title></programme>
+<programme start="20261218001000 +0000" stop="20261218012000 +0000" channel="RTL"><title lang="hu">Nyomtalanul Philadelphiában</title></programme>
+<programme start="20261218012000 +0000" stop="20261218020500 +0000" channel="RTL"><title lang="hu">Célirány</title></programme>
+<programme start="20261218020500 +0000" stop="20261218032000 +0000" channel="RTL"><title lang="hu">Sisi</title></programme>
+<programme start="20261218032000 +0000" stop="20261218033000 +0000" channel="RTL"><title lang="hu">Nevess csak!</title></programme>
+<programme start="20261218033000 +0000" stop="20261218040000 +0000" channel="RTL"><title lang="hu">Teleshop</title></programme>
+<programme start="20261217061500 +0000" stop="20261217084500 +0000" channel="RTL_HAROM"><title lang="hu">A párizsi tolvaj</title></programme>
+<programme start="20261217084500 +0000" stop="20261217115500 +0000" channel="RTL_HAROM"><title lang="hu">Amadeus</title></programme>
+<programme start="20261217115500 +0000" stop="20261217142500 +0000" channel="RTL_HAROM"><title lang="hu">A sárkány - Bruce Lee élete</title></programme>
+<programme start="20261217142500 +0000" stop="20261217160000 +0000" channel="RTL_HAROM"><title lang="hu">József, az álmok királya</title></programme>
+<programme start="20261217160000 +0000" stop="20261217175500 +0000" channel="RTL_HAROM"><title lang="hu">Egyiptom hercege</title></programme>
+<programme start="20261217175500 +0000" stop="20261217200000 +0000" channel="RTL_HAROM"><title lang="hu">A skorpiókirály: A lelkek könyve</title></programme>
+<programme start="20261217200000 +0000" stop="20261217221500 +0000" channel="RTL_HAROM"><title lang="hu">Az ember gyermeke</title></programme>
+<programme start="20261217221500 +0000" stop="20261217231500 +0000" channel="RTL_HAROM"><title lang="hu">UEFA Európa-liga és Konferencialiga napi összefoglaló</title></programme>
+<programme start="20261217231500 +0000" stop="20261218013000 +0000" channel="RTL_HAROM"><title lang="hu">Végrehajtók</title></programme>
+<programme start="20261218013000 +0000" stop="20261218040000 +0000" channel="RTL_HAROM"><title lang="hu">Teremtőm</title></programme>
+<programme start="20261218040000 +0000" stop="20261218043000 +0000" channel="RTL_HAROM"><title lang="hu">A herceg haladéka</title></programme>
+<programme start="20261217043000 +0000" stop="20261217052500 +0000" channel="SUPERTV2"><title lang="hu">Veled is megtörténhet</title></programme>
+<programme start="20261217052500 +0000" stop="20261217062500 +0000" channel="SUPERTV2"><title lang="hu">Magánnyomozók</title></programme>
+<programme start="20261217062500 +0000" stop="20261217073500 +0000" channel="SUPERTV2"><title lang="hu">Magánnyomozók</title></programme>
+<programme start="20261217073500 +0000" stop="20261217074500 +0000" channel="SUPERTV2"><title lang="hu">Több mint TestŐr</title></programme>
+<programme start="20261217074500 +0000" stop="20261217082500 +0000" channel="SUPERTV2"><title lang="hu">STV2 Híradó reggel</title></programme>
+<programme start="20261217082500 +0000" stop="20261217090000 +0000" channel="SUPERTV2"><title lang="hu">Csapdába csalva</title></programme>
+<programme start="20261217090000 +0000" stop="20261217093000 +0000" channel="SUPERTV2"><title lang="hu">Csapdába csalva</title></programme>
+<programme start="20261217093000 +0000" stop="20261217104000 +0000" channel="SUPERTV2"><title lang="hu">Családi titkok</title></programme>
+<programme start="20261217104000 +0000" stop="20261217114500 +0000" channel="SUPERTV2"><title lang="hu">Családi titkok</title></programme>
+<programme start="20261217114500 +0000" stop="20261217125000 +0000" channel="SUPERTV2"><title lang="hu">Családi titkok</title></programme>
+<programme start="20261217125000 +0000" stop="20261217135000 +0000" channel="SUPERTV2"><title lang="hu">Magánnyomozók</title></programme>
+<programme start="20261217135000 +0000" stop="20261217145500 +0000" channel="SUPERTV2"><title lang="hu">Magánnyomozók</title></programme>
+<programme start="20261217145500 +0000" stop="20261217162000 +0000" channel="SUPERTV2"><title lang="hu">Hal a tortán</title></programme>
+<programme start="20261217162000 +0000" stop="20261217180000 +0000" channel="SUPERTV2"><title lang="hu">Kincsvadászok</title></programme>
+<programme start="20261217180000 +0000" stop="20261217190000 +0000" channel="SUPERTV2"><title lang="hu">Újratervezés</title></programme>
+<programme start="20261217190000 +0000" stop="20261217201500 +0000" channel="SUPERTV2"><title lang="hu">Hal a tortán</title></programme>
+<programme start="20261217201500 +0000" stop="20261217215000 +0000" channel="SUPERTV2"><title lang="hu">Séfek séfe</title></programme>
+<programme start="20261217215000 +0000" stop="20261218000000 +0000" channel="SUPERTV2"><title lang="hu">Hogyan írjunk szerelmet</title></programme>
+<programme start="20261218000000 +0000" stop="20261218023000 +0000" channel="SUPERTV2"><title lang="hu">Az Istenek felemelkedése II. - Démoni erő</title></programme>
+<programme start="20261218023000 +0000" stop="20261218032500 +0000" channel="SUPERTV2"><title lang="hu">Magánnyomozók</title></programme>
+<programme start="20261218032500 +0000" stop="20261218035500 +0000" channel="SUPERTV2"><title lang="hu">Csapdába csalva</title></programme>
+<programme start="20261218035500 +0000" stop="20261218042500 +0000" channel="SUPERTV2"><title lang="hu">Csapdába csalva</title></programme>
+<programme start="20261217042000 +0000" stop="20261217051500 +0000" channel="TV2"><title lang="hu">Családi titkok</title></programme>
+<programme start="20261217051500 +0000" stop="20261217074500 +0000" channel="TV2"><title lang="hu">Mokka</title></programme>
+<programme start="20261217074500 +0000" stop="20261217084000 +0000" channel="TV2"><title lang="hu">Mokkacino</title></programme>
+<programme start="20261217084000 +0000" stop="20261217102000 +0000" channel="TV2"><title lang="hu">TELESHOP</title></programme>
+<programme start="20261217102000 +0000" stop="20261217110000 +0000" channel="TV2"><title lang="hu">Csapdába csalva</title></programme>
+<programme start="20261217110000 +0000" stop="20261217113000 +0000" channel="TV2"><title lang="hu">TV2 Híradó</title></programme>
+<programme start="20261217113000 +0000" stop="20261217123000 +0000" channel="TV2"><title lang="hu">Walker, a texasi kopó</title></programme>
+<programme start="20261217123000 +0000" stop="20261217133500 +0000" channel="TV2"><title lang="hu">Walker, a texasi kopó</title></programme>
+<programme start="20261217133500 +0000" stop="20261217144000 +0000" channel="TV2"><title lang="hu">Az élet ajándéka</title></programme>
+<programme start="20261217144000 +0000" stop="20261217154500 +0000" channel="TV2"><title lang="hu">Egy éjszaka meséje</title></programme>
+<programme start="20261217154500 +0000" stop="20261217170000 +0000" channel="TV2"><title lang="hu">Az örökös</title></programme>
+<programme start="20261217170000 +0000" stop="20261217174500 +0000" channel="TV2"><title lang="hu">TV2 Híradó</title></programme>
+<programme start="20261217174500 +0000" stop="20261217190000 +0000" channel="TV2"><title lang="hu">Aktív</title></programme>
+<programme start="20261217190000 +0000" stop="20261217203500 +0000" channel="TV2"><title lang="hu">Kincsvadászok</title></programme>
+<programme start="20261217203500 +0000" stop="20261217214000 +0000" channel="TV2"><title lang="hu">Újratervezés</title></programme>
+<programme start="20261217214000 +0000" stop="20261217225500 +0000" channel="TV2"><title lang="hu">Casa Grande</title></programme>
+<programme start="20261217225500 +0000" stop="20261217235500 +0000" channel="TV2"><title lang="hu">NCIS</title></programme>
+<programme start="20261217235500 +0000" stop="20261218005500 +0000" channel="TV2"><title lang="hu">NCIS</title></programme>
+<programme start="20261218005500 +0000" stop="20261218013500 +0000" channel="TV2"><title lang="hu">NCIS: Sydney</title></programme>
+<programme start="20261218013500 +0000" stop="20261218021500 +0000" channel="TV2"><title lang="hu">NCIS: Sydney</title></programme>
+<programme start="20261218021500 +0000" stop="20261218023500 +0000" channel="TV2"><title lang="hu">Georgie és Mandy első házassága</title></programme>
+<programme start="20261218023500 +0000" stop="20261218025000 +0000" channel="TV2"><title lang="hu">Georgie és Mandy első házassága</title></programme>
+<programme start="20261218025000 +0000" stop="20261218031000 +0000" channel="TV2"><title lang="hu">Georgie és Mandy első házassága</title></programme>
+<programme start="20261218031000 +0000" stop="20261218035500 +0000" channel="TV2"><title lang="hu">Kedvenceink Kedvencei</title></programme>
+<programme start="20261218035500 +0000" stop="20261218042500 +0000" channel="TV2"><title lang="hu">Változnak az idők - Dred Bíró Zsolt műsora</title></programme>
+<programme start="20261217052000 +0000" stop="20261217060500 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
+<programme start="20261217060500 +0000" stop="20261217065500 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
+<programme start="20261217065500 +0000" stop="20261217075500 +0000" channel="VIASAT3"><title lang="hu">A Grace klinika</title></programme>
+<programme start="20261217075500 +0000" stop="20261217085500 +0000" channel="VIASAT3"><title lang="hu">A Grace klinika</title></programme>
+<programme start="20261217085500 +0000" stop="20261217095500 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
+<programme start="20261217095500 +0000" stop="20261217105500 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
+<programme start="20261217105500 +0000" stop="20261217120000 +0000" channel="VIASAT3"><title lang="hu">Beverly Hills 90210</title></programme>
+<programme start="20261217120000 +0000" stop="20261217130500 +0000" channel="VIASAT3"><title lang="hu">Beverly Hills 90210</title></programme>
+<programme start="20261217130500 +0000" stop="20261217140500 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
+<programme start="20261217140500 +0000" stop="20261217150500 +0000" channel="VIASAT3"><title lang="hu">Szívek szállodája</title></programme>
+<programme start="20261217150500 +0000" stop="20261217160500 +0000" channel="VIASAT3"><title lang="hu">Doktor Murphy</title></programme>
+<programme start="20261217160500 +0000" stop="20261217170500 +0000" channel="VIASAT3"><title lang="hu">A Grace klinika</title></programme>
+<programme start="20261217170500 +0000" stop="20261217180000 +0000" channel="VIASAT3"><title lang="hu">A Grace klinika</title></programme>
+<programme start="20261217180000 +0000" stop="20261217190000 +0000" channel="VIASAT3"><title lang="hu">Az újonc</title></programme>
+<programme start="20261217190000 +0000" stop="20261217200500 +0000" channel="VIASAT3"><title lang="hu">Az újonc</title></programme>
+<programme start="20261217200500 +0000" stop="20261217211500 +0000" channel="VIASAT3"><title lang="hu">Lucifer</title></programme>
+<programme start="20261217211500 +0000" stop="20261217222500 +0000" channel="VIASAT3"><title lang="hu">Lucifer</title></programme>
+<programme start="20261217222500 +0000" stop="20261217232000 +0000" channel="VIASAT3"><title lang="hu">Kés/alatt</title></programme>
+<programme start="20261217232000 +0000" stop="20261218002000 +0000" channel="VIASAT3"><title lang="hu">Az újonc</title></programme>
+<programme start="20261218002000 +0000" stop="20261218011000 +0000" channel="VIASAT3"><title lang="hu">Az újonc</title></programme>
+<programme start="20261218011000 +0000" stop="20261218020500 +0000" channel="VIASAT3"><title lang="hu">Lucifer</title></programme>
+<programme start="20261218020500 +0000" stop="20261218030000 +0000" channel="VIASAT3"><title lang="hu">Lucifer</title></programme>
+<programme start="20261218030000 +0000" stop="20261218034500 +0000" channel="VIASAT3"><title lang="hu">Kés/alatt</title></programme>
+<programme start="20261218034500 +0000" stop="20261218041500 +0000" channel="VIASAT3"><title lang="hu">A Grace klinika</title></programme>
+<programme start="20261217050000 +0000" stop="20261217055000 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
+<programme start="20261217055000 +0000" stop="20261217061000 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
+<programme start="20261217061000 +0000" stop="20261217064000 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
+<programme start="20261217064000 +0000" stop="20261217070500 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
+<programme start="20261217070500 +0000" stop="20261217074000 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
+<programme start="20261217074000 +0000" stop="20261217084000 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
+<programme start="20261217084000 +0000" stop="20261217094500 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
+<programme start="20261217094500 +0000" stop="20261217105000 +0000" channel="VIASAT6"><title lang="hu">Duma Aktuál</title></programme>
+<programme start="20261217105000 +0000" stop="20261217115000 +0000" channel="VIASAT6"><title lang="hu">Duma Aktuál</title></programme>
+<programme start="20261217115000 +0000" stop="20261217125500 +0000" channel="VIASAT6"><title lang="hu">KAPóra</title></programme>
+<programme start="20261217125500 +0000" stop="20261217135500 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
+<programme start="20261217135500 +0000" stop="20261217150000 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
+<programme start="20261217150000 +0000" stop="20261217160500 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
+<programme start="20261217160500 +0000" stop="20261217170500 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
+<programme start="20261217170500 +0000" stop="20261217175500 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
+<programme start="20261217175500 +0000" stop="20261217185500 +0000" channel="VIASAT6"><title lang="hu">Észbontók</title></programme>
+<programme start="20261217185500 +0000" stop="20261217200000 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
+<programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
+<programme start="20261217210000 +0000" stop="20261217213000 +0000" channel="VIASAT6"><title lang="hu">SOUTH PARK XVIII.</title></programme>
+<programme start="20261217213000 +0000" stop="20261217220000 +0000" channel="VIASAT6"><title lang="hu">SOUTH PARK XVIII.</title></programme>
+<programme start="20261217220000 +0000" stop="20261217223000 +0000" channel="VIASAT6"><title lang="hu">SOUTH PARK XVIII.</title></programme>
+<programme start="20261217223000 +0000" stop="20261217230000 +0000" channel="VIASAT6"><title lang="hu">SOUTH PARK XVIII.</title></programme>
+<programme start="20261217230000 +0000" stop="20261217233000 +0000" channel="VIASAT6"><title lang="hu">SOUTH PARK XVIII.</title></programme>
+<programme start="20261217233000 +0000" stop="20261218003000 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
+<programme start="20261218003000 +0000" stop="20261218010000 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
+<programme start="20261218010000 +0000" stop="20261218012000 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
+<programme start="20261218012000 +0000" stop="20261218014500 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
+<programme start="20261218014500 +0000" stop="20261218020500 +0000" channel="VIASAT6"><title lang="hu">Férjek gyöngye</title></programme>
+<programme start="20261218020500 +0000" stop="20261218023500 +0000" channel="VIASAT6"><title lang="hu">Dumaszínház</title></programme>
+<programme start="20261217051000 +0000" stop="20261217060000 +0000" channel="VIASAT_FILM"><title lang="hu">Elkaptam a gyilkost</title></programme>
+<programme start="20261217060000 +0000" stop="20261217064500 +0000" channel="VIASAT_FILM"><title lang="hu">Szerelmem a gyilkosom</title></programme>
+<programme start="20261217064500 +0000" stop="20261217075000 +0000" channel="VIASAT_FILM"><title lang="hu">A világ legveszélyesebb rabjai</title></programme>
+<programme start="20261217075000 +0000" stop="20261217085000 +0000" channel="VIASAT_FILM"><title lang="hu">Gyilkos fordulat</title></programme>
+<programme start="20261217085000 +0000" stop="20261217091500 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
+<programme start="20261217091500 +0000" stop="20261217095000 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
+<programme start="20261217095000 +0000" stop="20261217105000 +0000" channel="VIASAT_FILM"><title lang="hu">A világ legveszélyesebb rabjai</title></programme>
+<programme start="20261217105000 +0000" stop="20261217115500 +0000" channel="VIASAT_FILM"><title lang="hu">Gyilkos ösztönök</title></programme>
+<programme start="20261217115500 +0000" stop="20261217122000 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
+<programme start="20261217122000 +0000" stop="20261217125500 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
+<programme start="20261217125500 +0000" stop="20261217140000 +0000" channel="VIASAT_FILM"><title lang="hu">A világ leggonoszabb gyilkosai</title></programme>
+<programme start="20261217140000 +0000" stop="20261217150500 +0000" channel="VIASAT_FILM"><title lang="hu">Elkaptam a gyilkost</title></programme>
+<programme start="20261217150500 +0000" stop="20261217161000 +0000" channel="VIASAT_FILM"><title lang="hu">Szerelmem a gyilkosom</title></programme>
+<programme start="20261217161000 +0000" stop="20261217170500 +0000" channel="VIASAT_FILM"><title lang="hu">Gyilkos fordulat</title></programme>
+<programme start="20261217170500 +0000" stop="20261217175500 +0000" channel="VIASAT_FILM"><title lang="hu">Gyilkos ösztönök</title></programme>
+<programme start="20261217175500 +0000" stop="20261217190000 +0000" channel="VIASAT_FILM"><title lang="hu">A világ legveszélyesebb rabjai</title></programme>
+<programme start="20261217190000 +0000" stop="20261217193000 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
+<programme start="20261217193000 +0000" stop="20261217200500 +0000" channel="VIASAT_FILM"><title lang="hu">Bűnügyi akták 2.0</title></programme>
+<programme start="20261217200500 +0000" stop="20261217211000 +0000" channel="VIASAT_FILM"><title lang="hu">A világ leggonoszabb gyilkosai</title></programme>
+<programme start="20261217211000 +0000" stop="20261217234000 +0000" channel="VIASAT_FILM"><title lang="hu">Kurszk</title></programme>
+<programme start="20261217234000 +0000" stop="20261218015000 +0000" channel="VIASAT_FILM"><title lang="hu">Jobs - Gondolkozz másképp</title></programme>
+<programme start="20261218015000 +0000" stop="20261218022000 +0000" channel="VIASAT_FILM"><title lang="hu">Gyilkos fordulat</title></programme>
 </tv>
