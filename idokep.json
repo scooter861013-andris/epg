@@ -3,8 +3,8 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Melegfronti tünetek jelentkezhetnek",
   "focim": "Kicsit enyhébb, felhős idő",
-  "utoljára változott hőmérséklet az időképről": "2026.12.18. 02:35",
-  "flow_last_run": "2026.12.18. 02:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.18. 03:05",
+  "flow_last_run": "2026.12.18. 03:05",
   "current": {
     "temperature": 3,
     "condition": "Pára",
@@ -14,7 +14,7 @@
     {
       "day": "Péntek",
       "max": 9,
-      "min": 1,
+      "min": 3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -22,7 +22,7 @@
     {
       "day": "Szombat",
       "max": 10,
-      "min": 3,
+      "min": 4,
       "condition": "zápor",
       "icon": "🌧️",
       "alert": null
