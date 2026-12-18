@@ -3,11 +3,11 @@
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti tünetek jelentkezhetnek",
   "focim": "Kicsit enyhébb, felhős idő",
-  "updated": "2026.12.18. 15:39",
-  "flow_last_run": "2026.12.18. 15:39",
+  "updated": "2026.12.18. 16:09",
+  "flow_last_run": "2026.12.18. 16:09",
   "current": {
-    "temperature": 7,
-    "condition": "Gyengén felhős",
+    "temperature": 5,
+    "condition": "Erősen felhős",
     "icon": "☁️"
   },
   "forecast_7d": [
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:16",
     "sunset": "15:41",
-    "is_night": false
+    "is_night": true
   }
 }
