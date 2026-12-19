@@ -2,23 +2,15 @@
   "source": "idokep.hu",
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti tünetek jelentkezhetnek",
-  "focim": "Sok lesz a felhő, helyenként eshet is",
-  "updated": "2026.12.19. 19:39",
-  "flow_last_run": "2026.12.19. 19:39",
+  "focim": "Kissé szeles, tavaszias idő, időnként esővel",
+  "updated": "2026.12.19. 20:09",
+  "flow_last_run": "2026.12.19. 20:09",
   "current": {
     "temperature": 5,
     "condition": "Gyenge eső",
     "icon": "🌧️"
   },
   "forecast_7d": [
-    {
-      "day": "Szombat",
-      "max": 10,
-      "min": 3,
-      "condition": "gyenge eső",
-      "icon": "🌧️",
-      "alert": null
-    },
     {
       "day": "Vasárnap",
       "max": 13,
@@ -39,14 +31,14 @@
       "day": "Kedd",
       "max": 11,
       "min": 8,
-      "condition": "zápor",
-      "icon": "🌧️",
+      "condition": "erősen felhős",
+      "icon": "☁️",
       "alert": null
     },
     {
       "day": "Szerda",
       "max": 9,
-      "min": 7,
+      "min": 3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -55,7 +47,7 @@
       "day": "Csütörtök",
       "max": 8,
       "min": 5,
-      "condition": "közepesen felhős",
+      "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
@@ -63,6 +55,14 @@
       "day": "Péntek",
       "max": 7,
       "min": 2,
+      "condition": "közepesen felhős",
+      "icon": "☁️",
+      "alert": null
+    },
+    {
+      "day": "Szombat",
+      "max": 5,
+      "min": 1,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
