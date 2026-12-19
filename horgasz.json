@@ -1,8 +1,8 @@
 {
   "forrás": "idokep.hu",
   "hivatkozás": "https://www.idokep.hu/horgasz",
-  "utoljára_változott_kapásindex": "2026.12.19. 16:50",
-  "utolsó_futás": "2026.12.19. 18:50",
+  "utoljára_változott_kapásindex": "2026.12.19. 20:50",
+  "utolsó_futás": "2026.12.19. 20:50",
   "nap_és_hold": {
     "napkelte": "7:27",
     "napnyugta": "15:54",
@@ -17,16 +17,10 @@
       "minősítés": "Átlagos"
     },
     {
-      "időszak": "Szombat délután",
+      "időszak": "Vasárnap reggel",
       "holdfázis": 3,
       "halikonok_száma": 3,
       "minősítés": "Átlagos"
-    },
-    {
-      "időszak": "Vasárnap reggel",
-      "holdfázis": 3,
-      "halikonok_száma": 4,
-      "minősítés": "Jó"
     },
     {
       "időszak": "Vasárnap délután",
@@ -38,10 +32,10 @@
       "időszak": "Hétfő reggel",
       "holdfázis": 4,
       "halikonok_száma": 4,
-      "minősítés": "Igazi pecaidő"
+      "minősítés": "Jó"
     },
     {
-      "időszak": "Hétfő",
+      "időszak": "Hétfő délután",
       "holdfázis": 4,
       "halikonok_száma": 4,
       "minősítés": "Igazi pecaidő"
@@ -50,13 +44,19 @@
       "időszak": "Kedd",
       "holdfázis": 4,
       "halikonok_száma": 4,
-      "minősítés": "Igazi pecaidő"
+      "minősítés": "Jó"
+    },
+    {
+      "időszak": "Szerda",
+      "holdfázis": 4,
+      "halikonok_száma": 4,
+      "minősítés": "Jó"
     }
   ],
   "dragonball": {
     "sorozat": "Dragon Ball Super: Beerus",
     "utolso_resz": 10,
     "cim": "10. rész: Arany Frieza",
-    "utolso_ellenorzes": "2026.12.19. 18:50"
+    "utolso_ellenorzes": "2026.12.19. 20:50"
   }
 }
