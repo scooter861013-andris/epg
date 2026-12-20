@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti tünetek jelentkezhetnek",
   "focim": "Kissé szeles, tavaszias idő, időnként esővel",
-  "updated": "2026.12.20. 11:39",
-  "flow_last_run": "2026.12.20. 11:39",
+  "updated": "2026.12.20. 12:09",
+  "flow_last_run": "2026.12.20. 12:09",
   "current": {
-    "temperature": 10,
-    "condition": "Zápor",
-    "icon": "🌧️"
+    "temperature": 11,
+    "condition": "Borult",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -69,7 +69,7 @@
     }
   ],
   "sun": {
-    "sunrise": "7:16",
+    "sunrise": "7:17",
     "sunset": "15:42",
     "is_night": false
   }
