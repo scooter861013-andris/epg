@@ -3,17 +3,17 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Melegfronti tünetek jelentkezhetnek",
   "focim": "Kissé szeles, tavaszias idő, időnként esővel",
-  "utoljára változott hőmérséklet az időképről": "2026.12.20. 09:35",
-  "flow_last_run": "2026.12.20. 09:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.20. 10:05",
+  "flow_last_run": "2026.12.20. 10:05",
   "current": {
-    "temperature": 11,
+    "temperature": 12,
     "condition": "Gyenge eső",
     "icon": "🌧️"
   },
   "forecast_7d": [
     {
       "day": "Vasárnap",
-      "max": 13,
+      "max": 14,
       "min": 7,
       "condition": "gyenge eső",
       "icon": "🌧️",
@@ -31,15 +31,15 @@
       "day": "Kedd",
       "max": 11,
       "min": 8,
-      "condition": "erősen felhős",
-      "icon": "☁️",
+      "condition": "gyenge eső",
+      "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Szerda",
       "max": 8,
-      "min": 3,
-      "condition": "erősen felhős",
+      "min": 7,
+      "condition": "borult",
       "icon": "☁️",
       "alert": null
     },
