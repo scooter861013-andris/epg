@@ -2,23 +2,15 @@
   "source": "idokep.hu",
   "location": "Nyiracsad",
   "fronthatas": "Kettősfronti hatás várható",
-  "focim": "Felhős hétfő, de csak néhol eshet",
-  "updated": "2026.12.21. 19:39",
-  "flow_last_run": "2026.12.21. 19:39",
+  "focim": "Elszórt eső, zápor",
+  "updated": "2026.12.21. 20:09",
+  "flow_last_run": "2026.12.21. 20:09",
   "current": {
-    "temperature": 7,
-    "condition": "Erősen felhős",
+    "temperature": 6,
+    "condition": "Borult",
     "icon": "☁️"
   },
   "forecast_7d": [
-    {
-      "day": "Hétfő",
-      "max": 13,
-      "min": 7,
-      "condition": "erősen felhős",
-      "icon": "☁️",
-      "alert": null
-    },
     {
       "day": "Kedd",
       "max": 11,
@@ -31,8 +23,8 @@
       "day": "Szerda",
       "max": 8,
       "min": 7,
-      "condition": "borult",
-      "icon": "☁️",
+      "condition": "gyenge eső",
+      "icon": "🌧️",
       "alert": null
     },
     {
@@ -55,13 +47,21 @@
       "day": "Szombat",
       "max": 6,
       "min": 2,
-      "condition": "közepesen felhős",
+      "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Vasárnap",
       "max": 4,
+      "min": 2,
+      "condition": "erősen felhős",
+      "icon": "☁️",
+      "alert": null
+    },
+    {
+      "day": "Hétfő",
+      "max": 5,
       "min": 2,
       "condition": "erősen felhős",
       "icon": "☁️",
