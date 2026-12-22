@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Gyenge hidegfronti hatás várható",
   "focim": "Borongós, eleinte párás idő",
-  "utoljára változott hőmérséklet az időképről": "2026.12.22. 20:05",
-  "flow_last_run": "2026.12.22. 20:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.22. 21:05",
+  "flow_last_run": "2026.12.22. 21:05",
   "current": {
     "temperature": 8,
-    "condition": "Szitálás",
-    "icon": null
+    "condition": "Borult",
+    "icon": "☁️"
   },
   "forecast_7d": [
     {
@@ -30,7 +30,7 @@
     {
       "day": "Péntek",
       "max": 7,
-      "min": 5,
+      "min": 4,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
@@ -46,7 +46,7 @@
     {
       "day": "Vasárnap",
       "max": 3,
-      "min": 1,
+      "min": 0,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -61,7 +61,7 @@
     },
     {
       "day": "Kedd",
-      "max": 5,
+      "max": 6,
       "min": 3,
       "condition": "közepesen felhős",
       "icon": "☁️",
