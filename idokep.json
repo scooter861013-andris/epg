@@ -3,11 +3,11 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Kettősfronti hatás várható",
   "focim": "Elszórt eső, zápor",
-  "utoljára változott hőmérséklet az időképről": "2026.12.22. 09:05",
-  "flow_last_run": "2026.12.22. 09:05",
+  "utoljára változott hőmérséklet az időképről": "2026.12.22. 09:35",
+  "flow_last_run": "2026.12.22. 09:35",
   "current": {
     "temperature": 8,
-    "condition": "Gyenge eső",
+    "condition": "Eső",
     "icon": "🌧️"
   },
   "forecast_7d": [
@@ -23,8 +23,8 @@
       "day": "Szerda",
       "max": 8,
       "min": 7,
-      "condition": "gyenge eső",
-      "icon": "🌧️",
+      "condition": "borult",
+      "icon": "☁️",
       "alert": null
     },
     {
@@ -47,7 +47,7 @@
       "day": "Szombat",
       "max": 7,
       "min": 1,
-      "condition": "erősen felhős",
+      "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
     },
@@ -55,8 +55,8 @@
       "day": "Vasárnap",
       "max": 3,
       "min": 1,
-      "condition": "erősen felhős",
-      "icon": "☁️",
+      "condition": "gyenge eső",
+      "icon": "🌧️",
       "alert": null
     },
     {
