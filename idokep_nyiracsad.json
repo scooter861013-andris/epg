@@ -3,17 +3,17 @@
   "location": "Nyiracsad",
   "fronthatas": "Kettősfronti hatás várható",
   "focim": "Elszórt eső, zápor",
-  "updated": "2026.12.22. 10:39",
-  "flow_last_run": "2026.12.22. 10:39",
+  "updated": "2026.12.22. 11:09",
+  "flow_last_run": "2026.12.22. 11:09",
   "current": {
     "temperature": 8,
-    "condition": "Erősen felhős",
-    "icon": "☁️"
+    "condition": "Gyenge eső",
+    "icon": "🌧️"
   },
   "forecast_7d": [
     {
       "day": "Kedd",
-      "max": 11,
+      "max": 10,
       "min": 7,
       "condition": "zápor",
       "icon": "🌧️",
