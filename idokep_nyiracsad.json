@@ -3,18 +3,18 @@
   "location": "Nyiracsad",
   "fronthatas": "Kettősfronti hatás",
   "focim": "Esős szenteste jön",
-  "updated": "2026.12.23. 22:39",
-  "flow_last_run": "2026.12.23. 22:39",
+  "updated": "2026.12.23. 23:09",
+  "flow_last_run": "2026.12.23. 23:09",
   "current": {
     "temperature": 6,
-    "condition": "Borult",
-    "icon": "☁️"
+    "condition": "Pára",
+    "icon": null
   },
   "forecast_7d": [
     {
       "day": "Csütörtök",
       "max": 6,
-      "min": 4,
+      "min": 5,
       "condition": "gyenge eső",
       "icon": "🌧️",
       "alert": null
