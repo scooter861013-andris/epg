@@ -1,24 +1,16 @@
 {
   "source": "idokep.hu",
   "location": "Nyiracsad",
-  "fronthatas": "Gyenge hidegfronti hatás várható",
-  "focim": "Borongós, eleinte párás idő",
-  "updated": "2026.12.23. 17:09",
-  "flow_last_run": "2026.12.23. 18:39",
+  "fronthatas": "Kettősfronti hatás",
+  "focim": "Esős szenteste jön",
+  "updated": "2026.12.23. 19:09",
+  "flow_last_run": "2026.12.23. 19:09",
   "current": {
     "temperature": 7,
-    "condition": "Borult",
-    "icon": "☁️"
+    "condition": "Gyenge eső",
+    "icon": "🌧️"
   },
   "forecast_7d": [
-    {
-      "day": "Szerda",
-      "max": 8,
-      "min": 6,
-      "condition": "borult",
-      "icon": "☁️",
-      "alert": null
-    },
     {
       "day": "Csütörtök",
       "max": 6,
@@ -46,9 +38,9 @@
     {
       "day": "Vasárnap",
       "max": 3,
-      "min": 0,
-      "condition": "erősen felhős",
-      "icon": "☁️",
+      "min": -1,
+      "condition": "pára",
+      "icon": null,
       "alert": null
     },
     {
@@ -63,8 +55,16 @@
       "day": "Kedd",
       "max": 7,
       "min": 3,
-      "condition": "közepesen felhős",
+      "condition": "erősen felhős",
       "icon": "☁️",
+      "alert": null
+    },
+    {
+      "day": "Szerda",
+      "max": 8,
+      "min": 2,
+      "condition": "gyenge eső",
+      "icon": "🌧️",
       "alert": null
     }
   ],
