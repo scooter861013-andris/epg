@@ -3,8 +3,8 @@
   "location": "Nyiracsad",
   "fronthatas": "Gyenge hidegfronti hatás várható",
   "focim": "Borongós, eleinte párás idő",
-  "updated": "2026.12.23. 14:39",
-  "flow_last_run": "2026.12.23. 14:39",
+  "updated": "2026.12.23. 15:09",
+  "flow_last_run": "2026.12.23. 15:09",
   "current": {
     "temperature": 8,
     "condition": "Borult",
@@ -14,7 +14,7 @@
     {
       "day": "Szerda",
       "max": 8,
-      "min": 7,
+      "min": 6,
       "condition": "borult",
       "icon": "☁️",
       "alert": null
@@ -29,7 +29,7 @@
     },
     {
       "day": "Péntek",
-      "max": 7,
+      "max": 6,
       "min": 4,
       "condition": "erősen felhős",
       "icon": "☁️",
@@ -46,15 +46,15 @@
     {
       "day": "Vasárnap",
       "max": 3,
-      "min": -1,
+      "min": 0,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Hétfő",
-      "max": 4,
-      "min": 2,
+      "max": 3,
+      "min": 1,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
