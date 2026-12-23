@@ -4,7 +4,7 @@
   "fronthatas": "Gyenge hidegfronti hatás várható",
   "focim": "Borongós, eleinte párás idő",
   "updated": "2026.12.23. 15:09",
-  "flow_last_run": "2026.12.23. 15:39",
+  "flow_last_run": "2026.12.23. 16:09",
   "current": {
     "temperature": 8,
     "condition": "Borult",
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:18",
     "sunset": "15:44",
-    "is_night": false
+    "is_night": true
   }
 }
