@@ -3,8 +3,8 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Ködös reggel után pár órás napsütés",
-  "updated": "2026.12.24. 18:09",
-  "flow_last_run": "2026.12.24. 18:09",
+  "updated": "2026.12.24. 18:39",
+  "flow_last_run": "2026.12.24. 18:39",
   "current": {
     "temperature": 4,
     "condition": "Eső",
@@ -47,7 +47,7 @@
       "day": "Kedd",
       "max": 8,
       "min": 3,
-      "condition": "erősen felhős",
+      "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
     },
@@ -55,15 +55,15 @@
       "day": "Szerda",
       "max": 9,
       "min": 4,
-      "condition": "gyenge eső",
-      "icon": "🌧️",
+      "condition": "erősen felhős",
+      "icon": "☁️",
       "alert": null
     },
     {
       "day": "Csütörtök",
       "max": 10,
       "min": 7,
-      "condition": "eső",
+      "condition": "eső viharos széllel",
       "icon": "🌧️",
       "alert": null
     }
