@@ -1,10 +1,10 @@
 {
   "source": "idokep.hu",
   "location": "Nyiracsad",
-  "fronthatas": "Kettősfronti hatás",
-  "focim": "Esős szenteste jön",
-  "updated": "2026.12.24. 17:39",
-  "flow_last_run": "2026.12.24. 17:39",
+  "fronthatas": "Hidegfronti hatás várható",
+  "focim": "Ködös reggel után pár órás napsütés",
+  "updated": "2026.12.24. 18:09",
+  "flow_last_run": "2026.12.24. 18:09",
   "current": {
     "temperature": 4,
     "condition": "Eső",
@@ -12,18 +12,10 @@
   },
   "forecast_7d": [
     {
-      "day": "Csütörtök",
-      "max": 6,
-      "min": 4,
-      "condition": "gyenge eső",
-      "icon": "🌧️",
-      "alert": null
-    },
-    {
       "day": "Péntek",
       "max": 6,
       "min": 5,
-      "condition": "erősen felhős",
+      "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
     },
@@ -46,7 +38,7 @@
     {
       "day": "Hétfő",
       "max": 3,
-      "min": 1,
+      "min": -1,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -64,6 +56,14 @@
       "max": 9,
       "min": 4,
       "condition": "gyenge eső",
+      "icon": "🌧️",
+      "alert": null
+    },
+    {
+      "day": "Csütörtök",
+      "max": 10,
+      "min": 7,
+      "condition": "eső",
       "icon": "🌧️",
       "alert": null
     }
