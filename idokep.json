@@ -3,8 +3,8 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Kettősfronti hatás",
   "focim": "Esős szenteste jön",
-  "utoljára változott hőmérséklet az időképről": "2026.12.24. 14:35",
-  "flow_last_run": "2026.12.24. 14:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.24. 15:05",
+  "flow_last_run": "2026.12.24. 15:05",
   "current": {
     "temperature": 6,
     "condition": "Borult",
@@ -30,22 +30,22 @@
     {
       "day": "Szombat",
       "max": 8,
-      "min": 3,
+      "min": 2,
       "condition": "gyengén felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 3,
-      "min": -1,
+      "max": 2,
+      "min": -2,
       "condition": "köd",
       "icon": "🌫️",
       "alert": null
     },
     {
       "day": "Hétfő",
-      "max": 3,
+      "max": 4,
       "min": 2,
       "condition": "erősen felhős",
       "icon": "☁️",
@@ -53,8 +53,8 @@
     },
     {
       "day": "Kedd",
-      "max": 7,
-      "min": 3,
+      "max": 9,
+      "min": 4,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
