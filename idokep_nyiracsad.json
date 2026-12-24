@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Ködös reggel után pár órás napsütés",
-  "updated": "2026.12.24. 20:39",
-  "flow_last_run": "2026.12.24. 20:39",
+  "updated": "2026.12.24. 21:09",
+  "flow_last_run": "2026.12.24. 21:09",
   "current": {
     "temperature": 4,
-    "condition": "Gyenge eső",
-    "icon": "🌧️"
+    "condition": "Szitálás",
+    "icon": null
   },
   "forecast_7d": [
     {
@@ -22,7 +22,7 @@
     {
       "day": "Szombat",
       "max": 8,
-      "min": 2,
+      "min": 1,
       "condition": "gyengén felhős",
       "icon": "☁️",
       "alert": null
@@ -30,14 +30,14 @@
     {
       "day": "Vasárnap",
       "max": 3,
-      "min": -1,
+      "min": -2,
       "condition": "köd",
       "icon": "🌫️",
       "alert": null
     },
     {
       "day": "Hétfő",
-      "max": 3,
+      "max": 4,
       "min": -1,
       "condition": "erősen felhős",
       "icon": "☁️",
@@ -46,7 +46,7 @@
     {
       "day": "Kedd",
       "max": 8,
-      "min": 3,
+      "min": 4,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
