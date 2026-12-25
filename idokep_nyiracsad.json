@@ -2,23 +2,15 @@
   "source": "idokep.hu",
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
-  "focim": "Pár órára kisüt a nap",
-  "updated": "2026.12.25. 18:09",
-  "flow_last_run": "2026.12.25. 18:39",
+  "focim": "Kissé szeles, de napos időt hoz karácsony második napja",
+  "updated": "2026.12.25. 19:09",
+  "flow_last_run": "2026.12.25. 19:09",
   "current": {
-    "temperature": 3,
+    "temperature": 2,
     "condition": "Erősen felhős",
     "icon": "☁️"
   },
   "forecast_7d": [
-    {
-      "day": "Péntek",
-      "max": 6,
-      "min": 3,
-      "condition": "közepesen felhős",
-      "icon": "☁️",
-      "alert": null
-    },
     {
       "day": "Szombat",
       "max": 8,
@@ -46,7 +38,7 @@
     {
       "day": "Kedd",
       "max": 7,
-      "min": 3,
+      "min": 1,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
@@ -64,6 +56,14 @@
       "max": 9,
       "min": 6,
       "condition": "eső viharos széllel",
+      "icon": "🌧️",
+      "alert": null
+    },
+    {
+      "day": "Péntek",
+      "max": 7,
+      "min": 6,
+      "condition": "zápor",
       "icon": "🌧️",
       "alert": null
     }
