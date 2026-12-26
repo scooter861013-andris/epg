@@ -1,23 +1,17 @@
 {
   "forrás": "idokep.hu",
   "hivatkozás": "https://www.idokep.hu/horgasz",
-  "utoljára_változott_kapásindex": "2026.12.26. 10:50",
-  "utolsó_futás": "2026.12.26. 18:50",
+  "utoljára_változott_kapásindex": "2026.12.26. 20:50",
+  "utolsó_futás": "2026.12.26. 20:50",
   "nap_és_hold": {
-    "napkelte": "7:28",
-    "napnyugta": "15:54",
+    "napkelte": "7:30",
+    "napnyugta": "15:58",
     "holdkelte": "19:05",
     "holdnyugta": "9:35"
   },
   "előrejelzés": [
     {
       "időszak": "Most",
-      "holdfázis": 5,
-      "halikonok_száma": 2,
-      "minősítés": "Alacsony"
-    },
-    {
-      "időszak": "Szombat délután",
       "holdfázis": 5,
       "halikonok_száma": 2,
       "minősítés": "Alacsony"
@@ -41,7 +35,7 @@
       "minősítés": "Rossz"
     },
     {
-      "időszak": "Hétfő",
+      "időszak": "Hétfő délután",
       "holdfázis": 6,
       "halikonok_száma": 1,
       "minősítés": "Rossz"
@@ -51,12 +45,18 @@
       "holdfázis": 6,
       "halikonok_száma": 1,
       "minősítés": "Rossz"
+    },
+    {
+      "időszak": "Szerda",
+      "holdfázis": 6,
+      "halikonok_száma": 1,
+      "minősítés": "Rossz"
     }
   ],
   "dragonball": {
     "sorozat": "Dragon Ball Super: Beerus",
     "utolso_resz": 11,
     "cim": "11. rész. Frieza végső csatája",
-    "utolso_ellenorzes": "2026.12.26. 18:50"
+    "utolso_ellenorzes": "2026.12.26. 20:50"
   }
 }
