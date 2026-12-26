@@ -1,24 +1,16 @@
 {
   "source": "idokep.hu",
   "location": "Hajduhadhaz",
-  "fronthatas": "Nem várható fronthatás",
-  "focim": "Kissé szeles, de napos időt hoz karácsony második napja",
-  "utoljára változott hőmérséklet az időképről": "2026.12.26. 18:35",
-  "flow_last_run": "2026.12.26. 19:35",
+  "fronthatas": "Hidegfronti hatás várható",
+  "focim": "Ködös hétzárás",
+  "utoljára változott hőmérséklet az időképről": "2026.12.26. 20:05",
+  "flow_last_run": "2026.12.26. 20:05",
   "current": {
-    "temperature": 0,
+    "temperature": -1,
     "condition": "Derült",
     "icon": "🌙"
   },
   "forecast_7d": [
-    {
-      "day": "Szombat",
-      "max": 8,
-      "min": -1,
-      "condition": "derült",
-      "icon": "🌙",
-      "alert": null
-    },
     {
       "day": "Vasárnap",
       "max": 2,
@@ -46,7 +38,7 @@
     {
       "day": "Szerda",
       "max": 8,
-      "min": 4,
+      "min": 1,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -65,6 +57,14 @@
       "min": 7,
       "condition": "zápor",
       "icon": "🌧️",
+      "alert": null
+    },
+    {
+      "day": "Szombat",
+      "max": 9,
+      "min": 5,
+      "condition": "közepesen felhős",
+      "icon": "☁️",
       "alert": null
     }
   ],
