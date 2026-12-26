@@ -3,12 +3,12 @@
   "location": "Nyiracsad",
   "fronthatas": "Nem várható fronthatás",
   "focim": "Kissé szeles, de napos időt hoz karácsony második napja",
-  "updated": "2026.12.26. 06:39",
-  "flow_last_run": "2026.12.26. 07:09",
+  "updated": "2026.12.26. 07:39",
+  "flow_last_run": "2026.12.26. 07:39",
   "current": {
-    "temperature": 1,
-    "condition": "Gyengén felhős",
-    "icon": "☁️"
+    "temperature": 0,
+    "condition": "Derült",
+    "icon": "🌙"
   },
   "forecast_7d": [
     {
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:19",
     "sunset": "15:45",
-    "is_night": true
+    "is_night": false
   }
 }
