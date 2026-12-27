@@ -3,11 +3,11 @@
   "location": "Nyiracsad",
   "fronthatas": "Hideg-, majd melegfronti hatás",
   "focim": "Vegyes csapadék érkezik, havazni is fog",
-  "updated": "2026.12.27. 20:39",
-  "flow_last_run": "2026.12.27. 20:39",
+  "updated": "2026.12.27. 21:09",
+  "flow_last_run": "2026.12.27. 21:09",
   "current": {
     "temperature": 0,
-    "condition": "Borult",
+    "condition": "Erősen felhős",
     "icon": "☁️"
   },
   "forecast_7d": [
@@ -22,7 +22,7 @@
     {
       "day": "Kedd",
       "max": 6,
-      "min": 2,
+      "min": 3,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
@@ -30,7 +30,7 @@
     {
       "day": "Szerda",
       "max": 8,
-      "min": 3,
+      "min": 4,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -45,7 +45,7 @@
     },
     {
       "day": "Péntek",
-      "max": 8,
+      "max": 7,
       "min": 6,
       "condition": "zápor",
       "icon": "🌧️",
@@ -53,7 +53,7 @@
     },
     {
       "day": "Szombat",
-      "max": 8,
+      "max": 9,
       "min": 2,
       "condition": "zápor",
       "icon": "🌧️",
