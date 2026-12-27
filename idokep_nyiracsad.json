@@ -3,10 +3,10 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Ködös hétzárás",
-  "updated": "2026.12.27. 06:39",
-  "flow_last_run": "2026.12.27. 06:39",
+  "updated": "2026.12.27. 07:09",
+  "flow_last_run": "2026.12.27. 07:09",
   "current": {
-    "temperature": -3,
+    "temperature": -2,
     "condition": "Köd",
     "icon": "🌫️"
   },
@@ -14,7 +14,7 @@
     {
       "day": "Vasárnap",
       "max": 2,
-      "min": -3,
+      "min": -2,
       "condition": "köd",
       "icon": "🌫️",
       "alert": null
