@@ -3,18 +3,18 @@
   "location": "Nyiracsad",
   "fronthatas": "Hideg-, majd melegfronti hatás",
   "focim": "Vegyes csapadék érkezik, havazni is fog",
-  "updated": "2026.12.28. 03:39",
-  "flow_last_run": "2026.12.28. 03:39",
+  "updated": "2026.12.28. 04:09",
+  "flow_last_run": "2026.12.28. 04:09",
   "current": {
     "temperature": 0,
-    "condition": "Havas eső",
-    "icon": "🌧️"
+    "condition": "Havazás",
+    "icon": "❄️"
   },
   "forecast_7d": [
     {
       "day": "Hétfő",
       "max": 3,
-      "min": 1,
+      "min": 0,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
