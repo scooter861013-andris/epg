@@ -3,17 +3,17 @@
   "location": "Nyiracsad",
   "fronthatas": "Hideg-, majd melegfronti hatás",
   "focim": "Vegyes csapadék érkezik, havazni is fog",
-  "updated": "2026.12.28. 14:39",
-  "flow_last_run": "2026.12.28. 14:39",
+  "updated": "2026.12.28. 15:09",
+  "flow_last_run": "2026.12.28. 15:09",
   "current": {
     "temperature": 1,
-    "condition": "Pára",
-    "icon": null
+    "condition": "Köd",
+    "icon": "🌫️"
   },
   "forecast_7d": [
     {
       "day": "Hétfő",
-      "max": 3,
+      "max": 4,
       "min": 0,
       "condition": "havas eső",
       "icon": "🌧️",
@@ -21,7 +21,7 @@
     },
     {
       "day": "Kedd",
-      "max": 6,
+      "max": 7,
       "min": 3,
       "condition": "közepesen felhős",
       "icon": "☁️",
@@ -38,15 +38,15 @@
     {
       "day": "Csütörtök",
       "max": 9,
-      "min": 5,
+      "min": 4,
       "condition": "gyenge eső",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Péntek",
-      "max": 8,
-      "min": 5,
+      "max": 7,
+      "min": 6,
       "condition": "zápor",
       "icon": "🌧️",
       "alert": null
@@ -54,7 +54,7 @@
     {
       "day": "Szombat",
       "max": 8,
-      "min": 1,
+      "min": 2,
       "condition": "zápor",
       "icon": "🌧️",
       "alert": null
@@ -62,7 +62,7 @@
     {
       "day": "Vasárnap",
       "max": 6,
-      "min": 4,
+      "min": 5,
       "condition": "eső viharos széllel",
       "icon": "🌧️",
       "alert": null
