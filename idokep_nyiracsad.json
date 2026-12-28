@@ -3,17 +3,17 @@
   "location": "Nyiracsad",
   "fronthatas": "Frontmentes idő",
   "focim": "Reggel ónos eső eshet",
-  "updated": "2026.12.28. 19:39",
-  "flow_last_run": "2026.12.28. 20:39",
+  "updated": "2026.12.28. 21:09",
+  "flow_last_run": "2026.12.28. 21:09",
   "current": {
     "temperature": 3,
-    "condition": "Gyenge eső",
+    "condition": "Eső",
     "icon": "🌧️"
   },
   "forecast_7d": [
     {
       "day": "Kedd",
-      "max": 7,
+      "max": 6,
       "min": 3,
       "condition": "közepesen felhős",
       "icon": "☁️",
@@ -21,8 +21,8 @@
     },
     {
       "day": "Szerda",
-      "max": 8,
-      "min": 4,
+      "max": 7,
+      "min": 3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
@@ -46,23 +46,23 @@
     {
       "day": "Szombat",
       "max": 8,
-      "min": 2,
+      "min": 1,
       "condition": "zápor",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 6,
-      "min": 5,
+      "max": 8,
+      "min": 6,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Hétfő",
-      "max": 4,
-      "min": 3,
+      "max": 6,
+      "min": 5,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
