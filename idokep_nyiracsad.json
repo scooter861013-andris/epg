@@ -3,17 +3,17 @@
   "location": "Nyiracsad",
   "fronthatas": "Frontmentes idő",
   "focim": "Felszakadozik a felhőzet",
-  "updated": "2026.12.29. 14:39",
-  "flow_last_run": "2026.12.29. 14:39",
+  "updated": "2026.12.29. 15:09",
+  "flow_last_run": "2026.12.29. 15:09",
   "current": {
-    "temperature": 7,
-    "condition": "Borult",
-    "icon": "☁️"
+    "temperature": 6,
+    "condition": "Derült",
+    "icon": "🌙"
   },
   "forecast_7d": [
     {
       "day": "Kedd",
-      "max": 7,
+      "max": 6,
       "min": 3,
       "condition": "közepesen felhős",
       "icon": "☁️",
@@ -30,7 +30,7 @@
     {
       "day": "Csütörtök",
       "max": 9,
-      "min": 4,
+      "min": 3,
       "condition": "gyenge eső",
       "icon": "🌧️",
       "alert": null
@@ -45,15 +45,15 @@
     },
     {
       "day": "Szombat",
-      "max": 7,
-      "min": 1,
+      "max": 8,
+      "min": 2,
       "condition": "zápor",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 7,
+      "max": 6,
       "min": 6,
       "condition": "havas eső",
       "icon": "🌧️",
