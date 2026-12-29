@@ -2,9 +2,9 @@
   "source": "idokep.hu",
   "location": "Nyiracsad",
   "fronthatas": "Frontmentes idő",
-  "focim": "Reggel ónos eső eshet",
-  "updated": "2026.12.29. 08:39",
-  "flow_last_run": "2026.12.29. 08:39",
+  "focim": "Felszakadozik a felhőzet",
+  "updated": "2026.12.29. 09:09",
+  "flow_last_run": "2026.12.29. 09:09",
   "current": {
     "temperature": 3,
     "condition": "Köd",
@@ -29,8 +29,8 @@
     },
     {
       "day": "Csütörtök",
-      "max": 10,
-      "min": 5,
+      "max": 9,
+      "min": 4,
       "condition": "gyenge eső",
       "icon": "🌧️",
       "alert": null
@@ -38,22 +38,22 @@
     {
       "day": "Péntek",
       "max": 7,
-      "min": 4,
+      "min": 7,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Szombat",
-      "max": 8,
-      "min": 2,
+      "max": 7,
+      "min": 1,
       "condition": "zápor",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 8,
+      "max": 7,
       "min": 6,
       "condition": "havas eső",
       "icon": "🌧️",
@@ -61,8 +61,8 @@
     },
     {
       "day": "Hétfő",
-      "max": 5,
-      "min": 4,
+      "max": 3,
+      "min": 2,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
