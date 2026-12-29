@@ -3,8 +3,8 @@
   "location": "Nyiracsad",
   "fronthatas": "Frontmentes idő",
   "focim": "Reggel ónos eső eshet",
-  "updated": "2026.12.29. 03:09",
-  "flow_last_run": "2026.12.29. 03:09",
+  "updated": "2026.12.29. 03:39",
+  "flow_last_run": "2026.12.29. 03:39",
   "current": {
     "temperature": 4,
     "condition": "Pára",
@@ -62,7 +62,7 @@
     {
       "day": "Hétfő",
       "max": 5,
-      "min": 5,
+      "min": 4,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
