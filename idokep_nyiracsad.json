@@ -3,10 +3,10 @@
   "location": "Nyiracsad",
   "fronthatas": "Melegfronti jellegű tünetek",
   "focim": "Felhős idővel hangolódunk a szilveszterre",
-  "updated": "2026.12.30. 18:09",
-  "flow_last_run": "2026.12.30. 18:09",
+  "updated": "2026.12.30. 18:39",
+  "flow_last_run": "2026.12.30. 18:39",
   "current": {
-    "temperature": 3,
+    "temperature": 4,
     "condition": "Gyengén felhős",
     "icon": "☁️"
   },
@@ -14,7 +14,7 @@
     {
       "day": "Szerda",
       "max": 8,
-      "min": 2,
+      "min": 3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
