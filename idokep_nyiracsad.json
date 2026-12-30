@@ -3,11 +3,11 @@
   "location": "Nyiracsad",
   "fronthatas": "Meleg-, majd hidegfronti hatás",
   "focim": "Szeles, gyakran esős szilveszter",
-  "updated": "2026.12.30. 20:39",
-  "flow_last_run": "2026.12.30. 20:39",
+  "updated": "2026.12.30. 21:09",
+  "flow_last_run": "2026.12.30. 21:09",
   "current": {
     "temperature": 5,
-    "condition": "Borult",
+    "condition": "Erősen felhős",
     "icon": "☁️"
   },
   "forecast_7d": [
@@ -29,7 +29,7 @@
     },
     {
       "day": "Szombat",
-      "max": 8,
+      "max": 7,
       "min": 2,
       "condition": "eső viharos széllel",
       "icon": "🌧️",
@@ -37,7 +37,7 @@
     },
     {
       "day": "Vasárnap",
-      "max": 6,
+      "max": 5,
       "min": 5,
       "condition": "havas eső",
       "icon": "🌧️",
@@ -45,7 +45,7 @@
     },
     {
       "day": "Hétfő",
-      "max": 3,
+      "max": 2,
       "min": 2,
       "condition": "havas eső",
       "icon": "🌧️",
