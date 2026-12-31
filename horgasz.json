@@ -1,23 +1,17 @@
 {
   "forrás": "idokep.hu",
   "hivatkozás": "https://www.idokep.hu/horgasz",
-  "utoljára_változott_kapásindex": "2026.12.30. 20:50",
-  "utolsó_futás": "2026.12.31. 06:50",
+  "utoljára_változott_kapásindex": "2026.12.31. 08:50",
+  "utolsó_futás": "2026.12.31. 08:50",
   "nap_és_hold": {
-    "napkelte": "7:24",
-    "napnyugta": "16:00",
+    "napkelte": "7:27",
+    "napnyugta": "15:53",
     "holdkelte": "0:19",
     "holdnyugta": "11:13"
   },
   "előrejelzés": [
     {
       "időszak": "Most",
-      "holdfázis": 6,
-      "halikonok_száma": 1,
-      "minősítés": "Rossz"
-    },
-    {
-      "időszak": "Csütörtök reggel",
       "holdfázis": 6,
       "halikonok_száma": 1,
       "minősítés": "Rossz"
@@ -41,6 +35,12 @@
       "minősítés": "Rossz"
     },
     {
+      "időszak": "Szombat reggel",
+      "holdfázis": 7,
+      "halikonok_száma": 2,
+      "minősítés": "Alacsony"
+    },
+    {
       "időszak": "Szombat",
       "holdfázis": 7,
       "halikonok_száma": 3,
@@ -57,6 +57,6 @@
     "sorozat": "Dragon Ball Super: Beerus",
     "utolso_resz": 12,
     "cim": "12. rész: A 6-os Univerzum Pusztítás Istene",
-    "utolso_ellenorzes": "2026.12.31. 06:50"
+    "utolso_ellenorzes": "2026.12.31. 08:50"
   }
 }
