@@ -3,11 +3,11 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Kezdetben szükség lesz az esernyőkre",
-  "updated": "2026.12.31. 18:39",
-  "flow_last_run": "2026.12.31. 18:39",
+  "updated": "2026.12.31. 19:09",
+  "flow_last_run": "2026.12.31. 19:09",
   "current": {
     "temperature": 8,
-    "condition": "Zápor",
+    "condition": "Gyenge eső",
     "icon": "🌧️"
   },
   "forecast_7d": [
@@ -47,8 +47,8 @@
       "day": "Kedd",
       "max": 3,
       "min": 1,
-      "condition": "havazás",
-      "icon": "❄️",
+      "condition": "havas eső",
+      "icon": "🌧️",
       "alert": null
     },
     {
