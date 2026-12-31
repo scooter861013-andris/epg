@@ -3,11 +3,11 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Meleg-, majd hidegfronti hatás",
   "focim": "Szeles, gyakran esős szilveszter",
-  "utoljára változott hőmérséklet az időképről": "2026.12.31. 16:35",
-  "flow_last_run": "2026.12.31. 16:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.31. 17:05",
+  "flow_last_run": "2026.12.31. 17:05",
   "current": {
     "temperature": 10,
-    "condition": "Erősen felhős",
+    "condition": "Borult",
     "icon": "☁️"
   },
   "forecast_7d": [
@@ -21,7 +21,7 @@
     },
     {
       "day": "Péntek",
-      "max": 8,
+      "max": 9,
       "min": 6,
       "condition": "gyengén felhős",
       "icon": "☁️",
