@@ -3,8 +3,8 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Kezdetben szükség lesz az esernyőkre",
-  "utoljára változott hőmérséklet az időképről": "2026.12.31. 20:05",
-  "flow_last_run": "2026.12.31. 20:35",
+  "utoljára változott hőmérséklet az időképről": "2026.12.31. 21:05",
+  "flow_last_run": "2026.12.31. 21:05",
   "current": {
     "temperature": 9,
     "condition": "Gyenge eső",
@@ -22,15 +22,15 @@
     {
       "day": "Szombat",
       "max": 7,
-      "min": 2,
+      "min": 3,
       "condition": "eső",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 6,
-      "min": 5,
+      "max": 4,
+      "min": 3,
       "condition": "eső viharos széllel",
       "icon": "🌧️",
       "alert": null
