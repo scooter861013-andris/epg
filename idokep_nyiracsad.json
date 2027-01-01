@@ -3,8 +3,8 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Kezdetben szükség lesz az esernyőkre",
-  "updated": "2027.01.01. 02:39",
-  "flow_last_run": "2027.01.01. 02:39",
+  "updated": "2027.01.01. 03:09",
+  "flow_last_run": "2027.01.01. 03:09",
   "current": {
     "temperature": 9,
     "condition": "Gyenge eső",
@@ -13,7 +13,7 @@
   "forecast_7d": [
     {
       "day": "Péntek",
-      "max": 9,
+      "max": 8,
       "min": 6,
       "condition": "közepesen felhős",
       "icon": "☁️",
@@ -21,16 +21,16 @@
     },
     {
       "day": "Szombat",
-      "max": 8,
-      "min": 3,
+      "max": 7,
+      "min": 2,
       "condition": "eső",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 5,
-      "min": 4,
+      "max": 4,
+      "min": 3,
       "condition": "eső viharos széllel",
       "icon": "🌧️",
       "alert": null
@@ -62,7 +62,7 @@
     {
       "day": "Csütörtök",
       "max": 2,
-      "min": 0,
+      "min": -1,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
