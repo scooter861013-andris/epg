@@ -3,10 +3,10 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Kissé szeles, de enyhe idővel indul az új év",
-  "utoljára változott hőmérséklet az időképről": "2027.01.01. 15:05",
-  "flow_last_run": "2027.01.01. 15:05",
+  "utoljára változott hőmérséklet az időképről": "2027.01.01. 15:35",
+  "flow_last_run": "2027.01.01. 15:35",
   "current": {
-    "temperature": 7,
+    "temperature": 6,
     "condition": "Derült",
     "icon": "🌙"
   },
@@ -61,7 +61,7 @@
     },
     {
       "day": "Csütörtök",
-      "max": 1,
+      "max": 2,
       "min": -1,
       "condition": "havas eső",
       "icon": "🌧️",
