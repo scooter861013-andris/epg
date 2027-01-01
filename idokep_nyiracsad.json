@@ -3,8 +3,8 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Kissé szeles, de enyhe idővel indul az új év",
-  "updated": "2027.01.01. 14:39",
-  "flow_last_run": "2027.01.01. 14:39",
+  "updated": "2027.01.01. 15:09",
+  "flow_last_run": "2027.01.01. 15:09",
   "current": {
     "temperature": 7,
     "condition": "Derült",
@@ -13,7 +13,7 @@
   "forecast_7d": [
     {
       "day": "Péntek",
-      "max": 7,
+      "max": 8,
       "min": 3,
       "condition": "közepesen felhős",
       "icon": "☁️",
@@ -21,7 +21,7 @@
     },
     {
       "day": "Szombat",
-      "max": 8,
+      "max": 7,
       "min": 3,
       "condition": "eső",
       "icon": "🌧️",
@@ -45,7 +45,7 @@
     },
     {
       "day": "Kedd",
-      "max": 3,
+      "max": 2,
       "min": 1,
       "condition": "havas eső",
       "icon": "🌧️",
