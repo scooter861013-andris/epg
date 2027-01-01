@@ -2,23 +2,15 @@
   "source": "idokep.hu",
   "location": "Hajduhadhaz",
   "fronthatas": "Hidegfronti hatás várható",
-  "focim": "Kissé szeles, de enyhe idővel indul az új év",
-  "utoljára változott hőmérséklet az időképről": "2027.01.01. 19:35",
-  "flow_last_run": "2027.01.01. 19:35",
+  "focim": "Esősen indul az év első hétvégéje",
+  "utoljára változott hőmérséklet az időképről": "2027.01.01. 20:05",
+  "flow_last_run": "2027.01.01. 20:05",
   "current": {
     "temperature": 2,
     "condition": "Derült",
     "icon": "🌙"
   },
   "forecast_7d": [
-    {
-      "day": "Péntek",
-      "max": 8,
-      "min": 2,
-      "condition": "közepesen felhős",
-      "icon": "☁️",
-      "alert": null
-    },
     {
       "day": "Szombat",
       "max": 7,
@@ -31,7 +23,7 @@
       "day": "Vasárnap",
       "max": 4,
       "min": 4,
-      "condition": "eső viharos széllel",
+      "condition": "gyenge eső",
       "icon": "🌧️",
       "alert": null
     },
@@ -46,9 +38,9 @@
     {
       "day": "Kedd",
       "max": 2,
-      "min": 1,
-      "condition": "havas eső",
-      "icon": "🌧️",
+      "min": 0,
+      "condition": "hószállingózás",
+      "icon": "❄️",
       "alert": null
     },
     {
@@ -63,6 +55,14 @@
       "day": "Csütörtök",
       "max": 2,
       "min": -1,
+      "condition": "havas eső",
+      "icon": "🌧️",
+      "alert": null
+    },
+    {
+      "day": "Péntek",
+      "max": 3,
+      "min": 0,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
