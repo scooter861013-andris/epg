@@ -3,12 +3,12 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Kezdetben szükség lesz az esernyőkre",
-  "utoljára változott hőmérséklet az időképről": "2027.01.01. 02:35",
-  "flow_last_run": "2027.01.01. 02:35",
+  "utoljára változott hőmérséklet az időképről": "2027.01.01. 03:05",
+  "flow_last_run": "2027.01.01. 03:05",
   "current": {
     "temperature": 8,
-    "condition": "Erősen felhős",
-    "icon": "☁️"
+    "condition": "Gyenge eső",
+    "icon": "🌧️"
   },
   "forecast_7d": [
     {
@@ -21,15 +21,15 @@
     },
     {
       "day": "Szombat",
-      "max": 7,
-      "min": 3,
+      "max": 6,
+      "min": 2,
       "condition": "eső",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 4,
+      "max": 3,
       "min": 3,
       "condition": "eső viharos széllel",
       "icon": "🌧️",
@@ -37,8 +37,8 @@
     },
     {
       "day": "Hétfő",
-      "max": 2,
-      "min": 2,
+      "max": 1,
+      "min": 1,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
