@@ -3,10 +3,10 @@
   "location": "Nyiracsad",
   "fronthatas": "Hidegfronti hatás várható",
   "focim": "Kissé szeles, de enyhe idővel indul az új év",
-  "updated": "2027.01.01. 15:39",
-  "flow_last_run": "2027.01.01. 15:39",
+  "updated": "2027.01.01. 16:09",
+  "flow_last_run": "2027.01.01. 16:09",
   "current": {
-    "temperature": 6,
+    "temperature": 5,
     "condition": "Derült",
     "icon": "🌙"
   },
@@ -14,7 +14,7 @@
     {
       "day": "Péntek",
       "max": 8,
-      "min": 3,
+      "min": 2,
       "condition": "közepesen felhős",
       "icon": "☁️",
       "alert": null
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:20",
     "sunset": "15:50",
-    "is_night": false
+    "is_night": true
   }
 }
