@@ -3,8 +3,8 @@
   "location": "Nyiracsad",
   "fronthatas": "Kettősfronti hatás",
   "focim": "Esősen indul az év első hétvégéje",
-  "updated": "2027.01.01. 20:09",
-  "flow_last_run": "2027.01.01. 20:39",
+  "updated": "2027.01.01. 21:09",
+  "flow_last_run": "2027.01.01. 21:09",
   "current": {
     "temperature": 2,
     "condition": "Derült",
@@ -13,16 +13,16 @@
   "forecast_7d": [
     {
       "day": "Szombat",
-      "max": 7,
-      "min": 3,
+      "max": 8,
+      "min": 2,
       "condition": "eső",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Vasárnap",
-      "max": 5,
-      "min": 4,
+      "max": 7,
+      "min": 6,
       "condition": "gyenge eső",
       "icon": "🌧️",
       "alert": null
