@@ -3,17 +3,17 @@
   "location": "Nyiracsad",
   "fronthatas": "Kettősfronti hatás",
   "focim": "Esősen indul az év első hétvégéje",
-  "updated": "2027.01.02. 08:39",
-  "flow_last_run": "2027.01.02. 08:39",
+  "updated": "2027.01.02. 09:09",
+  "flow_last_run": "2027.01.02. 09:09",
   "current": {
-    "temperature": 5,
-    "condition": "Gyenge eső",
+    "temperature": 6,
+    "condition": "Zápor",
     "icon": "🌧️"
   },
   "forecast_7d": [
     {
       "day": "Szombat",
-      "max": 8,
+      "max": 7,
       "min": 3,
       "condition": "eső",
       "icon": "🌧️",
@@ -22,14 +22,14 @@
     {
       "day": "Vasárnap",
       "max": 7,
-      "min": 7,
+      "min": 6,
       "condition": "eső viharos széllel",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Hétfő",
-      "max": 2,
+      "max": 3,
       "min": 2,
       "condition": "havas eső",
       "icon": "🌧️",
@@ -37,32 +37,32 @@
     },
     {
       "day": "Kedd",
-      "max": 3,
-      "min": 1,
+      "max": 1,
+      "min": 0,
       "condition": "hószállingózás",
       "icon": "❄️",
       "alert": null
     },
     {
       "day": "Szerda",
-      "max": 4,
-      "min": 0,
+      "max": 2,
+      "min": -3,
       "condition": "erősen felhős",
       "icon": "☁️",
       "alert": null
     },
     {
       "day": "Csütörtök",
-      "max": 2,
-      "min": -1,
+      "max": 3,
+      "min": -3,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
     },
     {
       "day": "Péntek",
-      "max": 3,
-      "min": 0,
+      "max": 4,
+      "min": -1,
       "condition": "havas eső",
       "icon": "🌧️",
       "alert": null
