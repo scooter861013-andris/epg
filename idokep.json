@@ -3,11 +3,11 @@
   "location": "Hajduhadhaz",
   "fronthatas": "Kettősfronti hatás",
   "focim": "Esősen indul az év első hétvégéje",
-  "utoljára változott hőmérséklet az időképről": "2027.01.02. 07:05",
-  "flow_last_run": "2027.01.02. 07:05",
+  "utoljára változott hőmérséklet az időképről": "2027.01.02. 07:35",
+  "flow_last_run": "2027.01.02. 07:35",
   "current": {
     "temperature": 5,
-    "condition": "Gyenge eső",
+    "condition": "Eső",
     "icon": "🌧️"
   },
   "forecast_7d": [
@@ -71,6 +71,6 @@
   "sun": {
     "sunrise": "7:21",
     "sunset": "15:52",
-    "is_night": true
+    "is_night": false
   }
 }
